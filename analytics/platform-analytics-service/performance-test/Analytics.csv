@@ -1,0 +1,2 @@
+protocol,serverUrl,logoutUrl,port,thinkMin,thinkTime,path,oidcAuthorization,appAlias,rocheStack,deploymentGroup,loopThread
+PROTOCOL,SERVERURL,LOGOUTURL,PORT,THINKMIN,THINKTIME,PATH,OIDCAUTHORIZATION,APPALIAS,ROCHESTACK,DEPLOYMENTGROUP,LOOPTHREAD

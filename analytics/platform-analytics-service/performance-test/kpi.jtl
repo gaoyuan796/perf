@@ -1,0 +1,9 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1714158774576,443,AL01 01 POST oidc client token,200,OK,Thread Group 1-1,true,2400,434,1,1,442,daii-KWRW21,0,253
+1714158776046,193,AL01 02 POST analytics tenant-summary,200,OK,Thread Group 1-1,true,1102,1907,1,1,193,daii-KWRW21,0,0
+1714158777602,187,AL01 03 POST analytics apps-summary,200,OK,Thread Group 1-1,true,1078,1897,1,1,187,daii-KWRW21,0,0
+1714158780297,424,AL01 04 POST analytics user-login-summary,200,OK,Thread Group 1-1,true,1303,1999,1,1,424,daii-KWRW21,0,0
+1728933781116,954,AL01 01 POST oidc client token,200,OK,Thread Group 1-1,true,2401,434,1,1,953,daii-KWRW21,0,604
+1728933783694,7583,AL01 02 POST analytics tenant-summary,200,OK,Thread Group 1-1,true,1104,1907,1,1,7583,daii-KWRW21,0,0
+1728933792361,2493,AL01 03 POST analytics apps-summary,200,OK,Thread Group 1-1,true,1080,1897,1,1,2492,daii-KWRW21,0,0
+1728933797383,17036,AL01 04 POST analytics user-login-summary,200,OK,Thread Group 1-1,true,1303,1999,1,1,17036,daii-KWRW21,0,0

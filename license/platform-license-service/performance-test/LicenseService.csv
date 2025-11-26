@@ -1,0 +1,2 @@
+protocol,serverUrl,logoutUrl,port,thinkMin,thinkTime,xNavifyTenant,path,path2,oidcClientId,oidcAuthorization,productAlias,usageOidcAuthorization,publishOidcAuthorization,appAlias,rocheStack,deploymentGroup,oktaUrl,username,password,oktaClientId,redirectUrl,lc02_03_cnt,lc02_06_cnt,loopThread
+PROTOCOL,SERVERURL,LOGOUTURL,PORT,THINKMIN,THINKTIME,XNAVIFYTENANT,PATH,PTH2,OIDCCLIENTID,OIDCAUTHORIZATION,PRODUCTALIAS,USAGEOIDCAUTH,PUBLISHOIDCAUTH,APPALIAS,ROCHESTACK,DEPLOYMENTGROUP,OKTAURL,USERNAME,PASSWORD,OKTACLIENTID,REDIRECTURL,LC02_03_CNT,LC02_06_CNT,LOOPTHREAD

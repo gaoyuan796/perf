@@ -1,0 +1,187 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+awsCredentialsSBId = "${params.awsCredentialsSBId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsSBId}"
+
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "cicd.user.platform.npperf", name: "awsCredentialsId"),
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsSBId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "manage.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "rocheplatformuser@yahoo.com", name: "username"),
+        string(defaultValue: "rochetenantuser@yahoo.com", name: "adminuser"),
+        string(defaultValue: "initperfroche+tenantadminperftest20190918120002.057_1@gmail.com", name: "perfTestAdmin"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "initperfroche+tenantuserperftest20190918120002.057_7@gmail.com", name: "listUser"),
+        string(defaultValue: "initperfroche+demouser_3@gmail.com", name: "tenantAdminUser"),
+        string(defaultValue: "rocheprimaryuser@yahoo.com", name: "auditUser"),
+        string(defaultValue: "initperfroche+licenseadmin@gmail.com", name: "licenseAdmin"),
+        string(defaultValue: "https://notificationserv.traefik.intperf.platform.navify.com/platform/api/v1/notificationserv/private/functionaltest", name: "webhookUrl"),
+        string(defaultValue: "1000", name: "thinkTime"),
+        string(defaultValue: "30", name: "waitTime"),
+        string(defaultValue: "rocheplatformuser", name: "sauceUser"),
+        string(defaultValue: "", name: "sauceKey"),
+        string(defaultValue: "6", name: "numberOfUsers"),
+        string(defaultValue: "1800", name: "rampUpPeriod"),
+        string(defaultValue: "1", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Platform UI", name: "nodeName"),
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd platform-ui-app
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listApp.csv platform-ui-app/performance-test/listApp.csv
+                    cp performance-test/scripts/adminpw.py platform-ui-app/performance-test/adminpw.py
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd platform-ui-app/performance-test
+
+                    sed -i "s/PROTOCOL/${protocol}/g" PlatformUIApp.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" PlatformUIApp.csv
+                    sed -i "s/PORT/${port}/g" PlatformUIApp.csv
+                    sed -i "s/USERNAME/${username}/g" PlatformUIApp.csv
+                    sed -i "s/ADMINUSER/${adminuser}/g" PlatformUIApp.csv
+                    sed -i "s/PERFTESTADMIN/${perfTestAdmin}/g" PlatformUIApp.csv
+                    sed -i "s+WEBHOOKURL+${webhookUrl}+g" PlatformUIApp.csv
+                    sed -i "s/PASSWORD/${password}/g" PlatformUIApp.csv
+                    sed -i "s/LISTUSER/${listUser}/g" PlatformUIApp.csv
+                    sed -i "s/TNADMUSR/${tenantAdminUser}/g" PlatformUIApp.csv
+                    sed -i "s/AUDITUSR/${auditUser}/g" PlatformUIApp.csv
+                    sed -i "s/LICENSEADMIN/${licenseAdmin}/g" PlatformUIApp.csv
+                    sed -i "s/ROCHESTACK/${rocheStack}/g" PlatformUIApp.csv
+                    sed -i "s/DEPLOYMENTGROUP/${deploymentGroup}/g" PlatformUIApp.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" PlatformUIApp.csv
+                    sed -i "s/WAITTIME/${waitTime}/g" PlatformUIApp.csv
+
+                    cat PlatformUIApp.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+                    sed -i "s/SAUCEUSER/${sauceUser}/g" jmeter.properties
+                    sed -i "s/SAUCEKEY/${sauceKey}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" PlatformUIApp.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" PlatformUIApp.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" PlatformUIApp.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" PlatformUIApp.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" PlatformUIApp.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" PlatformUIApp.jmx
+
+                '''
+
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                    docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                        dir('platform-ui-app/performance-test') {
+                            docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("-u root:root --entrypoint= "){
+       
+                                sh '''
+      
+                                    #!/bin/bash
+     
+                                    # Execute JMeter command
+                                    set -e
+    
+                                    echo "START Running Jmeter on `date`"
+                                    echo "jmeter args=$@"
+    
+                                    # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                    EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+    
+    
+                                    jmeter -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t PlatformUIApp.jmx 2>&1 | tee jmeter.out
+
+                                    echo "END Running Jmeter on `date`"
+                                '''
+                            }
+                        }
+                    }
+                }
+
+
+
+
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+            sh '''
+                cd platform-ui-app/performance-test
+                find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+            '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("platform-ui-app") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'platform-ui-app.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

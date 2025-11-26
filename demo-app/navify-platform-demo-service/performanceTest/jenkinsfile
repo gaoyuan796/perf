@@ -1,0 +1,164 @@
+#!groovy
+
+cloud_bucket_cicd_service_user = "92bc15d4-cefb-4555-abf6-9b8b6e432fac"
+branch = "${env.BRANCH_NAME}"
+environment = "${env.ENVIRONMENT}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+if (environment == "IntPerf") {
+
+    properties([
+        parameters([
+            string(defaultValue: "https", name: "protocol"),
+            string(defaultValue: "dev.api.navifyperf.rginger.com", name: "serverUrl"),
+            string(defaultValue: "443", name: "port"),
+            string(defaultValue: "60000", name: "thinkTime"),
+            string(defaultValue: "15", name: "numberOfUsers"),
+            string(defaultValue: "180s", name: "rampUpPeriod"),
+            string(defaultValue: "250000", name: "loopCount"),
+            string(defaultValue: "45m", name: "duration"),
+            string(defaultValue: "vpce-0c0afb292d91566e2-ig70516n.vpce-svc-083e78276390c4701.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+            string(defaultValue: "8086", name: "influxDBPort"),
+            string(defaultValue: "platform-11", name: "influxDBUser"),
+            string(defaultValue: "qG>pa\$X>h++!", name: "influxDBPassword"),
+            string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+            string(defaultValue: "autogen", name: "retentionPolicy"),
+            string(defaultValue: "PT Demo App", name: "nodeName"),
+            string(defaultValue: "Authorization", name: "tokenHttpHeader"),
+            string(defaultValue: "npdemo", name: "xNavifyTenant"),
+            string(defaultValue: "helloworld/platform-demo-service", name: "apiPath"),
+            string(defaultValue: "dev-926437.okta.com", name: "oktaUrl"),
+            string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+            string(defaultValue: "eyJwcm92aWRlclR5cGUiOiJva3RhIiwiYXV0aHJlcUlkIjpudWxsLCJyZXR1cm5CeSI6InBvc3RNZXNzYWdlIiwicmV0dXJuVG8iOm51bGwsImFwcEFsaWFzIjoibnBkZW1vIiwidGVuYW50QWxpYXMiOiJucGRlbW8iLCJyYW5kb20iOiJra2hsMWoxY2h6ZSJ9", name: "state"),
+            string(defaultValue: "https%3A%2F%2Fdev.api.navifyperf.rginger.com%2Flogin_v2", name: "redirectUrl"),
+            string(defaultValue: "true", name: "listener"),
+            string(defaultValue: "navifyperf", name: "rocheStack"),
+            string(defaultValue: "Astack", name: "deploymentGroup")
+
+        ])
+    ])
+
+} else if (environment == "AppPerf") {
+
+    properties([
+        parameters([
+            string(defaultValue: "https", name: "protocol"),
+            string(defaultValue: "dev.api.npappperf.platform.navify.com", name: "serverUrl"),
+            string(defaultValue: "443", name: "port"),
+            string(defaultValue: "60000", name: "thinkTime"),
+            string(defaultValue: "15", name: "numberOfUsers"),
+            string(defaultValue: "180s", name: "rampUpPeriod"),
+            string(defaultValue: "250000", name: "loopCount"),
+            string(defaultValue: "45m", name: "duration"),
+            string(defaultValue: "vpce-04bd801f2c9f20190-cn8hiqn8.vpce-svc-083e78276390c4701.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+            string(defaultValue: "8086", name: "influxDBPort"),
+            string(defaultValue: "platform-11", name: "influxDBUser"),
+            string(defaultValue: "qG>pa\$X>h++!", name: "influxDBPassword"),
+            string(defaultValue: "platform-11appa", name: "influxDBDatabase"),
+            string(defaultValue: "autogen", name: "retentionPolicy"),
+            string(defaultValue: "PT Demo App", name: "nodeName"),
+            string(defaultValue: "Authorization", name: "tokenHttpHeader"),
+            string(defaultValue: "npdemo", name: "xNavifyTenant"),
+            string(defaultValue: "helloworld/platform-demo-service", name: "apiPath"),
+            string(defaultValue: "npappperf-navify.okta.com", name: "oktaUrl"),
+            string(defaultValue: "0oa12l72880VPBctg357", name: "oktaClientId"),
+            string(defaultValue: "eyJwcm92aWRlclR5cGUiOiJva3RhIiwiYXV0aHJlcUlkIjpudWxsLCJyZXR1cm5CeSI6InBvc3RNZXNzYWdlIiwicmV0dXJuVG8iOm51bGwsImFwcEFsaWFzIjoibnBkZW1vIiwidGVuYW50QWxpYXMiOiJucGRlbW8iLCJyYW5kb20iOiJra2hsMWoxY2h6ZSJ9", name: "state"),
+            string(defaultValue: "https%3A%2F%2Fdev.api.npappperf.platform.navify.com%2Flogin_v2", name: "redirectUrl"),
+            string(defaultValue: "true", name: "listener"),
+            string(defaultValue: "npappperf", name: "rocheStack"),
+            string(defaultValue: "Astack", name: "deploymentGroup")
+
+        ])
+    ])
+
+}
+
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd navify-platform-demo-service
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd navify-platform-demo-service/performanceTest
+
+                    sed -i "s/PROTOCOL/${protocol}/g" HelloWorld.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" HelloWorld.csv
+                    sed -i "s/PORT/${port}/g" HelloWorld.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" HelloWorld.csv
+                    sed -i "s/TOKENHTTPHEADER/${tokenHttpHeader}/g" HelloWorld.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" HelloWorld.csv
+                    sed -i "s+PATH+${apiPath}+g" HelloWorld.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" HelloWorld.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" HelloWorld.csv
+                    sed -i "s+STATE+${state}+g" HelloWorld.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" HelloWorld.csv
+
+                    cat HelloWorld.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" HelloWorld.yml
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" HelloWorld.yml
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" HelloWorld.yml
+                    sed -i "s/DURATION/${duration}/g" HelloWorld.yml
+
+                    cat HelloWorld.yml
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBPASSWORD/${influxDBPassword}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" HelloWorld.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" HelloWorld.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" HelloWorld.jmx
+
+                '''
+
+                sh '''
+                    cd navify-platform-demo-service/performanceTest
+                    bzt HelloWorld.yml
+                '''
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+            sh '''
+                cd navify-platform-demo-service/performanceTest
+                find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+            '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("navify-platform-demo-service") {
+        git (
+            branch: "${branch}",
+            credentialsId: cloud_bucket_cicd_service_user,
+            url: 'ssh://git@bitbucket.org/rochedis/' + 
+             'navify-platform-demo-service.git'
+        )
+    }
+    
+}

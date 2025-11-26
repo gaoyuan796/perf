@@ -1,0 +1,154 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1708562596135,197,SH00 Navigate,500,"Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label=""loginRedirect""] (tried for 0 second(s) with 500 milliseconds interval)",Thread Group 1-1,false,1796,0,1,1,0,daii-KWRW21,0,0
+1708562885799,2635,SH00 Navigate,200,OK,Thread Group 1-1,true,12909,0,1,1,0,daii-KWRW21,0,0
+1708562891809,8434,SH01 Click Login,200,OK,Thread Group 1-1,true,216857,0,1,1,0,daii-KWRW21,0,0
+1708562903337,36987,SH02 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1801,0,1,1,0,daii-KWRW21,0,0
+1708563231844,2519,SH00 Navigate,200,OK,Thread Group 1-1,true,12909,0,1,1,0,daii-KWRW21,0,0
+1708563237571,8271,SH01 Click Login,200,OK,Thread Group 1-1,true,216857,0,1,1,0,daii-KWRW21,0,0
+1708563248922,37335,SH02 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1802,0,1,1,0,daii-KWRW21,0,0
+1708587250035,3462,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1708587256820,10151,SH01 Click Login,200,OK,Thread Group 1-1,true,216857,0,1,1,0,daii-KWRW21,0,0
+1708587270053,38779,SH02 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1802,0,1,1,0,daii-KWRW21,0,0
+1709056784433,3685,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1709056791569,8868,SH01 Click Login,200,OK,Thread Group 1-1,true,216857,0,1,1,0,daii-KWRW21,0,0
+1709056803580,38746,SH02 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1801,0,1,1,0,daii-KWRW21,0,0
+1709188536220,2584,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1709188542044,8271,SH01 Click Login,200,OK,Thread Group 1-1,true,216857,0,1,1,0,daii-KWRW21,0,0
+1709188553438,35771,SH02 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1802,0,1,1,0,daii-KWRW21,0,0
+1713470761996,0,SH00 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713471613324,0,SH00 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713478839431,0,SH00 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713478894471,0,SH00 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713478995948,0,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 8",Thread Group 1-1,false,1186,0,1,1,0,daii-KWRW21,0,0
+1713479855510,0,SH00 Navigate,500,"In file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' Encountered ""WDS"" at line 14, column 1.
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 14",Thread Group 1-1,false,1008,0,1,1,0,daii-KWRW21,0,0
+1713479977306,1,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' Token Parsing Error: Lexical error at line 14, column 30.  Encountered: ""/"" (47), after : ""\':"": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,975,0,1,1,0,daii-KWRW21,0,0
+1713480070333,3108,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' Token Parsing Error: Lexical error at line 18, column 81.  Encountered: ""d"" (100), after : ""\'["": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,976,0,1,1,0,daii-KWRW21,0,0
+1713480144899,2491,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : Class or variable not found: pkg.By : at Line: 18 : in file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : pkg .By .cssSelector ( ""[data-e2e-label='loginRedirect']"" ) 
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 18",Thread Group 1-1,false,1213,0,1,1,0,daii-KWRW21,0,0
+1713480212764,2164,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : Class or variable not found: pkg.By : at Line: 18 : in file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : pkg .By .cssSelector ( ""[data-e2e-label='loginRedirect']"" ) 
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 18",Thread Group 1-1,false,1213,0,1,1,0,daii-KWRW21,0,0
+1713480281597,2296,SH00 Navigate,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : Attempt to resolve method: cssSelector() on undefined variable or class name: By : at Line: 18 : in file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : By .cssSelector ( ""[data-e2e-label='loginRedirect']"" ) 
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 18",Thread Group 1-1,false,1253,0,1,1,0,daii-KWRW21,0,0
+1713480476664,0,SH00 Navigate,500,"In file: inline evaluation of: ``import org.openqa.selenium.* import org.openqa.selenium.support.ui.* import org. . . . '' Encountered ""import"" at line 2, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.* import org.openqa.selenium.support.ui.* import org. . . . '' at line number 2",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1713480523366,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.lang.String ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1367,0,1,1,0,daii-KWRW21,0,0
+1713480796465,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.lang.String ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 13 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 13",Thread Group 1-1,false,1367,0,1,1,0,daii-KWRW21,0,0
+1713480910730,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: java.time.Duration( java.lang.String ) in class: java.time.Duration : at Line: 9 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new Duration ( WDS .args [ 3 ] ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 9",Thread Group 1-1,false,1259,0,1,1,0,daii-KWRW21,0,0
+1713481213102,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.time.Duration ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 13 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 13",Thread Group 1-1,false,1369,0,1,1,0,daii-KWRW21,0,0
+1713481436998,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.time.Duration ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 13 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( ( WebDriver ) WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 13",Thread Group 1-1,false,1383,0,1,1,0,daii-KWRW21,0,0
+1713481716206,2665,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Attempt to resolve method: until() on undefined variable or class name: wait : at Line: 22 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='loginRedirect']"" ) ) ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 22",Thread Group 1-1,false,1314,0,1,1,0,daii-KWRW21,0,0
+1713481951402,0,SH00 Navigate,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""wait"" at line 14, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 14",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1713481999691,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't create instance of an interface: interface org.openqa.selenium.WebDriver : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriver ( WDS .browser ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1246,0,1,1,0,daii-KWRW21,0,0
+1713482085657,0,SH00 Navigate,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered "")"" at line 10, column 33.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1007,0,1,1,0,daii-KWRW21,0,0
+1713482130956,0,SH00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.time.Duration ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 14 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 14",Thread Group 1-1,false,1364,0,1,1,0,daii-KWRW21,0,0
+1713482479837,2924,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713482485811,0,SH01 Click Login,500,"Sourced file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` protocol = WDS.args[0]; serverUrl = WDS.args[1]; port = WDS.args[2]; waitTime = . . . '' at line number 8",Thread Group 1-1,false,1186,0,1,1,0,daii-KWRW21,0,0
+1713482885264,2333,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713482890812,0,SH01 Click Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""var"" at line 17, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 17",Thread Group 1-1,false,1008,0,1,1,0,daii-KWRW21,0,0
+1713482968158,2270,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713482973671,0,SH01 Click Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""searchField"" at line 17, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 17",Thread Group 1-1,false,1016,0,1,1,0,daii-KWRW21,0,0
+1713483041715,2384,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483047297,3,SH01 Click Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.By : at Line: 17 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .By .cssSelector ( ""[data-e2e-label='loginRedirect']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 17",Thread Group 1-1,false,1213,0,1,1,0,daii-KWRW21,0,0
+1713483096520,2716,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483102392,7818,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483113346,0,SH02 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""searchField"" at line 16, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 16",Thread Group 1-1,false,1016,0,1,1,0,daii-KWRW21,0,0
+1713483190863,2218,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483196149,7167,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483206381,446,SH02 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( ["" at line 18, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1713483435884,3266,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483442381,7353,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483452828,2459,SH02 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.ExpectedConditions : at Line: 24 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='credentials_password_input']"" ) ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 24",Thread Group 1-1,false,1291,0,1,1,0,daii-KWRW21,0,0
+1713483501065,2479,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483506795,7861,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483517765,4173,SH02 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( ["" at line 30, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 30",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1713483592144,2521,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483597706,7853,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483608645,13443,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483625113,0,SH03 Patient List,500,"Sourced file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 5 : in file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' at line number 5",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713483738630,2914,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483744790,7774,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483755718,16163,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483774898,2835,SH03 Patient List,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.By : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .By .cssSelector ( ""[data-e2e-label='addPatientButton']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,1216,0,1,1,0,daii-KWRW21,0,0
+1713483848104,3154,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483854299,7549,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713483864913,12609,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713483880545,32698,SH03 Patient List,200,OK,Thread Group 1-1,true,40056,0,1,1,0,daii-KWRW21,0,0
+1713483916263,0,SH04 Open Patient Record,500,"Sourced file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 5 : in file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' at line number 5",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713484100092,2901,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484106238,7801,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713484117122,15129,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484135273,29634,SH03 Patient List,200,OK,Thread Group 1-1,true,26757,0,1,1,0,daii-KWRW21,0,0
+1713484167932,17471,SH04 Open Patient Record,200,OK,Thread Group 1-1,true,33326,0,1,1,0,daii-KWRW21,0,0
+1713484188438,0,SH05 Logout,500,"Sourced file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 5 : in file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' at line number 5",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713484345020,2908,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484351208,11488,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713484365760,13852,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484382636,29413,SH03 Patient List,200,OK,Thread Group 1-1,true,40056,0,1,1,0,daii-KWRW21,0,0
+1713484415070,14488,SH04 Open Patient Record,200,OK,Thread Group 1-1,true,33326,0,1,1,0,daii-KWRW21,0,0
+1713484432579,3660,SH05 Logout,200,OK,Thread Group 1-1,true,9408,0,1,1,0,daii-KWRW21,0,0
+1713484498290,2660,SH00 Navigate,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484504292,7774,SH01 Click Login,200,OK,Thread Group 1-1,true,216874,0,1,1,0,daii-KWRW21,0,0
+1713484515201,14476,SH02 Login,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713484532980,26686,SH03 Patient List,200,OK,Thread Group 1-1,true,40056,0,1,1,0,daii-KWRW21,0,0
+1713484562692,13920,SH04 Open Patient Record,200,OK,Thread Group 1-1,true,33326,0,1,1,0,daii-KWRW21,0,0
+1713484579638,2300,SH05 Logout,200,OK,Thread Group 1-1,true,9408,0,1,1,0,daii-KWRW21,0,0
+1714157458524,3379,SH00 Navigate,200,OK,Thread Group 1-1,true,12811,0,1,1,0,daii-KWRW21,0,0
+1714157465305,8794,SH01 Click Login,200,OK,Thread Group 1-1,true,216487,0,1,1,0,daii-KWRW21,0,0
+1714157477179,13105,SH02 Login,200,OK,Thread Group 1-1,true,12811,0,1,1,0,daii-KWRW21,0,0
+1714157493316,30713,SH03 Patient List,200,OK,Thread Group 1-1,true,27273,0,1,1,0,daii-KWRW21,0,0
+1714157527060,15386,SH04 Open Patient Record,200,OK,Thread Group 1-1,true,33332,0,1,1,0,daii-KWRW21,0,0
+1714157545467,2081,SH05 Logout,200,OK,Thread Group 1-1,true,9414,0,1,1,0,daii-KWRW21,0,0
+1749230475154,3983,SH00 Navigate,200,OK,Thread Group 1-1,true,30953,0,1,1,0,daii-KWRW21,0,0
+1749230482286,24754,SH01 Click Login,200,OK,Thread Group 1-1,true,237050,0,1,1,0,daii-KWRW21,0,0
+1749230510551,43154,SH02 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='patientListButton']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1508,0,1,1,0,daii-KWRW21,0,0
+1749232790748,3754,SH00 Navigate,200,OK,Thread Group 1-1,true,31057,0,1,1,0,daii-KWRW21,0,0
+1749232797780,17024,SH01 Click Login,200,OK,Thread Group 1-1,true,237050,0,1,1,0,daii-KWRW21,0,0
+1749232818101,40638,SH02 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='patientListButton']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1508,0,1,1,0,daii-KWRW21,0,0
+1749590147414,4520,SH00 Navigate,200,OK,Thread Group 1-1,true,31256,0,1,1,0,daii-KWRW21,0,0
+1749590157116,24697,SH01 Click Login,200,OK,Thread Group 1-1,true,237050,0,1,1,0,daii-KWRW21,0,0
+1749590191801,43260,SH02 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='patientListButton']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1508,0,1,1,0,daii-KWRW21,0,0
+1749677257401,3579,SH00 Navigate,200,OK,Thread Group 1-1,true,31057,0,1,1,0,daii-KWRW21,0,0
+1749677266681,20885,SH01 Click Login,200,OK,Thread Group 1-1,true,234454,0,1,1,0,daii-KWRW21,0,0
+1749677292154,23332,SH02 Login,200,OK,Thread Group 1-1,true,30953,0,1,1,0,daii-KWRW21,0,0
+1749677318508,32368,SH03 Patient List,200,OK,Thread Group 1-1,true,101987,0,1,1,0,daii-KWRW21,0,0
+1749677354282,18337,SH04 Open Patient Record,200,OK,Thread Group 1-1,true,91737,0,1,1,0,daii-KWRW21,0,0
+1749677375659,3928,SH05 Logout,200,OK,Thread Group 1-1,true,24409,0,1,1,0,daii-KWRW21,0,0

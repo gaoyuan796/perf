@@ -1,0 +1,2 @@
+thinkMin,thinkTime,keycloak_hostname,client_id,client_secret,redirect_uri,scope
+1000,3000,keycloak.intperf.platform.navify.com,performance-testing,3c86bef1-6632-427d-98e5-6972a21944ae,http://localhost:5000/oidc/callback,openid

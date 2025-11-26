@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+
+<httpSample t="267" it="0" lt="266" ct="156" ts="1717176950966" s="false" lb="H01 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="1962" sby="409" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Fri, 31 May 2024 17:35:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 5c812fa70e0bdb2f8b7d63a522e2e358
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; connect-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.oktapreview.com dev-ian.kerberos.oktapreview.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; frame-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com login.okta.com *.vidyard.com; img-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; dev-ian.oktapreview.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 100
+x-rate-limit-remaining: 99
+x-rate-limit-reset: 1717177011
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=D211A3E718D4F5189D39B206FC81A93C; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Content-Length: 74
+Host: dev-ian.oktapreview.com
+</requestHeader>
+  <java.net.URL>https://dev-ian.oktapreview.com/api/v1/authn</java.net.URL>
+</httpSample>
+<httpSample t="291" it="0" lt="291" ct="0" ts="1717176955631" s="false" lb="H01 02 GET okta oauth2 default v1 authorize" rc="400" rm="Bad Request" tn="Thread Group 1-1" dt="text" de="utf-8" by="6105" sby="792" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>Test failed: code expected to contain /200/</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Fri, 31 May 2024 17:35:55 GMT
+Content-Type: text/html;charset=utf-8
+Content-Length: 3094
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 819324dc1cdde0b48f285b74955e3a49
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+content-security-policy-report-only: default-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; connect-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.oktapreview.com dev-ian.kerberos.oktapreview.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; frame-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com login.okta.com *.vidyard.com; img-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; dev-ian.oktapreview.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos; https://api.ianenv.sandbox.platform.navify.com
+content-security-policy: default-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; connect-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.oktapreview.com dev-ian.kerberos.oktapreview.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com; frame-src &apos;self&apos; dev-ian.oktapreview.com dev-ian-admin.oktapreview.com login.okta.com *.vidyard.com; img-src &apos;self&apos; dev-ian.oktapreview.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; dev-ian.oktapreview.com data: *.oktacdn.com fonts.gstatic.com
+x-rate-limit-limit: 60
+x-rate-limit-remaining: 59
+x-rate-limit-reset: 1717177015
+accept-ch: Sec-CH-UA-Platform-Version
+referrer-policy: no-referrer
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: JSESSIONID=3B63FE13EDEEA3DA091327AFEBCBEB62; Path=/; Secure; HttpOnly
+set-cookie: t=default; Path=/
+set-cookie: DT=DI1RxZGnwy0SwaYsJoj7b7P_g;Version=1;Path=/;Max-Age=63072000;Secure;Expires=Sun, 31 May 2026 17:35:55 GMT;HttpOnly
+x-content-type-options: nosniff
+content-language: en
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Host: dev-ian.oktapreview.com
+</requestHeader>
+  <java.net.URL>https://dev-ian.oktapreview.com/oauth2/default/v1/authorize?client_id=0oaex1lcywFgGM9Wt1d7&amp;response_type=code&amp;prompt=none&amp;scope=openid+offline_access+profile&amp;state=eyJwcm92aWRlclR5cGUiOiJva3RhIiwiYXV0aHJlcUlkIjpudWxsLCJyZXR1cm5CeSI6InBvc3RNZXNzYWdlIiwicmV0dXJuVG8iOm51bGwsImFwcEFsaWFzIjoibnBkZW1vIiwidGVuYW50QWxpYXMiOiJucGRlbW8iLCJyYW5kb20iOiJra2hsMWoxY2h6ZSJ9&amp;redirect_uri=https%3A%2F%2Fapi.ianenv.sandbox.platform.navify.com%2Fapi/v1/auth/login&amp;sessionToken=NOT_FOUND</java.net.URL>
+</httpSample>
+
+<httpSample t="1990" it="0" lt="0" ct="1988" ts="1719556522956" s="false" lb="H04 01 GET logout" rc="Non HTTP response code: java.net.UnknownHostException" rm="Non HTTP response message: api.ianenv.sandbox.platform.navify.comm: nodename nor servname provided, or not known" tn="Thread Group 1-1" dt="text" de="" by="2741" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Host: api.ianenv.sandbox.platform.navify.comm
+</requestHeader>
+  <java.net.URL>https://api.ianenv.sandbox.platform.navify.comm/api/v1/auth/logout</java.net.URL>
+</httpSample>
+
+
+<httpSample t="1220" it="0" lt="1219" ct="758" ts="1742708762122" s="false" lb="H01 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="2190" sby="400" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Sun, 23 Mar 2025 05:46:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 05ffe334dfa60a5c2927b9f13755158f
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; &apos;report-sample&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 598
+x-rate-limit-reset: 1742708822
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=75D7CFA687894F4E210A53710D249691; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+</requestHeader>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;username&quot;: &quot;rocheprimaryuser@yahoo.com&quot;, &quot;password&quot;: &quot;1&quot;}</queryString>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+
+
+
+<httpSample t="915" it="0" lt="915" ct="444" ts="1744153787438" s="false" lb="H01 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="2190" sby="400" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Tue, 08 Apr 2025 23:09:48 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 18c36abce2d64e1c040302dd410ca606
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; &apos;report-sample&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 599
+x-rate-limit-reset: 1744153848
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=EC39F8B7CF85DFC699219A5B5A6D4B4E; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+</requestHeader>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;username&quot;: &quot;rocheprimaryuser@yahoo.com&quot;, &quot;password&quot;: &quot;1&quot;}</queryString>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+
+
+
+
+
+
+
+</testResults>

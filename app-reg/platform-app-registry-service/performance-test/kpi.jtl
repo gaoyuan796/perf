@@ -1,0 +1,447 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1714087574792,987,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2039,400,1,2,986,daii-KWRW21,0,916
+1714087574500,1588,AP03 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2242,453,1,2,1588,daii-KWRW21,0,1208
+1714087576881,652,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,3446,1441,1,2,268,daii-KWRW21,0,0
+1714087578628,1045,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4879,1540,1,2,146,daii-KWRW21,0,0
+1714087580596,192,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,533,1,2,192,daii-KWRW21,0,57
+1714087582512,712,AP22 01 GET apps appAlias,200,OK,Thread Group 2-1,true,3527,2525,1,1,711,daii-KWRW21,0,55
+1714087584424,199,AP22 02 GET apps appAlias roles,200,OK,Thread Group 2-1,true,1181,2531,1,1,190,daii-KWRW21,0,0
+1714087585896,207,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 2-1,true,1175,2554,1,1,199,daii-KWRW21,0,0
+1714087587900,3440,AP05 01 GET logout,200,OK,Thread Group 2-1,true,1088,1374,1,1,3440,daii-KWRW21,0,0
+1714091286026,787,AP03 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2241,453,1,2,787,daii-KWRW21,0,504
+1714091287292,555,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2203,412,1,2,555,daii-KWRW21,0,124
+1714091289553,2386,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4730,1428,1,2,392,daii-KWRW21,0,0
+1714091293564,835,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1350,2498,1,2,835,daii-KWRW21,0,51
+1714091289531,5202,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4879,1540,1,2,412,daii-KWRW21,0,0
+1714091295877,617,AP22 01 GET apps appAlias,200,OK,Thread Group 2-1,true,3527,2525,1,2,616,daii-KWRW21,0,54
+1714091295987,2141,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1383,6740,1,2,2140,daii-KWRW21,0,0
+1714091298197,182,AP22 02 GET apps appAlias roles,200,OK,Thread Group 2-1,true,1181,2531,1,2,181,daii-KWRW21,0,0
+1714091300393,208,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 2-1,true,1175,2554,1,2,207,daii-KWRW21,0,0
+1714091299162,2651,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2450,1,2,0,daii-KWRW21,0,0
+1714091303830,286,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,933,2514,1,2,0,daii-KWRW21,0,0
+1714091305764,230,AP21 05 GET apps,200,OK,Thread Group 1-1,true,41299,2347,1,2,221,daii-KWRW21,0,0
+1714091303262,2928,AP05 01 GET logout,200,OK,Thread Group 2-1,true,1088,1374,1,2,2928,daii-KWRW21,0,0
+1714091307726,175,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1173,2437,1,1,174,daii-KWRW21,0,0
+1714091310060,2043,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1414,2406,1,1,2042,daii-KWRW21,0,0
+1714091313756,363,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,41315,2363,1,1,357,daii-KWRW21,0,0
+1714091316374,1951,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1326,1,1,1951,daii-KWRW21,0,0
+1714159884646,387,AP03 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2240,453,1,2,386,daii-KWRW21,0,106
+1714159884362,718,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2203,412,1,2,718,daii-KWRW21,0,186
+1714159887183,1687,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4879,1540,1,2,193,daii-KWRW21,0,0
+1714159890719,807,AP22 01 GET apps appAlias,200,OK,Thread Group 2-1,true,3527,2525,1,2,806,daii-KWRW21,0,59
+1714159887169,4447,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4729,1428,1,2,345,daii-KWRW21,0,0
+1714159893055,315,AP22 02 GET apps appAlias roles,200,OK,Thread Group 2-1,true,1181,2531,1,2,315,daii-KWRW21,0,0
+1714159894156,737,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2498,1,2,737,daii-KWRW21,0,56
+1714159895859,186,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 2-1,true,1174,2554,1,2,186,daii-KWRW21,0,0
+1714159897029,295,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6740,1,2,295,daii-KWRW21,0,0
+1714159898569,746,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2450,1,2,0,daii-KWRW21,0,0
+1714159898135,2906,AP05 01 GET logout,200,OK,Thread Group 2-1,true,1088,1374,1,2,2906,daii-KWRW21,0,0
+1714159901661,196,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2514,1,1,0,daii-KWRW21,0,0
+1714159902977,224,AP21 05 GET apps,200,OK,Thread Group 1-1,true,41964,2347,1,1,212,daii-KWRW21,0,0
+1714159905277,169,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1183,2437,1,1,168,daii-KWRW21,0,0
+1714159906514,403,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1415,2406,1,1,402,daii-KWRW21,0,0
+1714159908942,302,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,41980,2363,1,1,300,daii-KWRW21,0,0
+1714159911548,1988,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1326,1,1,1988,daii-KWRW21,0,0
+1718609983895,812,AP03 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2321,453,1,1,810,daii-KWRW21,0,460
+1718609986513,1473,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4898,1528,1,1,340,daii-KWRW21,0,0
+1721160073901,251,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2117,400,1,1,251,daii-KWRW21,0,195
+1721160076761,1341,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,3474,1441,1,1,333,daii-KWRW21,0,0
+1721160080809,380,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,533,1,1,380,daii-KWRW21,0,237
+1721160109483,547,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2281,412,1,1,547,daii-KWRW21,0,108
+1721160112415,1486,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4759,1428,1,1,320,daii-KWRW21,0,0
+1721160116245,922,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1350,2498,1,1,921,daii-KWRW21,0,27
+1721160118339,792,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6740,1,1,791,daii-KWRW21,0,0
+1721160120617,3017,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2450,1,1,0,daii-KWRW21,0,0
+1721160124778,180,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2514,1,1,0,daii-KWRW21,0,0
+1721160126067,182,AP21 05 GET apps,200,OK,Thread Group 1-1,true,70951,2347,1,1,161,daii-KWRW21,0,0
+1721160127887,141,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1175,2437,1,1,140,daii-KWRW21,0,0
+1721160129569,621,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1417,2406,1,1,620,daii-KWRW21,0,0
+1721160132339,231,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,70967,2363,1,1,204,daii-KWRW21,0,0
+1721160134445,2977,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1326,1,1,2977,daii-KWRW21,0,0
+1721161164350,749,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2280,412,1,1,748,daii-KWRW21,0,162
+1721161166460,1508,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4757,1428,1,1,319,daii-KWRW21,0,0
+1721161169772,1265,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1320,9435,1,1,1265,daii-KWRW21,0,26
+1721161172358,2466,AP21 03 PUT apps appAlias deploy,500,Internal Server Error,Thread Group 1-1,false,1154,2429,1,1,2466,daii-KWRW21,0,0
+1721161176329,2180,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1326,1,1,2180,daii-KWRW21,0,0
+1722539321040,1131,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,526,1,1,1131,daii-KWRW21,0,617
+1722539350074,264,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,526,1,1,264,daii-KWRW21,0,78
+1722539392748,814,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2488,412,1,1,811,daii-KWRW21,0,278
+1722539395151,1592,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4900,1428,1,1,378,daii-KWRW21,0,0
+1722539398913,809,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,1,1,809,daii-KWRW21,0,64
+1722539401809,306,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,1,1,306,daii-KWRW21,0,0
+1722539404596,1347,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2512,1,1,0,daii-KWRW21,0,0
+1722539407691,174,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2576,1,1,0,daii-KWRW21,0,0
+1722539410864,247,AP21 05 GET apps,200,OK,Thread Group 1-1,true,74941,2409,1,1,217,daii-KWRW21,0,0
+1722539413076,135,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2499,1,1,135,daii-KWRW21,0,0
+1722539415433,534,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1408,2468,1,1,534,daii-KWRW21,0,0
+1722539417110,231,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,74957,2425,1,1,220,daii-KWRW21,0,0
+1722539419986,3158,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,1,1,3157,daii-KWRW21,0,0
+1722539456858,615,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2281,412,3,3,615,daii-KWRW21,0,300
+1722539457814,579,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2282,412,3,3,579,daii-KWRW21,0,152
+1722539458322,609,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2278,412,3,3,609,daii-KWRW21,0,103
+1722539460019,1510,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4898,1428,3,3,347,daii-KWRW21,0,0
+1722539461101,1407,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4900,1428,3,3,344,daii-KWRW21,0,0
+1722539463218,745,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,744,daii-KWRW21,0,49
+1722539461158,4190,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4900,1428,3,3,325,daii-KWRW21,0,0
+1722539465110,496,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,496,daii-KWRW21,0,54
+1722539466856,302,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,301,daii-KWRW21,0,0
+1722539467993,326,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,325,daii-KWRW21,0,0
+1722539468311,512,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,511,daii-KWRW21,0,50
+1722539468833,1063,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539470709,499,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,499,daii-KWRW21,0,0
+1722539471047,806,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539472092,214,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2576,3,3,0,daii-KWRW21,0,0
+1722539473262,974,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539474393,246,AP21 05 GET apps,200,OK,Thread Group 1-1,true,76936,2409,3,3,223,daii-KWRW21,0,0
+1722539474543,196,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-3,true,932,2576,3,3,0,daii-KWRW21,0,0
+1722539476047,163,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1172,2499,3,3,163,daii-KWRW21,0,0
+1722539476306,223,AP21 05 GET apps,200,OK,Thread Group 1-3,true,76936,2409,3,3,205,daii-KWRW21,0,0
+1722539476882,181,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-2,true,932,2576,3,3,0,daii-KWRW21,0,0
+1722539478616,591,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1408,2468,3,3,591,daii-KWRW21,0,0
+1722539479307,159,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-3,true,1173,2499,3,3,159,daii-KWRW21,0,0
+1722539479621,169,AP21 05 GET apps,200,OK,Thread Group 1-2,true,76936,2409,3,3,146,daii-KWRW21,0,0
+1722539480663,245,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-3,true,1410,2468,3,3,245,daii-KWRW21,0,0
+1722539481586,226,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,76952,2425,3,3,199,daii-KWRW21,0,0
+1722539482095,163,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-2,true,1171,2499,3,3,163,daii-KWRW21,0,0
+1722539483874,275,AP21 06 GET apps status,200,OK,Thread Group 1-3,true,76952,2425,3,3,255,daii-KWRW21,0,0
+1722539484192,217,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-2,true,1409,2468,3,3,217,daii-KWRW21,0,0
+1722539483595,1523,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1523,daii-KWRW21,0,0
+1722539486619,213,AP21 06 GET apps status,200,OK,Thread Group 1-2,true,76952,2425,2,2,189,daii-KWRW21,0,0
+1722539486906,2106,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,2,2,2105,daii-KWRW21,0,0
+1722539488148,4521,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,1,1,4521,daii-KWRW21,0,0
+1722539600160,662,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2487,412,3,3,661,daii-KWRW21,0,134
+1722539600410,573,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2280,412,3,3,572,daii-KWRW21,0,113
+1722539600832,643,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2280,412,3,3,643,daii-KWRW21,0,143
+1722539602495,1522,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4897,1428,3,3,331,daii-KWRW21,0,0
+1722539603086,1476,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,308,daii-KWRW21,0,0
+1722539605739,511,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,511,daii-KWRW21,0,45
+1722539605718,615,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,615,daii-KWRW21,0,44
+1722539603431,4082,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4901,1428,3,3,270,daii-KWRW21,0,0
+1722539607642,306,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,305,daii-KWRW21,0,0
+1722539609051,252,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,252,daii-KWRW21,0,0
+1722539610316,512,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,512,daii-KWRW21,0,53
+1722539610112,798,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539611810,779,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539611840,1391,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1383,6802,3,3,1391,daii-KWRW21,0,0
+1722539613183,1890,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1890,daii-KWRW21,0,0
+1722539613855,1908,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1907,daii-KWRW21,0,0
+1722539614739,1044,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539618148,507,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2281,412,3,3,506,daii-KWRW21,0,0
+1722539618150,517,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2278,412,3,3,517,daii-KWRW21,0,0
+1722539618617,1692,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1692,daii-KWRW21,0,0
+1722539620153,1044,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4900,1428,3,3,315,daii-KWRW21,0,0
+1722539620420,1339,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,313,daii-KWRW21,0,0
+1722539623438,301,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,301,daii-KWRW21,0,0
+1722539623881,483,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2282,412,3,3,483,daii-KWRW21,0,0
+1722539624087,423,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,423,daii-KWRW21,0,0
+1722539625696,269,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,269,daii-KWRW21,0,0
+1722539625788,1251,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4899,1428,3,3,329,daii-KWRW21,0,0
+1722539626616,526,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,526,daii-KWRW21,0,0
+1722539628675,775,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539629225,238,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,238,daii-KWRW21,0,0
+1722539628850,1903,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2512,3,3,0,daii-KWRW21,0,0
+1722539632349,258,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1381,6802,3,3,257,daii-KWRW21,0,0
+1722539632044,1114,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1113,daii-KWRW21,0,0
+1722539633759,1507,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1506,daii-KWRW21,0,0
+1722539634394,1030,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539636846,209,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2281,412,3,3,209,daii-KWRW21,0,0
+1722539637403,315,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2280,412,3,3,314,daii-KWRW21,0,0
+1722539636517,1425,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1425,daii-KWRW21,0,0
+1722539639207,871,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4899,1428,3,3,321,daii-KWRW21,0,0
+1722539639483,845,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4901,1428,3,3,138,daii-KWRW21,0,0
+1722539640201,221,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2280,412,3,3,221,daii-KWRW21,0,0
+1722539641348,282,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,282,daii-KWRW21,0,0
+1722539642444,293,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,293,daii-KWRW21,0,0
+1722539642789,723,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4900,1428,3,3,139,daii-KWRW21,0,0
+1722539643487,311,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,311,daii-KWRW21,0,0
+1722539644989,271,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,271,daii-KWRW21,0,0
+1722539646414,261,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,261,daii-KWRW21,0,0
+1722539646372,774,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539647173,680,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539647932,452,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,452,daii-KWRW21,0,0
+1722539648935,1360,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1359,daii-KWRW21,0,0
+1722539649407,1642,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1642,daii-KWRW21,0,0
+1722539650977,688,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539652993,250,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2279,412,3,3,250,daii-KWRW21,0,0
+1722539653011,301,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2279,412,3,3,301,daii-KWRW21,0,0
+1722539655076,689,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4900,1428,3,3,136,daii-KWRW21,0,0
+1722539654411,1646,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1646,daii-KWRW21,0,0
+1722539655898,748,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4898,1428,3,3,141,daii-KWRW21,0,0
+1722539658002,499,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,499,daii-KWRW21,0,0
+1722539658828,254,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2279,412,3,3,254,daii-KWRW21,0,0
+1722539659194,475,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,475,daii-KWRW21,0,0
+1722539660984,670,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,670,daii-KWRW21,0,0
+1722539660754,1104,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4899,1428,3,3,503,daii-KWRW21,0,132
+1722539662643,354,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,354,daii-KWRW21,0,0
+1722539663045,788,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539664569,266,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,266,daii-KWRW21,0,0
+1722539665001,873,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539666064,367,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1381,6802,3,3,367,daii-KWRW21,0,0
+1722539666197,1360,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1360,daii-KWRW21,0,53
+1722539667729,785,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539668390,1524,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1524,daii-KWRW21,0,54
+1722539670273,349,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2277,412,3,3,349,daii-KWRW21,0,81
+1722539672005,419,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2278,412,3,3,419,daii-KWRW21,0,139
+1722539671391,1626,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1626,daii-KWRW21,0,53
+1722539673033,1026,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4901,1428,3,3,125,daii-KWRW21,0,0
+1722539675020,1051,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,154,daii-KWRW21,0,0
+1722539676945,251,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2281,412,3,3,251,daii-KWRW21,0,0
+1722539676920,293,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,293,daii-KWRW21,0,0
+1722539678034,430,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,430,daii-KWRW21,0,0
+1722539678675,517,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,517,daii-KWRW21,0,0
+1722539679899,942,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4899,1428,3,3,321,daii-KWRW21,0,0
+1722539680206,719,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539681438,682,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,681,daii-KWRW21,0,0
+1722539683134,508,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,508,daii-KWRW21,0,0
+1722539682180,1558,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1558,daii-KWRW21,0,0
+1722539683285,963,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539684739,537,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,537,daii-KWRW21,0,0
+1722539686745,445,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2282,412,3,3,444,daii-KWRW21,0,0
+1722539685589,1652,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1652,daii-KWRW21,0,0
+1722539686609,794,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539689525,472,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2277,412,3,3,472,daii-KWRW21,0,0
+1722539688667,1724,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1724,daii-KWRW21,0,0
+1722539689221,1229,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4900,1428,3,3,339,daii-KWRW21,0,0
+1722539693131,288,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,288,daii-KWRW21,0,0
+1722539693126,540,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2280,412,3,3,540,daii-KWRW21,0,0
+1722539692822,1051,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4899,1428,3,3,314,daii-KWRW21,0,0
+1722539694750,514,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,513,daii-KWRW21,0,0
+1722539695865,698,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4900,1428,3,3,163,daii-KWRW21,0,0
+1722539696586,433,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,433,daii-KWRW21,0,0
+1722539697237,833,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539698253,260,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1381,6802,3,3,259,daii-KWRW21,0,0
+1722539699325,285,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,285,daii-KWRW21,0,0
+1722539699874,1455,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1455,daii-KWRW21,0,0
+1722539701317,729,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,729,daii-KWRW21,0,0
+1722539701136,1342,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,934,2512,3,3,0,daii-KWRW21,0,0
+1722539703650,1154,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539704956,187,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2278,412,3,3,186,daii-KWRW21,0,0
+1722539705079,1536,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1536,daii-KWRW21,0,0
+1722539706715,855,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4901,1428,3,3,146,daii-KWRW21,0,0
+1722539707600,1348,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1348,daii-KWRW21,0,0
+1722539709480,278,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,278,daii-KWRW21,0,0
+1722539709777,475,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2280,412,3,3,475,daii-KWRW21,0,0
+1722539711845,333,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,333,daii-KWRW21,0,0
+1722539711423,857,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4899,1428,3,3,320,daii-KWRW21,0,0
+1722539712808,413,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2284,412,3,3,412,daii-KWRW21,0,0
+1722539713440,296,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,295,daii-KWRW21,0,0
+1722539713634,1104,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539715064,260,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,260,daii-KWRW21,0,0
+1722539715535,699,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4900,1428,3,3,132,daii-KWRW21,0,0
+1722539716051,1226,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1225,daii-KWRW21,0,0
+1722539716558,821,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539718746,453,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,452,daii-KWRW21,0,0
+1722539719298,1580,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1580,daii-KWRW21,0,0
+1722539720514,488,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2279,412,3,3,488,daii-KWRW21,0,0
+1722539720574,470,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,470,daii-KWRW21,0,0
+1722539722164,805,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539723324,178,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2278,412,3,3,178,daii-KWRW21,0,0
+1722539723785,894,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4899,1428,3,3,310,daii-KWRW21,0,0
+1722539724102,1297,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1296,daii-KWRW21,0,0
+1722539725310,890,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,306,daii-KWRW21,0,0
+1722539728087,562,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,562,daii-KWRW21,0,0
+1722539727441,1579,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,1579,daii-KWRW21,0,1300
+1722539728661,567,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2279,412,3,3,567,daii-KWRW21,0,123
+1722539730197,729,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,729,daii-KWRW21,0,0
+1722539729698,1265,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,1265,daii-KWRW21,0,51
+1722539731606,742,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4900,1428,3,3,131,daii-KWRW21,0,0
+1722539732230,949,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539733634,729,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539734175,347,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,347,daii-KWRW21,0,62
+1722539736998,294,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1381,6802,3,3,294,daii-KWRW21,0,0
+1722539735815,1757,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1757,daii-KWRW21,0,0
+1722539736188,1379,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1379,daii-KWRW21,0,0
+1722539739781,316,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2487,412,3,3,316,daii-KWRW21,0,117
+1722539739417,1130,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539740648,335,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2280,412,3,3,335,daii-KWRW21,0,113
+1722539742461,786,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4901,1428,3,3,139,daii-KWRW21,0,0
+1722539742944,942,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,155,daii-KWRW21,0,0
+1722539743241,1380,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1380,daii-KWRW21,0,0
+1722539745583,387,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,387,daii-KWRW21,0,0
+1722539745621,488,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,488,daii-KWRW21,0,0
+1722539747502,299,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,299,daii-KWRW21,0,0
+1722539747811,495,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2486,412,3,3,495,daii-KWRW21,0,0
+1722539748155,514,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,514,daii-KWRW21,0,0
+1722539749718,767,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539749833,1010,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4901,1428,3,3,127,daii-KWRW21,0,0
+1722539750575,1406,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,934,2512,3,3,0,daii-KWRW21,0,0
+1722539752327,429,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,3,3,429,daii-KWRW21,0,0
+1722539751540,1471,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1471,daii-KWRW21,0,0
+1722539753383,1475,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,3,3,1475,daii-KWRW21,0,0
+1722539754627,474,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,3,3,474,daii-KWRW21,0,0
+1722539756708,455,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2279,412,3,3,455,daii-KWRW21,0,0
+1722539757469,452,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-2,true,2280,412,3,3,452,daii-KWRW21,0,0
+1722539757547,944,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539758346,1073,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4901,1428,3,3,167,daii-KWRW21,0,0
+1722539760670,856,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-2,true,4901,1428,3,3,140,daii-KWRW21,0,0
+1722539761589,273,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2560,3,3,273,daii-KWRW21,0,0
+1722539761188,1280,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,3,3,1279,daii-KWRW21,0,0
+1722539762942,336,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6802,3,3,336,daii-KWRW21,0,0
+1722539764162,785,AP21 01 POST apps,200,OK,Thread Group 1-2,true,1349,2560,3,3,780,daii-KWRW21,0,0
+1722539765737,784,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2512,3,3,0,daii-KWRW21,0,0
+1722539766582,270,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-3,true,2280,412,3,3,270,daii-KWRW21,0,0
+1722539767973,552,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-2,true,1382,6802,3,3,552,daii-KWRW21,0,0
+1722539768067,907,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-3,true,4902,1428,3,3,136,daii-KWRW21,0,0
+1722539768542,1381,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1088,1388,3,3,1381,daii-KWRW21,0,0
+1722539769812,841,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-2,true,933,2512,2,2,0,daii-KWRW21,0,0
+1722539771336,297,AP21 01 POST apps,200,OK,Thread Group 1-3,true,1349,2560,2,2,297,daii-KWRW21,0,0
+1722539772718,1481,AP02 01 GET logout,200,OK,Thread Group 1-2,true,1088,1388,2,2,1481,daii-KWRW21,0,0
+1722539774060,265,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-3,true,1382,6802,1,1,265,daii-KWRW21,0,0
+1722539776123,898,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-3,true,933,2512,1,1,0,daii-KWRW21,0,0
+1722539779430,1607,AP02 01 GET logout,200,OK,Thread Group 1-3,true,1088,1388,1,1,1607,daii-KWRW21,0,0
+1727301640142,426,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,526,1,1,426,daii-KWRW21,0,210
+1727301747878,770,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2421,412,1,1,768,daii-KWRW21,0,266
+1727301751386,1633,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6123,1428,1,1,340,daii-KWRW21,0,0
+1727301755043,836,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,836,daii-KWRW21,0,48
+1727301758805,409,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,409,daii-KWRW21,0,0
+1727301761198,1128,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1727301764020,193,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727301765990,224,AP21 05 GET apps,200,OK,Thread Group 1-1,true,72678,2415,1,1,208,daii-KWRW21,0,0
+1727301768938,151,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,150,daii-KWRW21,0,0
+1727301771252,605,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1410,2474,1,1,603,daii-KWRW21,0,0
+1727301773664,323,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72223,2431,1,1,318,daii-KWRW21,0,0
+1727301776964,3415,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,3414,daii-KWRW21,0,0
+1727301887139,609,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2421,412,1,1,608,daii-KWRW21,0,126
+1727301889413,1704,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6331,1428,1,1,336,daii-KWRW21,0,0
+1727301893510,769,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,769,daii-KWRW21,0,70
+1727301895968,329,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,329,daii-KWRW21,0,0
+1727301898880,905,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1727301902022,251,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727301904761,252,AP21 05 GET apps,200,OK,Thread Group 1-1,true,73343,2415,1,1,227,daii-KWRW21,0,0
+1727301907206,180,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,180,daii-KWRW21,0,0
+1727301909939,707,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1407,2474,1,1,706,daii-KWRW21,0,0
+1727301912107,220,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72888,2431,1,1,213,daii-KWRW21,0,0
+1727301915064,892,AP21 20 DELETE apps appAlias,204,No Content,Thread Group 1-1,true,933,2483,1,1,0,daii-KWRW21,0,0
+1727301918018,2151,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2150,daii-KWRW21,0,0
+1727302191743,646,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2420,412,1,1,646,daii-KWRW21,0,185
+1727302193776,1986,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6334,1428,1,1,316,daii-KWRW21,0,0
+1727302197451,813,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,813,daii-KWRW21,0,53
+1727302199562,547,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,546,daii-KWRW21,0,0
+1727302202542,1029,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1727302205379,194,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727302208390,255,AP21 05 GET apps,200,OK,Thread Group 1-1,true,73343,2415,1,1,239,daii-KWRW21,0,0
+1727302211153,206,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,206,daii-KWRW21,0,0
+1727302212550,295,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1403,2474,1,1,294,daii-KWRW21,0,0
+1727302215390,255,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72888,2431,1,1,223,daii-KWRW21,0,0
+1727302217765,2185,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2185,daii-KWRW21,0,0
+1727307914139,475,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2258,403,1,1,475,daii-KWRW21,0,403
+1727307917045,684,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4755,1442,1,1,310,daii-KWRW21,0,0
+1727307920104,180,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,532,1,1,180,daii-KWRW21,0,51
+1727389334093,364,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2256,400,1,1,364,daii-KWRW21,0,285
+1727389335849,704,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4753,1441,1,1,321,daii-KWRW21,0,0
+1727389338566,242,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,533,1,1,241,daii-KWRW21,0,60
+1727389401054,667,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2418,412,1,1,667,daii-KWRW21,0,145
+1727389402849,1734,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6409,1428,1,1,385,daii-KWRW21,0,0
+1727389406683,761,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,761,daii-KWRW21,0,48
+1727389409234,550,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,550,daii-KWRW21,0,0
+1727389411770,1662,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2518,1,1,0,daii-KWRW21,0,0
+1727389416429,214,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727389417816,277,AP21 05 GET apps,200,OK,Thread Group 1-1,true,73537,2415,1,1,255,daii-KWRW21,0,0
+1727389419604,147,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1173,2505,1,1,147,daii-KWRW21,0,0
+1727389422152,531,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1411,2474,1,1,531,daii-KWRW21,0,0
+1727389424970,233,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,73553,2431,1,1,209,daii-KWRW21,0,0
+1727389427138,770,AP21 20 DELETE apps appAlias,204,No Content,Thread Group 1-1,true,933,2483,1,1,0,daii-KWRW21,0,0
+1727389429953,3350,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,3350,daii-KWRW21,0,0
+1727393139109,382,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2256,400,1,1,381,daii-KWRW21,0,313
+1727393140918,582,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4753,1441,1,1,262,daii-KWRW21,0,0
+1727393143327,202,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,533,1,1,202,daii-KWRW21,0,54
+1727393174249,587,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2421,412,1,1,587,daii-KWRW21,0,123
+1727393177755,1476,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6123,1428,1,1,420,daii-KWRW21,0,0
+1727393181503,623,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,623,daii-KWRW21,0,67
+1727393184497,264,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,264,daii-KWRW21,0,0
+1727393187197,1332,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2518,1,1,0,daii-KWRW21,0,0
+1727393190243,201,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727393192786,287,AP21 05 GET apps,200,OK,Thread Group 1-1,true,73537,2415,1,1,236,daii-KWRW21,0,0
+1727393194926,131,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1173,2505,1,1,130,daii-KWRW21,0,0
+1727393196812,483,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1416,2474,1,1,483,daii-KWRW21,0,0
+1727393198952,237,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,73553,2431,1,1,214,daii-KWRW21,0,0
+1727393200540,707,AP21 20 DELETE apps appAlias,204,No Content,Thread Group 1-1,true,933,2483,1,1,0,daii-KWRW21,0,0
+1727393202329,2238,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2238,daii-KWRW21,0,0
+1727465760620,845,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2420,412,1,1,843,daii-KWRW21,0,421
+1727465762559,1646,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6122,1428,1,1,338,daii-KWRW21,0,0
+1727465767017,404,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,404,daii-KWRW21,0,46
+1727465768555,617,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,617,daii-KWRW21,0,0
+1727465772091,953,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1727465775428,198,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1727465777402,200,AP21 05 GET apps,200,OK,Thread Group 1-1,true,72207,2415,1,1,179,daii-KWRW21,0,0
+1727465780505,181,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,179,daii-KWRW21,0,0
+1727465782271,312,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1411,2474,1,1,312,daii-KWRW21,0,0
+1727465784464,200,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72223,2431,1,1,181,daii-KWRW21,0,0
+1727465786709,742,AP21 20 DELETE apps appAlias,204,No Content,Thread Group 1-1,true,933,2483,1,1,0,daii-KWRW21,0,0
+1727465789982,2227,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2227,daii-KWRW21,0,0
+1750203542053,263,AP22 01 GET apps appAlias,401,Unauthorized,Thread Group 2-1,false,849,456,1,2,262,daii-KWRW21,0,94
+1750203543086,289,AP21 01 POST apps,401,Unauthorized,Thread Group 1-1,false,849,526,1,1,288,daii-KWRW21,0,88
+1750203581954,786,AP03 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2493,453,1,2,785,daii-KWRW21,0,455
+1750203584134,566,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2456,412,1,2,566,daii-KWRW21,0,159
+1750203584503,1591,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,6376,1540,1,2,353,daii-KWRW21,0,0
+1750203586906,1160,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6226,1428,1,2,330,daii-KWRW21,0,0
+1750203588106,693,AP22 01 GET apps appAlias,200,OK,Thread Group 2-1,true,3577,2593,1,2,692,daii-KWRW21,0,78
+1750203589464,635,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,2,635,daii-KWRW21,0,87
+1750203590600,190,AP22 02 GET apps appAlias roles,200,OK,Thread Group 2-1,true,1181,2599,1,2,190,daii-KWRW21,0,0
+1750203592430,272,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,2,272,daii-KWRW21,0,0
+1750203592630,194,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 2-1,true,1174,2622,1,2,194,daii-KWRW21,0,0
+1750203595205,944,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,2,0,daii-KWRW21,0,0
+1750203595489,2483,AP05 01 GET logout,200,OK,Thread Group 2-1,true,1231,1442,1,2,2483,daii-KWRW21,0,0
+1750203599146,241,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1750203602312,296,AP21 05 GET apps,200,OK,Thread Group 1-1,true,70264,2415,1,1,290,daii-KWRW21,0,0
+1750203603966,187,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,187,daii-KWRW21,0,0
+1750203605562,793,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1411,2474,1,1,792,daii-KWRW21,0,0
+1750203608869,272,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,70280,2431,1,1,241,daii-KWRW21,0,0
+1750203611653,1801,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,1801,daii-KWRW21,0,0
+1750204112893,709,AP03 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2495,453,1,2,708,daii-KWRW21,0,444
+1750204113414,575,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2458,412,1,2,575,daii-KWRW21,0,173
+1750204115956,1292,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,6376,1540,1,2,160,daii-KWRW21,0,0
+1750204118320,675,AP22 01 GET apps appAlias,200,OK,Thread Group 2-1,true,3577,2593,1,2,673,daii-KWRW21,0,88
+1750204116153,4171,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6227,1428,1,2,317,daii-KWRW21,0,0
+1750204120616,337,AP22 02 GET apps appAlias roles,200,OK,Thread Group 2-1,true,1182,2599,1,2,336,daii-KWRW21,0,0
+1750204122181,190,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 2-1,true,1174,2622,1,2,190,daii-KWRW21,0,0
+1750204123190,661,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,2,661,daii-KWRW21,0,72
+1750204126708,360,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,2,360,daii-KWRW21,0,0
+1750204123914,3263,AP05 01 GET logout,200,OK,Thread Group 2-1,true,1231,1442,1,2,3263,daii-KWRW21,0,0
+1750204129751,951,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1750204133234,244,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1750204135801,280,AP21 05 GET apps,200,OK,Thread Group 1-1,true,70929,2415,1,1,273,daii-KWRW21,0,0
+1750204138375,331,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1173,2505,1,1,331,daii-KWRW21,0,0
+1750204140778,313,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1422,2474,1,1,313,daii-KWRW21,0,0
+1750204142189,266,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,70945,2431,1,1,265,daii-KWRW21,0,0
+1750204143663,1943,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,1943,daii-KWRW21,0,0
+1750204997112,858,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2458,412,1,1,857,daii-KWRW21,0,445
+1750205000263,1674,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6228,1428,1,1,405,daii-KWRW21,0,0
+1750205003481,817,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,817,daii-KWRW21,0,90
+1750205005427,880,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,880,daii-KWRW21,0,0
+1750205007864,1087,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2518,1,1,0,daii-KWRW21,0,0
+1750205010624,209,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1750205012422,237,AP21 05 GET apps,200,OK,Thread Group 1-1,true,71594,2415,1,1,215,daii-KWRW21,0,0
+1750205014240,155,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,154,daii-KWRW21,0,0
+1750205017347,281,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1423,2474,1,1,280,daii-KWRW21,0,0
+1750205018865,267,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,71610,2431,1,1,245,daii-KWRW21,0,0
+1750205020324,2060,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2060,daii-KWRW21,0,0
+1750205497046,894,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2458,412,1,1,893,daii-KWRW21,0,401
+1750205500272,2744,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6227,1428,1,1,428,daii-KWRW21,0,0
+1750205505545,731,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2566,1,1,731,daii-KWRW21,0,88
+1750205508165,316,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6808,1,1,316,daii-KWRW21,0,0
+1750205510169,1505,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,934,2518,1,1,0,daii-KWRW21,0,0
+1750205512928,231,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2582,1,1,0,daii-KWRW21,0,0
+1750205514793,258,AP21 05 GET apps,200,OK,Thread Group 1-1,true,72259,2415,1,1,232,daii-KWRW21,0,0
+1750205517861,177,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1174,2505,1,1,176,daii-KWRW21,0,0
+1750205520551,633,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1428,2474,1,1,633,daii-KWRW21,0,0
+1750205523724,246,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72275,2431,1,1,231,daii-KWRW21,0,0
+1750205525877,2154,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1231,1394,1,1,2154,daii-KWRW21,0,0
+1750978127484,566,AP00 01 POST okta api v1 authn,400,Bad Request,Thread Group 1-1,false,2051,400,1,1,565,daii-KWRW21,0,495
+1750978170635,580,AP00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2216,412,1,1,580,daii-KWRW21,0,154
+1750978173467,1633,AP00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6732,1428,1,1,331,daii-KWRW21,0,0
+1750978177562,777,AP21 01 POST apps,200,OK,Thread Group 1-1,true,1349,2746,1,1,777,daii-KWRW21,0,67
+1750978180056,905,AP21 02 PUT apps appAlias,200,OK,Thread Group 1-1,true,1382,6988,1,1,904,daii-KWRW21,0,0
+1750978182376,965,AP21 03 PUT apps appAlias deploy,204,No Content,Thread Group 1-1,true,933,2698,1,1,0,daii-KWRW21,0,0
+1750978184599,206,AP21 04 PUT apps appAlias infra-assets,204,No Content,Thread Group 1-1,true,932,2762,1,1,0,daii-KWRW21,0,0
+1750978187193,513,AP21 05 GET apps,200,OK,Thread Group 1-1,true,72259,2595,1,1,508,daii-KWRW21,0,0
+1750978190253,192,AP21 07 GET apps appAlias infra-assets,200,OK,Thread Group 1-1,true,1172,2685,1,1,192,daii-KWRW21,0,0
+1750978192802,580,AP21 08 GET apps appAlias dependencies,200,OK,Thread Group 1-1,true,1411,2654,1,1,580,daii-KWRW21,0,0
+1750978195421,314,AP21 06 GET apps status,200,OK,Thread Group 1-1,true,72275,2611,1,1,312,daii-KWRW21,0,0
+1750978198555,759,AP02 01 GET logout,200,OK,Thread Group 1-1,true,1425,1574,1,1,759,daii-KWRW21,0,0
+1750978219621,401,AP03 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2252,453,1,1,401,daii-KWRW21,0,166
+1750978222577,1347,AP03 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6871,1528,1,1,325,daii-KWRW21,0,0
+1750978226897,614,AP22 01 GET apps appAlias,200,OK,Thread Group 1-1,true,3577,2772,1,1,612,daii-KWRW21,0,76
+1750978229095,190,AP22 02 GET apps appAlias roles,200,OK,Thread Group 1-1,true,1182,2778,1,1,189,daii-KWRW21,0,0
+1750978231916,194,AP22 03 GET apps appAlias roles roleName claims,200,OK,Thread Group 1-1,true,1174,2801,1,1,193,daii-KWRW21,0,0
+1750978234167,783,AP05 01 GET logout,200,OK,Thread Group 1-1,true,1425,1622,1,1,783,daii-KWRW21,0,0

@@ -1,0 +1,65 @@
+
+modules:
+  nose:
+    ignore-unknown-actions: true
+  cloud:
+    token: 'APIKEYID:APIKEYSECRET'
+
+execution:
+- executor: selenium
+  scenario: platform demo ui-Selenium
+  iterations: LOOPCOUNT
+  concurrency: NUMBEROFUSERS
+  hold-for: DURATION
+  ramp-up: RAMPUPPERIOD
+  locations:
+    LOCATION: 1
+
+scenarios:
+  platform demo ui-Selenium:
+    browser: Chrome
+    headless: HEADLESS
+    timeout: 60s
+    think-time: THINKTIME
+    requests:
+    - label: Navigate
+      actions:
+      - go(PROTOCOL://SERVERURL:PORT/login?navigateTo=%2F)
+    - label: Login
+      actions:
+      - clickByCSS(input[data-e2e-label='loginUserName'])
+      - typeByCSS(input[data-e2e-label='loginUserName']): "USERNAME"
+      - clickByCSS(input[data-e2e-label='loginPassword'])
+      - typeByCSS(input[data-e2e-label='loginPassword']): "PASSWORD"
+      - clickByCSS(button[data-e2e-label='loginButton'])
+    - label: ListPatient
+      actions:
+      - clickByCSS(button[data-e2e-label='patientListButton'])
+    - label: AddPatient
+      actions:
+      - clickByCSS(button[data-e2e-label='addPatientButton'])
+    - label: Logout
+      actions:
+      - clickByCSS(button[data-e2e-label='Logout'])
+
+reporting:
+- module: final-stats
+  summary: true
+  percentile: true
+  failed-label: true
+  test-duration: true
+  dump-xml: testdata.xml
+  dump-csv: testdata.csv
+- module: blazemeter
+  report-name: Taurus test report
+  test: Taurus test
+  project: Taurus test project
+- module: passfail
+  criteria:
+  - avg-rt > 5s, stop as failed
+  - fail > 1%, stop as failed
+
+settings:
+  check-interval: 5s
+  artifacts: TaurusResult
+

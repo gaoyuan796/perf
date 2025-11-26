@@ -1,0 +1,253 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+awsCredentialsSBId = "${params.awsCredentialsSBId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsSBId}"
+
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "cicd.user.platform.npperf", name: "awsCredentialsId"),
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsSBId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "auth.traefik.intperf.platform.navify.com", name: "trfkUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "logoutUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "100", name: "thinkMin"),
+        string(defaultValue: "5000", name: "thinkTime"),
+        string(defaultValue: "5000", name: "cmThink"),
+        string(defaultValue: "10", name: "numberOfUsers"),
+        string(defaultValue: "10", name: "cmThread"),
+        string(defaultValue: "3", name: "byoipThread"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Auth Service", name: "nodeName"),
+        string(defaultValue: "us-west-2%3A242085232894%3Amjzusbyda3", name: "gwId"),
+        string(defaultValue: "roche", name: "xNavifyTenant"),
+        string(defaultValue: "/api/v1/auth", name: "apiPath"),
+        string(defaultValue: "platform-auth-service", name: "trfkPath"),
+        string(defaultValue: "/api/v1", name: "byoipPath"),
+        string(defaultValue: "", name: "byoipCredentialSecret1"),
+        string(defaultValue: "", name: "byoipCredentialSecret2"),
+        string(defaultValue: "", name: "byoipCredentialSecret3"),
+        string(defaultValue: "2fefb4ba-469b-4648-b5ff-bceba54e74a7", name: "oidcClientId"),
+        string(defaultValue: "MmZlZmI0YmEtNDY5Yi00NjQ4LWI1ZmYtYmNlYmE1NGU3NGE3OjJYZlIyd0FubEVmaWNOU05WQlRF", name: "oidcAuthorization"),
+        string(defaultValue: "aac3966f-328b-46b7-b988-d9c1d920f370", name: "client_id"),
+        string(defaultValue: "YWFjMzk2NmYtMzI4Yi00NmI3LWI5ODgtZDljMWQ5MjBmMzcwOjlVY3ljdUppbVdzbHlpS005Rm1U", name: "oidcAuthCM"),
+        string(defaultValue: "https://oauth.pstmn.io/v1/callback", name: "redirect_uri"),
+        string(defaultValue: "true", name: "listener"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "8840b73c-9250-4e85-9dd2-abee99901a27", name: "pkceClientId"),
+        string(defaultValue: "6hQWE5q_cRbP65Ynrq5JUB1ZDUIIYc-l9Vi23w9LTeA", name: "pkceCodeChallenge"),
+        string(defaultValue: "VW2FyMqCbrU4n5WuHa0lK0geHtWm8JJWuLlosmoQUqn", name: "pkceCodeVerifier"),
+        string(defaultValue: "navify-perf-platform.okta.com", name: "oktaUrl"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+        string(defaultValue: "https%3A%2F%2Fapi.intperf.platform.navify.com%2Fapi/v1/auth/login", name: "redirectUrl"),
+        string(defaultValue: "0", name: "au01_01_cnt"),
+        string(defaultValue: "1", name: "au01_02_cnt"),
+        string(defaultValue: "1", name: "au01_03_cnt"),
+        string(defaultValue: "5", name: "au03_01_cnt"),
+        string(defaultValue: "1", name: "au04_01_cnt"),
+        string(defaultValue: "5", name: "od02_03_cnt"),
+        string(defaultValue: "5", name: "od02_05_cnt"),
+        string(defaultValue: "5", name: "od02_06_cnt"),
+        string(defaultValue: "5", name: "od02_07_cnt"),
+        string(defaultValue: "5", name: "od03_03_cnt"),
+        string(defaultValue: "5", name: "od03_05_cnt"),
+        string(defaultValue: "5", name: "od03_06_cnt"),
+        string(defaultValue: "5", name: "od03_07_cnt"),
+        string(defaultValue: "5", name: "cm01_06_cnt"),
+        string(defaultValue: "5", name: "cm01_08_cnt"),
+        string(defaultValue: "10", name: "loopThread"),
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd platform-auth-service
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listTenantUser.csv platform-auth-service/performance-test/listTenantUser.csv
+                    cp performance-test/gmailapi/credentials1.json platform-auth-service/performance-test/credentials1.json
+                    cp performance-test/gmailapi/credentials2.json platform-auth-service/performance-test/credentials2.json
+                    cp performance-test/gmailapi/credentials3.json platform-auth-service/performance-test/credentials3.json
+                    cp performance-test/gmailapi/build/libs/gmailapi-1.0.jar platform-auth-service/performance-test/gmailapi-1.0.jar
+                    cp -r performance-test/gmailapi/tokens1 platform-auth-service/performance-test/tokens1
+                    cp -r performance-test/gmailapi/tokens2 platform-auth-service/performance-test/tokens2
+                    cp -r performance-test/gmailapi/tokens3 platform-auth-service/performance-test/tokens3
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd platform-auth-service/performance-test
+
+                    sed -i "s/PROTOCOL/${protocol}/g" AuthService.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" AuthService.csv
+                    sed -i "s/TRFKURL/${trfkUrl}/g" AuthService.csv
+                    sed -i "s/LOGOUTURL/${logoutUrl}/g" AuthService.csv
+                    sed -i "s/PORT/${port}/g" AuthService.csv
+                    sed -i "s/THINKMIN/${thinkMin}/g" AuthService.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" AuthService.csv
+                    sed -i "s/CMTHINK/${cmThink}/g" AuthService.csv
+                    sed -i "s/GWID/${gwId}/g" AuthService.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" AuthService.csv
+                    sed -i "s+PATH+${apiPath}+g" AuthService.csv
+                    sed -i "s+TRFKPTH+${trfkPath}+g" AuthService.csv
+                    sed -i "s+BYOIPPTH+${byoipPath}+g" AuthService.csv
+                    sed -i "s+OIDCCLIENTID+${oidcClientId}+g" AuthService.csv
+                    sed -i "s+OIDCAUTHORIZATION+${oidcAuthorization}+g" AuthService.csv
+                    sed -i "s+CLIENT_ID+${client_id}+g" AuthService.csv
+                    sed -i "s+OIDCAUTHCM+${oidcAuthCM}+g" AuthService.csv
+                    sed -i "s+REDIRECT_URI+${redirect_uri}+g" AuthService.csv
+                    sed -i "s/PKCECLIENTID/${pkceClientId}/g" AuthService.csv
+                    sed -i "s/PKCECODECHALLENGE/${pkceCodeChallenge}/g" AuthService.csv
+                    sed -i "s/PKCECODEVERIFIER/${pkceCodeVerifier}/g" AuthService.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" AuthService.csv
+                    sed -i "s/PASSWORD/${password}/g" AuthService.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" AuthService.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" AuthService.csv
+                    sed -i "s+AU01_01_CNT+${au01_01_cnt}+g" AuthService.csv
+                    sed -i "s+AU01_02_CNT+${au01_02_cnt}+g" AuthService.csv
+                    sed -i "s+AU01_03_CNT+${au01_03_cnt}+g" AuthService.csv
+                    sed -i "s+AU03_01_CNT+${au03_01_cnt}+g" AuthService.csv
+                    sed -i "s+AU04_01_CNT+${au04_01_cnt}+g" AuthService.csv
+                    sed -i "s+OD02_03_CNT+${od02_03_cnt}+g" AuthService.csv
+                    sed -i "s+OD02_05_CNT+${od02_05_cnt}+g" AuthService.csv
+                    sed -i "s+OD02_06_CNT+${od02_06_cnt}+g" AuthService.csv
+                    sed -i "s+OD02_07_CNT+${od02_07_cnt}+g" AuthService.csv
+                    sed -i "s+OD03_03_CNT+${od03_03_cnt}+g" AuthService.csv
+                    sed -i "s+OD03_05_CNT+${od03_05_cnt}+g" AuthService.csv
+                    sed -i "s+OD03_06_CNT+${od03_06_cnt}+g" AuthService.csv
+                    sed -i "s+OD03_07_CNT+${od03_07_cnt}+g" AuthService.csv
+                    sed -i "s+CM01_06_CNT+${cm01_06_cnt}+g" AuthService.csv
+                    sed -i "s+CM01_08_CNT+${cm01_08_cnt}+g" AuthService.csv
+                    sed -i "s+LOOPTHREAD+${loopThread}+g" AuthService.csv
+
+                    cat AuthService.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/CMTHREAD/${cmThread}/g" jmeter.properties
+                    sed -i "s/BYOIPTHREAD/${byoipThread}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/CREDENTIALS1SECRET/${byoipCredentialSecret1}/g" credentials1.json 
+                    sed -i "s/CREDENTIALS2SECRET/${byoipCredentialSecret2}/g" credentials2.json 
+                    sed -i "s/CREDENTIALS3SECRET/${byoipCredentialSecret3}/g" credentials3.json 
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" AuthService.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" AuthService.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" AuthService.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" AuthService.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" AuthService.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" AuthService.jmx
+
+                    sed -i "s/LOGINOUT/true/g" AuthService.jmx
+
+                '''
+
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                    docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                        dir('platform-auth-service/performance-test') {
+                            docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("-u root:root --entrypoint= "){ 
+       
+                                sh '''
+      
+                                    #!/bin/bash
+     
+                                    # Execute JMeter command
+                                    set -e
+    
+                                    echo "START Running Jmeter on `date`"
+                                    echo "jmeter args=$@"
+    
+                                    # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                    EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+    
+    
+                                    jmeter -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t AuthService.jmx 2>&1 | tee jmeter.out
+    
+                                    echo "END Running Jmeter on `date`"
+                                ''' 
+                            } 
+                        }
+                    }
+                }
+
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+                sh '''
+                    cd platform-auth-service/performance-test
+                    find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+
+                '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("platform-auth-service") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'platform-auth-service.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

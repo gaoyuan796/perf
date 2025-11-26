@@ -1,0 +1,273 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsId}"
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+perf_test_password_credentialId = 'PerformanceTestPassword'
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+influxdb_password = 'perf_influxdb_password'
+
+properties([
+    parameters([
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "api.demo.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "logoutUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "serverUrlA"),
+        string(defaultValue: "api.intperf.audit.platform.navify.com", name: "serverUrlB"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "10000", name: "thinkTime"),
+        string(defaultValue: "10", name: "numberOfUsers"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Demo App", name: "nodeName"),
+        string(defaultValue: "Authorization", name: "tokenHttpHeader"),
+        string(defaultValue: "npdemo", name: "xNavifyTenant"),
+        string(defaultValue: "newauditms", name: "xNavifyTenantB"),
+        string(defaultValue: "helloworld/platform-demo-service", name: "apiPath"),
+        string(defaultValue: "/api/v1/auth", name: "pathA"),
+        string(defaultValue: "/api/v1/audit-service", name: "pathB"),
+        string(defaultValue: "cb30ae69-4879-46dc-af10-0a6c11ea3bc3", name: "oidcClientId"),
+        string(defaultValue: "Y2IzMGFlNjktNDg3OS00NmRjLWFmMTAtMGE2YzExZWEzYmMzOlp4R3p1MGQ3Q0ZrRWl1YW1RNlk5", name: "oidcAuthorization"),
+        string(defaultValue: "1bcbebb8-28a0-401b-a8d9-0722f69dcfe9", name: "smartClientId"),
+        string(defaultValue: "MWJjYmViYjgtMjhhMC00MDFiLWE4ZDktMDcyMmY2OWRjZmU5Om1TcGtrZFdEUEU5REtJMnNnS1Zm", name: "smartAuthorization"),
+        string(defaultValue: "navify-perf-platform.okta.com", name: "oktaUrl"),
+        string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+        string(defaultValue: "eyJwcm92aWRlclR5cGUiOiJva3RhIiwiYXV0aHJlcUlkIjpudWxsLCJyZXR1cm5CeSI6InBvc3RNZXNzYWdlIiwicmV0dXJuVG8iOm51bGwsImFwcEFsaWFzIjoibnBkZW1vIiwidGVuYW50QWxpYXMiOiJucGRlbW8iLCJyYW5kb20iOiJra2hsMWoxY2h6ZSJ9", name: "state"),
+        string(defaultValue: "https%3A%2F%2Fapi.intperf.platform.navify.com%2Fapi/v1/auth/login", name: "redirectUrl"),
+        string(defaultValue: "dev-95194474.okta.com", name: "lprOktaUrl"),
+        string(defaultValue: "0oa1f86eaenN5ROFB5d7", name: "lprOktaClientId"),
+        string(defaultValue: "eyJwcm92aWRlclR5cGUiOiAib2t0YSIsICJyZXR1cm5CeSI6ICJwb3N0TWVzc2FnZSIsICJhcHBBbGlhcyI6ICJucGRlbW8iLCAidGVuYW50QWxpYXMiOiAibHByLWRlbW8ifQ==", name: "lprState"),
+        string(defaultValue: "MG9hMWY4NmVhZW5ONVJPRkI1ZDc6UkZJcHE2SW9Lc1ZNSGxQX3J6bk0zYWxoYWpEMnNhNnBVdjhvVXcwNw==", name: "lprAuthorization"),
+        string(defaultValue: "aus1f9abrbGhrpxKc5d7", name: "lprIssuer"),
+        string(defaultValue: "YmJmNjVkZjItNWI0Yy00Mzg3LWEzZTMtOGRmODIwMTQ5MjY4OmtxNkNZdEI1Q3lvMGdEeTVYd21C", name: "lprBasicAuth"),
+        string(defaultValue: "lpr-demo", name: "lprTenant"),
+        string(defaultValue: "true", name: "listener"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "10", name: "loopThread")
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd navify-platform-demo-service
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listDemoUser.csv navify-platform-demo-service/performanceTest/listDemoUser.csv
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd navify-platform-demo-service/performanceTest
+
+                    sed -i "s/PROTOCOL/${protocol}/g" HelloWorld.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" HelloWorld.csv
+                    sed -i "s/SRVURLA/${serverUrlA}/g" HelloWorld.csv
+                    sed -i "s/SRVURLB/${serverUrlB}/g" HelloWorld.csv
+                    sed -i "s/LOGOUTURL/${logoutUrl}/g" HelloWorld.csv
+                    sed -i "s/PORT/${port}/g" HelloWorld.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" HelloWorld.csv
+                    sed -i "s/TOKENHTTPHEADER/${tokenHttpHeader}/g" HelloWorld.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" HelloWorld.csv
+                    sed -i "s/XNAVIFYTNB/${xNavifyTenantB}/g" HelloWorld.csv
+                    sed -i "s+PATH+${apiPath}+g" HelloWorld.csv
+                    sed -i "s+PTHA+${pathA}+g" HelloWorld.csv
+                    sed -i "s+PTHB+${pathB}+g" HelloWorld.csv
+                    sed -i "s+OIDCCLIENTID+${oidcClientId}+g" HelloWorld.csv
+                    sed -i "s+OIDCAUTHORIZATION+${oidcAuthorization}+g" HelloWorld.csv
+                    sed -i "s+SMARTCLIENTID+${smartClientId}+g" HelloWorld.csv
+                    sed -i "s+SMARTAUTHORIZATION+${smartAuthorization}+g" HelloWorld.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" HelloWorld.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" HelloWorld.csv
+                    sed -i "s+STATE+${state}+g" HelloWorld.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" HelloWorld.csv
+                    sed -i "s+OKTALPRURL+${lprOktaUrl}+g" HelloWorld.csv
+                    sed -i "s+OKTALPRCLIENTID+${lprOktaClientId}+g" HelloWorld.csv
+                    sed -i "s+LPRST+${lprState}+g" HelloWorld.csv
+                    sed -i "s+LPRAUTH+${lprAuthorization}+g" HelloWorld.csv
+                    sed -i "s+LPRISSUER+${lprIssuer}+g" HelloWorld.csv
+                    sed -i "s+LPRBASICAUTH+${lprBasicAuth}+g" HelloWorld.csv
+                    sed -i "s+LPRTENANT+${lprTenant}+g" HelloWorld.csv
+                    sed -i "s+LOOPTHREAD+${loopThread}+g" HelloWorld.csv
+
+                    cat HelloWorld.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" HelloWorld.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" HelloWorld.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" HelloWorld.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" HelloWorld.jmx
+
+                    sed -i "s/OIDCTEST/true/g" HelloWorld.jmx
+                    sed -i "s/LPRTEST/true/g" HelloWorld.jmx
+
+                '''
+
+                /*run_jmeter()*/
+                /*withCredentials([string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd'), string(credentialsId: perf_test_password_credentialId , variable: 'perftest_pwd')]) {
+                    sh '''
+                        cd navify-platform-demo-service/performanceTest
+                        docker run --mount src=`pwd`,target=/data,type=bind 632051273742.dkr.ecr.us-west-2.amazonaws.com/ddo-jenkins-slave-jmeter-python -p jmeter.properties -n -t HelloWorld.jmx 2>&1 | tee jmeter.out
+                        ~/jmeter/apache-jmeter-5.6.3/bin/jmeter.sh -JinfluxdbPwd=${influx_pwd} -JperftestPwd=${perftest_pwd} -p jmeter.properties -n -t HelloWorld.jmx 2>&1 | tee jmeter.out
+                    '''
+                }*/
+
+
+                withCredentials([string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd'), string(credentialsId: perf_test_password_credentialId , variable: 'perftest_pwd')]) {
+                    docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                        dir('performance-test/environments/' + rocheStack + '/DemoApp') {
+                            docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("--mount src=/opt/jenkins-slave/workspace/platform/pf_qa/PerformanceTest/" + environment + "/PT-Perf-DemoApp-Script/navify-platform-demo-service/performanceTest,target=/data,type=bind -u root:root --entrypoint= "){
+       
+                                sh '''
+
+                                    #!/bin/bash
+
+                                    # inspired by https://github.com/justb4/docker-jmeter/blob/master/entrypoint.sh
+
+                                    ls ${JMETER_CUSTOM_PLUGINS_FOLDER}
+
+                                    if [ -d $JMETER_CUSTOM_PLUGINS_FOLDER ]
+                                    then
+                                        for plugin in ${JMETER_CUSTOM_PLUGINS_FOLDER}/*.jar; do
+                                            cp $plugin ${JMETER_HOME}/lib/ext
+                                        done;
+                                    fi
+                                    ls ${JMETER_HOME}/lib/ext
+
+                                    # Execute JMeter command
+                                    set -e
+                                    freeMem=`awk '/MemAvailable/ { print int($2/1024) }' /proc/meminfo`
+
+                                    [[ -z ${JVM_XMN} ]] && JVM_XMN=$(($freeMem/10*2))
+                                    [[ -z ${JVM_XMS} ]] && JVM_XMS=$(($freeMem/10*8))
+                                    [[ -z ${JVM_XMX} ]] && JVM_XMX=$(($freeMem/10*8))
+
+                                    export JVM_ARGS="-Xmn${JVM_XMN}m -Xms${JVM_XMS}m -Xmx${JVM_XMX}m"
+
+
+
+                                    echo "START Running Jmeter on `date`"
+                                    echo "jmeter args=$@"
+
+                                    # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                    EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+
+
+                                    pwd
+                                    cd /data 
+                                    jmeter.sh -JinfluxdbPwd=${influx_pwd} -JperftestPwd=${perftest_pwd} -p jmeter.properties -n -t HelloWorld.jmx 2>&1 | tee jmeter.out
+                                    ls -lrt
+
+                                    echo "END Running Jmeter on `date`"
+                                '''
+                            }
+                        }
+                    }
+                }
+
+
+
+
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+            sh '''
+                cd .. 
+                find . -type d -mtime +7 -name '*ws-cleanup*' -print0 | xargs -r0 rm -rf
+            '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("navify-platform-demo-service") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'navify-platform-demo-service.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+}
+
+def run_jmeter() {
+
+    dir ("performance-test") {
+                    withCredentials([[$class : 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {       
+                        docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                                docker.image('ddo-jenkins-slave-jmeter-python:test').inside('--mount src=/opt/jenkins-slave/workspace/platform/pf_qa/PerformanceTest/IntPerf/PT-Perf-DemoApp-Script/navify-platform-demo-service/performanceTest,target=/data,type=bind -u root:root --entrypoint= '){
+                                    stage('Build and Verify') {
+        
+                                        sh '''
+
+                                            cd /data
+                                            pwd
+                                            /opt/apache-jmeter-5.6.3/bin/jmeter -p jmeter.properties -n -t HelloWorld.jmx 2>&1 | tee jmeter.out
+
+                                            ls -lrt
+
+                                        '''
+                                    }
+                                }
+                           
+                        }
+                    }
+
+
+            }
+
+}
+

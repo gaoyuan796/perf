@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+
+<httpSample t="601" it="0" lt="601" ct="48" ts="1714674858071" s="false" lb="ES01 02 POST search events" rc="400" rm="Bad Request" tn="Thread Group 2-1" dt="text" de="" by="1167" sby="2489" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Thu, 02 May 2024 18:34:18 GMT
+Content-Type: application/json
+Content-Length: 175
+Connection: keep-alive
+x-amzn-requestid: b3e9e7a9-bc4b-4691-bffc-da7b2870941a
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-amzn-remapped-content-length: 175
+x-envoy-upstream-service-time: 19
+x-amz-apigw-id: XJ9qpFq8PHcEPcA=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6633dcaa-32280f981e78cfd5137b5841
+pragma: no-cache
+x-amzn-remapped-date: Thu, 02 May 2024 18:34:18 GMT
+x-cache: Error from cloudfront
+via: 1.1 358e63d59d1ffece8f5b2a43b8a2a0bc.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: SSFXm71cVTsjSVLUL56OBeexDQPIW2_uTeJ6f95Iexi1ULtCKk654Q==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 87da1ac7cef21601-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJtNWh6aW9pNEctcTlfV0k5Uko4LURmZ2tJNTVtd21CendpYmdRU191blpVIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlNaVkVoRnQxekJlUE1YZU9ZU0pWN0hGUjlFbUNoakJvSVhlMFVIa0wtTFEub2FyNDVmaXh1c0VLaGFsZnQzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNDY3NDg1NSwiZXhwIjoxNzE0Njc2NjU1LCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTQ2NzQ4NTEsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.TZqR48yfvLAt-Z0OjKaL4j9HocU_A1LEq-9GXmgPLqy05IXUWOLlvN_Fr84iadJg70Ye6s5w_WgpFT42uQdW-v-jaXaQTeg3oXDtH987I_tVgv6pSqB0yndk6fk5eaEIMtBNYKAV3O94jwdo0G0rcvrMMwGOUETr102x3tqPPp-wa-Y0EvI-L4B_jGpB8HRlXiBvgQkcdeUmjsnryxbenjgiluAANiL_Bg99OIAPit5fOMUPni4rHDqRjGdXExjueeHdB291SoY2d1Kxtq5de_2l_CRITOcPekYIYNVZv4cYstW8uUoOo-eiShmoK4UHUX0ziIwM2g4WUaYOj7KgUg
+Content-Length: 149
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+
+<httpSample t="315" it="0" lt="315" ct="52" ts="1715014816258" s="false" lb="ES01 02 POST search events" rc="400" rm="Bad Request" tn="Thread Group 2-1" dt="text" de="" by="1167" sby="2489" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Mon, 06 May 2024 17:00:16 GMT
+Content-Type: application/json
+Content-Length: 175
+Connection: keep-alive
+x-amzn-requestid: be9167e3-8181-4003-8f17-678cfb3a6524
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-amzn-remapped-content-length: 175
+x-envoy-upstream-service-time: 12
+x-amz-apigw-id: XW7pHHBCPHcEs0Q=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-66390ca0-6eb0d20d51d9b85a11902803
+pragma: no-cache
+x-amzn-remapped-date: Mon, 06 May 2024 17:00:16 GMT
+x-cache: Error from cloudfront
+via: 1.1 aa3ead3f0583b4108c5719aa29e2ecc8.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: UjO0pqKdx3Xrni67uQkfqnQlWBFFgvVN7U8WKRfdi3oMT15Zvxipdg==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 87fa868a9b72cf19-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjRqQVBHWk5GWTF3M3hVaDNVUV8tVHV5Y3ZzZ3FsRS0yQzhkR0gwRXFTdnMub2FyNDV0cXl1MHZlVEdIZTUzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTAxNDgxNCwiZXhwIjoxNzE1MDE2NjE0LCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbInByb2ZpbGUiLCJvZmZsaW5lX2FjY2VzcyIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3MTUwMTQ4MTEsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.FnCtMSljVAqp5KEBhfGqVhiJArikcc9uoLQTPs01FHVykE9SVIVj1x9Enuk9TnPoYt8-O7nvEbsH-zFWRe9anwN6e9P9AAPvHNISyWbxlzZY3S5x9UiJqQ_XelQfcpVh9OPcjaECcBtrT0_vscpL8JvQAHsK23Ef-ahGjZS5xWfyr-mWS4OwWgA5uVzp4NzbfDfmp-4mrvnyV6n7rN7XWSOC6V3PtZJiAV53fzQrb-Tkk3baX893tdaMJPpWo1anDrjt1NjMTqLJgAd9QJxFpt1P5p6rcIyxpU9Zm-EmDKOZI2hjaTX8qDAzyyrsUnorCVUHJkOHBnF1c3mI60zHZw
+Content-Length: 149
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+
+<httpSample t="748" it="0" lt="748" ct="48" ts="1715102973227" s="false" lb="ES01 02 POST search events" rc="400" rm="Bad Request" tn="Thread Group 2-1" dt="text" de="" by="1167" sby="2489" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Tue, 07 May 2024 17:29:34 GMT
+Content-Type: application/json
+Content-Length: 175
+Connection: keep-alive
+x-amzn-requestid: f7312bc7-e71e-4371-b917-a2b45ed67b46
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-amzn-remapped-content-length: 175
+x-envoy-upstream-service-time: 17
+x-amz-apigw-id: XaS3oGg8vHcEtXQ=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-663a64fd-6596271427cb49ac6e0e1d2b
+pragma: no-cache
+x-amzn-remapped-date: Tue, 07 May 2024 17:29:33 GMT
+x-cache: Error from cloudfront
+via: 1.1 188e78960502f402bcdf825ba82688e2.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: fDjGYdzlKqB-jYeopBxQm8KEtmmRqCBFZgz34za_nw4GT7GZJwMygg==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8802eecf68e4cf45-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULks2LVZIcGNSb0RNZjB0SFVUbE1Lel9lTldfSWVZMHVPVl9JZ3VXSFlHMDgub2FyNDV6MHhxOWE4dEpkR3kzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTEwMjk2OSwiZXhwIjoxNzE1MTA0NzY5LCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbInByb2ZpbGUiLCJvZmZsaW5lX2FjY2VzcyIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3MTUxMDI5NjMsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.b9li7278ZqwVJYuLc_U0otkHW35QjcaiCXH1IR_CD8BQMVVuDG7UzqwFzH6a2fjRsUf_UaOS7W_KyP8EREPypL3riV5xfAZZxqW5_DRvpcRPUCHmMCR92cmBl9zMelXs6fBsVu7j1P9Y8vI2mQdp5MjhmmMkrfK0FGIMb2ROxEECPchkp566JFUgABT1yIhpS8iD9nSNuJps8XlwBtNF14hxtzsOCCOzQZn6G0Nqz05LZewIFB7jAQllAP17MwIvMDplexPqVYyx60OagPtoV2HMARFm8L4mGmiEignS-N6uZVHwIm900ywzrp1M1Tc4Q69XHWsSoZX_Xc5QrpqCLw
+Content-Length: 149
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+
+<httpSample t="1145" it="0" lt="1145" ct="57" ts="1715103534631" s="false" lb="ES01 02 POST search events" rc="400" rm="Bad Request" tn="Thread Group 2-1" dt="text" de="" by="1911" sby="2491" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Tue, 07 May 2024 17:38:55 GMT
+Content-Type: application/json
+Content-Length: 918
+Connection: keep-alive
+x-amzn-requestid: 89f32a47-7888-4f97-9279-a0bb2f592ebd
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-amzn-remapped-content-length: 918
+x-envoy-upstream-service-time: 695
+x-amz-apigw-id: XaUPXF8NPHcEosQ=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-663a672e-3b9bd7ca25ee98397c26a04d
+pragma: no-cache
+x-amzn-remapped-date: Tue, 07 May 2024 17:38:55 GMT
+x-cache: Error from cloudfront
+via: 1.1 23ad473482cbcecf7ea47ad47c955886.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: kldb3Cu801g5yxYshbBJKvqaWq_VgF5F4wz-TC-samaXRMbvQC-7Rw==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8802fc845903158a-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkNOWGc1cWF5bUVjNnc0MHlpRDVicUMyRnZuNVFJZXg3b3VKR1o3N2NOWDgub2FyNDV6MzZrY08ySGVVQ2QzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTEwMzUzMCwiZXhwIjoxNzE1MTA1MzMwLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwicHJvZmlsZSIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3MTUxMDM1MjUsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.adilDEtA4nFugDJSsCg_WLKoM_Cg1-yL5FC4wn1pziNXEyaZBqRAHp0ml9YLU3F210-poXBzbPu19wDIojqcCL-UUg85dbxTT1CCR60S71u5GSS0nD-7-RkIG0KeASa1Z8vHSUBL7e7gx66lR6krIdfXc2biaiJjfseI2LCbl1Eou6o39pddy8MkXDL3uUIDC6auV-Bw8UjSICjde7YydbIynE_MNvutIM4DnFDRIdVpnUY5ifc2vl4t2JfHRORZwLcfEctO91fyL1sKwo6VSs1xe8J-vctIeyeOhAC-0VMx4Le8nIzUPKriw9zNgKoEaPbg4lHIxiUmWuPLhopYJg
+Content-Length: 151
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+
+
+
+
+
+
+
+<httpSample t="331" it="0" lt="331" ct="51" ts="1715622645294" s="false" lb="ES01 02 POST search events tenantAlias" rc="200" rm="OK" tn="Thread Group 2-1" dt="text" de="" by="944" sby="2489" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Mon, 13 May 2024 17:50:45 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: 7910e614-ae4c-48bd-93ed-792f74d0831e
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 9
+x-amz-apigw-id: XuHmZGpjPHcEpEw=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-664252f5-6942da212cb87f024758402f
+pragma: no-cache
+x-amzn-remapped-date: Mon, 13 May 2024 17:50:45 GMT
+x-cache: Miss from cloudfront
+via: 1.1 7668594243430279f10ff22912314ba4.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: dFwl1dVN0aprCx5abCGW40nhq52Hn8tya4KeOmvGcWbjsZmI3lPrdQ==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 88347e1dd9ec1598-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkpDeEF2ZlZiMmtfbjVxMVI0YWhMZEFNdW9xajZUaHhnUFpfMHNyUXpfeU0ub2FyNDZtbTViaU1MMk1HYjIzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTYyMjY0MSwiZXhwIjoxNzE1NjI0NDQxLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2MjI2MzcsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.OH5d6FnbhKtLfx_Uo8Ik6kNMBeOJAOwqoLWc5VZUj3p0QTjkAlQGiymPLA-rQFpwyjBIKtlTFsAJfn3-5tWLDtmsGLz6iMd_b_EcpDmQg2ZcuNiXC2esd23TuuyNZE1e_dlOwWrNi7-JLrHE97GG8eO2NqM-xa4tKD6EyTgzeu4vSkubw9l-HF6szOsbvAUXK4bT7jnyyfxDoDSDYtSEQHzfShErjGaYot8DinCObymVgYCTu90cEU75_-my7Xg0_MSZVcv_ouMrlcnmEAzM6O0T5YIcCJYCg2av7NWL5IjitXU82lmlC8VFYkpwZZBe8IY3TvYDSjTSxCzETEV6-w
+Content-Length: 149
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+<httpSample t="482" it="0" lt="482" ct="58" ts="1715622645146" s="false" lb="ES01 01 POST search events me" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" de="" by="945" sby="2343" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Mon, 13 May 2024 17:50:45 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: ec901625-3ed3-4c2b-89ac-56904fdedfde
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 10
+x-amz-apigw-id: XuHmYEg5vHcEkLA=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-664252f5-5f7147b80c64ad531d7c3bf8
+pragma: no-cache
+x-amzn-remapped-date: Mon, 13 May 2024 17:50:45 GMT
+x-cache: Miss from cloudfront
+via: 1.1 f67abd22fb9935f360cd6b568deabdf0.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: gJ3ldNzfNJm6y2Uaa9B8IWwPZPOroNBXdlHPlqCr7RzFET8Zr8vJLA==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 88347e1cff9bd041-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULktLNTNvc0RpUW5qdkhaUDkyeHh1OC1XN0V1UUtpbTZpM3lLSTItdVZPYjAub2FyNDZtbHlnOEJvVGw4V3UzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTYyMjY0MSwiZXhwIjoxNzE1NjI0NDQxLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdW54ZnQxcGp4U1lac2Q1MzU2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwicHJvZmlsZSIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3MTU2MjI2MzgsInN1YiI6InJvY2hlcHJpbWFyeXVzZXJAeWFob28uY29tIn0.C3NodgGKJs8V6_XOS-xVxFiliwFSPtE838Zm9Ai1i9ymqhlJlWHecwguGFZEtNxePHs2doTgyoJXA_tnRwce8leSZ5z6bF0u9nEalpvgdOUydiOHBSLSYkvaMhzpW2-IQoRApkF7yQOVKaC1Le-iLiZ6QbHnuysBQIuvxrlPr3zE2UMxaYGhgU6gZgfHEO_4HG9ReEOrSW_8CdsnG6cZYAsIAtO88hx-27frJduL4InxrUaayEXWE2yH1TikX3UO7krCvpGJ9xrwwCk1jg-RcY18MqY4T4nu01f6B5Cng-yDYbmyr_lA4x9voj_8qkllbq2lNUySgtzgNEoPdZgaKg
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+<httpSample t="182" it="0" lt="182" ct="0" ts="1715622647319" s="false" lb="ES01 03 POST search events tenantId" rc="200" rm="OK" tn="Thread Group 2-1" dt="text" de="" by="945" sby="2507" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Mon, 13 May 2024 17:50:47 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: 607bbfd0-55f0-4ca3-ad26-75961adbedb2
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 10
+x-amz-apigw-id: XuHmtEMavHcEDVA=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-664252f7-1367c76a139dc770340d8454
+pragma: no-cache
+x-amzn-remapped-date: Mon, 13 May 2024 17:50:47 GMT
+x-cache: Miss from cloudfront
+via: 1.1 7668594243430279f10ff22912314ba4.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: 9_kdgYhbtymphxiALoIo6pAf5o74fuQ9oDm_6MqKegHCKDrzPgtNVw==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 88347e2a3d9b1598-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkpDeEF2ZlZiMmtfbjVxMVI0YWhMZEFNdW9xajZUaHhnUFpfMHNyUXpfeU0ub2FyNDZtbTViaU1MMk1HYjIzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTYyMjY0MSwiZXhwIjoxNzE1NjI0NDQxLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2MjI2MzcsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.OH5d6FnbhKtLfx_Uo8Ik6kNMBeOJAOwqoLWc5VZUj3p0QTjkAlQGiymPLA-rQFpwyjBIKtlTFsAJfn3-5tWLDtmsGLz6iMd_b_EcpDmQg2ZcuNiXC2esd23TuuyNZE1e_dlOwWrNi7-JLrHE97GG8eO2NqM-xa4tKD6EyTgzeu4vSkubw9l-HF6szOsbvAUXK4bT7jnyyfxDoDSDYtSEQHzfShErjGaYot8DinCObymVgYCTu90cEU75_-my7Xg0_MSZVcv_ouMrlcnmEAzM6O0T5YIcCJYCg2av7NWL5IjitXU82lmlC8VFYkpwZZBe8IY3TvYDSjTSxCzETEV6-w
+Content-Length: 167
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+
+<httpSample t="891" it="0" lt="891" ct="46" ts="1715665626430" s="false" lb="ES01 02 POST search events tenantAlias" rc="200" rm="OK" tn="Thread Group 2-1" dt="text" de="" by="946" sby="2489" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Tue, 14 May 2024 05:47:07 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: c3f827f1-5167-4436-97f0-85e5d7056382
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 180
+x-amz-apigw-id: XvwiNELJPHcES1w=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6642fada-17e0f346613906047a8c2c50
+pragma: no-cache
+x-amzn-remapped-date: Tue, 14 May 2024 05:47:07 GMT
+x-cache: Miss from cloudfront
+via: 1.1 23ad473482cbcecf7ea47ad47c955886.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: zf0ZKMRztyGWvDTxe3-_TtQO1-djWT-StMG9g9ighPBNEtn7vq5iYg==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 88389775ac3a67a7-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlVyd1JfNVFETm5LTThKb1ZJT242Z0swaUhRbFJIZzZpY1V6aVh4dDhsUEUub2FyNDZvd2J4Yk1ZVkhZVFAzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTY2NTYyMywiZXhwIjoxNzE1NjY3NDIzLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2NjU2MjEsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.Lrwwg72rtnNRUkcAMlast2Tvh5DNG7dDSabcPLW609QWrbzAV682ZZEWACviqcXKCRfqDzWCJxZHS97X7FZsEUehRVRb8IoTw9JP8cQ1McdMa9vW01Y7xxvlySxn_Nj5urZU5uIQgLQwTmduv6sMVtjESSFouN9qK-7qe9lqqShdKc5p8WJorpr4BSsuQxJn8nU6wZXbmqMg0-_2Ql-mWo3NQnDhGUTAnoBymtL2tBXe9Cs4WDQpUPhoR_pUznLcwRTm-4WO5GPhJO2HJfTyVwEANi6dCUeArFErKxy4EtPsVI7iOD7gXCuLyVsX9zxOVS3RaULu47mCG8BCRevLyQ
+Content-Length: 149
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+<httpSample t="312" it="0" lt="311" ct="0" ts="1715665628543" s="false" lb="ES01 03 POST search events tenantId" rc="200" rm="OK" tn="Thread Group 2-1" dt="text" de="" by="946" sby="2507" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Tue, 14 May 2024 05:47:08 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: cc691439-12e4-4f6f-9e4b-ee87ab466648
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 138
+x-amz-apigw-id: XvwihEzHvHcEXjQ=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6642fadc-59c6d43150ef7ef53e023ba8
+pragma: no-cache
+x-amzn-remapped-date: Tue, 14 May 2024 05:47:08 GMT
+x-cache: Miss from cloudfront
+via: 1.1 23ad473482cbcecf7ea47ad47c955886.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: ZCasH6n_lONLK45zXjvxDPuL3lk4vtsv0vW_3uKMXdiNd0T-YeiUAg==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8838978288d167a7-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: shs20190918120002057
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlVyd1JfNVFETm5LTThKb1ZJT242Z0swaUhRbFJIZzZpY1V6aVh4dDhsUEUub2FyNDZvd2J4Yk1ZVkhZVFAzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTY2NTYyMywiZXhwIjoxNzE1NjY3NDIzLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdTFkaXk5bHNGM3RuZ3U3MzU3Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2NjU2MjEsInN1YiI6ImluaXRwZXJmcm9jaGUrdGVuYW50YWRtaW5wZXJmdGVzdDIwMTkwOTE4MTIwMDAyLjA1N18yQGdtYWlsLmNvbSJ9.Lrwwg72rtnNRUkcAMlast2Tvh5DNG7dDSabcPLW609QWrbzAV682ZZEWACviqcXKCRfqDzWCJxZHS97X7FZsEUehRVRb8IoTw9JP8cQ1McdMa9vW01Y7xxvlySxn_Nj5urZU5uIQgLQwTmduv6sMVtjESSFouN9qK-7qe9lqqShdKc5p8WJorpr4BSsuQxJn8nU6wZXbmqMg0-_2Ql-mWo3NQnDhGUTAnoBymtL2tBXe9Cs4WDQpUPhoR_pUznLcwRTm-4WO5GPhJO2HJfTyVwEANi6dCUeArFErKxy4EtPsVI7iOD7gXCuLyVsX9zxOVS3RaULu47mCG8BCRevLyQ
+Content-Length: 167
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events</java.net.URL>
+</httpSample>
+<httpSample t="706" it="0" lt="706" ct="48" ts="1715665629557" s="false" lb="ES01 01 POST search events me" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" de="" by="945" sby="2343" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Tue, 14 May 2024 05:47:10 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: 34f8d869-eb3f-4682-b77f-3b58882f6dfa
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 16
+x-amz-apigw-id: XvwisGmuPHcECxA=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6642fadd-601c35ec7f239236767ab6fa
+pragma: no-cache
+x-amzn-remapped-date: Tue, 14 May 2024 05:47:10 GMT
+x-cache: Miss from cloudfront
+via: 1.1 546f1a6cf093f647d0add0b2e5d6ccf4.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: fsw_r8iFN8qGF1ryeOmbbr5XQ4K-P2cGvctj7fctdlj8WtS02ekvVw==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 88389789290c9836-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjducFR2YmpyaGgtNnhWYUVBTV9SdGNzVVV3Q1FlMHpPQWUyY2RER1VZcE0ub2FyNDZvdnZzZ0hQamFPbUIzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTY2NTYyNiwiZXhwIjoxNzE1NjY3NDI2LCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdW54ZnQxcGp4U1lac2Q1MzU2Iiwic2NwIjpbIm9wZW5pZCIsIm9mZmxpbmVfYWNjZXNzIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2NjU2MjIsInN1YiI6InJvY2hlcHJpbWFyeXVzZXJAeWFob28uY29tIn0.R3cQjSZDkk5Bpi25rh8YvBDRTYx836HB3715cmNZPav6b4mhN59ulxTmbVImmUo88xZHTXe1099GBP51kmkLNxBy4AE4Zc-2YgzyA8ha_u4_rVHJRumy3545IJg9dq9bqWSoi5pgbKTSaFV4tLR5apIioG_5tdrCjIEp0odzcz2LySX8P-66FQfA5_-S4pTw4kE7BSyqWUZMnTbhl6ZwICbQ-y7Ru06nNndCX0e9CMTZvK4SNaQpzECjlCbkI0dmM3rEyszxUOb56iCbvl26QYOjA-PaWluEcTe1UeSNBIlAX7Gcmtx2LzJGqxpRdVRRgrfiyPhuhnd4kb_7kq7uNg
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+<httpSample t="709" it="0" lt="709" ct="51" ts="1715667004553" s="false" lb="ES01 01 POST search events me" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" de="" by="945" sby="2208" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Tue, 14 May 2024 06:10:05 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: 0367c29b-d89a-4e47-8a85-acbd985f9109
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 83
+x-amz-apigw-id: Xvz5iG7MvHcEZTw=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6643003c-3ccd9d9648760a451e9c1770
+pragma: no-cache
+x-amzn-remapped-date: Tue, 14 May 2024 06:10:05 GMT
+x-cache: Miss from cloudfront
+via: 1.1 d64475c5f9123e31ee554a0c3c292f08.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: 444E16CBgXmqzHFWOKAs7XGejZ41t-IQbkG7UYPsPrfTqmp-6aQ76w==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8838b91afb3d7af2-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULnJQdjBpV0Ntb0cwVExBQVFJb3F3b1hSTGE1UGM4SHBkMVI2NC1fVlhmTjAub2FyNDZveDQ0OHI4dmpmWEozNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTY2NzAwMSwiZXhwIjoxNzE1NjY4ODAxLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdW54ZnQxcGp4U1lac2Q1MzU2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3MTU2NjY5ODIsInN1YiI6InJvY2hlcHJpbWFyeXVzZXJAeWFob28uY29tIn0.RFE0u4qimhUkM5OJYzQyrg9Zls5mQ7OnnxDtAk958nk9dKu1lsMNPWyzf5SXrgGVk7oXaDRSZ4Wm0sX76Rb74ji61ylKuZK4Kq9nH8r7sLVfaWa78EWyxyFt2Vy-4zxXT2yVDR2VS06RWxTpmfBJ4W3vQsQaAFbho9LY6qFsRoTdIqhPFpqu8DV53ntWidZ5a9TXn6OdIKi2_3ySBQ0Vx1zIZno78SBhqohUc8Fcv5cs2DSOTmTS4bW2Ji4_I_UrW0k30K0vUQWdXfXsJj7fntVpGpBt2UucW83FRGQdKQsWtuYfVuG5CBcaWZ2mIpnABHO4V8l-BGH1MRoJ_r-2Pw
+Content-Length: 4
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+<httpSample t="430" it="0" lt="430" ct="52" ts="1715706175021" s="false" lb="ES01 01 POST search events me" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" de="" by="945" sby="2343" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Date: Tue, 14 May 2024 17:02:55 GMT
+Content-Type: application/json
+Content-Length: 2
+Connection: keep-alive
+x-amzn-requestid: fe969b3d-d871-4d78-8590-b82358d63e2f
+referrer-policy: no-referrer
+x-xss-protection: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+x-envoy-upstream-service-time: 10
+x-amz-apigw-id: XxTh7GSVvHcEXPg=
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+x-amzn-remapped-server: istio-envoy
+x-content-type-options: nosniff
+expires: 0
+x-amzn-trace-id: Root=1-6643993f-79689e6337845ad31a4a6bbc
+pragma: no-cache
+x-amzn-remapped-date: Tue, 14 May 2024 17:02:55 GMT
+x-cache: Miss from cloudfront
+via: 1.1 aa3ead3f0583b4108c5719aa29e2ecc8.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: 3401UerKfX_LhV0QAwtMtQHnClwRxJKoM4IXI4jMPgxI974PWIWVnA==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 883c756a9be1168c-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJPNjB0QUZWUkx1V0tmQ2x3WXptYXpsMUtQcHQyX1laSDN3SGF2cVRWYnprIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkFqd1BtYy1xZExadHNRU1VVS2lzakpqdGM1b0N0Zm1SWkJNbWlvUHB4S2sub2FyNDZyN3d2d1F2bkJLQ3EzNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcxNTcwNjE3MiwiZXhwIjoxNzE1NzA3OTcyLCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdW54ZnQxcGp4U1lac2Q1MzU2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwicHJvZmlsZSIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3MTU3MDYxNjksInN1YiI6InJvY2hlcHJpbWFyeXVzZXJAeWFob28uY29tIn0.dCyzwozqQ_8cfMOq1RPh8jB8eFGWaqIdsqh76gDoMwtYLZz5aA4PL4q6E1EQ-z5p3UEWdvXKlTY_c-RNZUU0v36sHTgZmSKOjExMBIgTj7aEL0mkFnG3nQ0dWSoFKOdES3_LP7ZuB-uZV6uzOQxuD-xSa-oqFabI_miO-6nHHYEyESSWqvsHFcGGNdmoMBodOP2ilLPuGmmznJhdNZnxi2Ln4QCewJ1gVV8bxlW_CASNqXS0YHhRKTMBf7G-70YF9V15K-Zoql4Tlkzr7JKMWmy9SpUg4u01QlJ5JhRmQxI0NBnvCg8vZ2lkq8clsbbgNoDtdKVZzD-C55S8g1MEwQ
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+
+
+<httpSample t="485" it="0" lt="485" ct="89" ts="1729117715285" s="false" lb="ES00 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="2155" sby="281" ng="1" na="2">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:28:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: affc365eef7294eb95fd5925a1a2957b
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 598
+x-rate-limit-reset: 1729117775
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=8C6A9A5DD7C36CFF3AA8CE903D459175; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+<httpSample t="214" it="0" lt="214" ct="25" ts="1729117721012" s="false" lb="ES01 01 POST search events me" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="849" sby="380" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:28:41 GMT
+Content-Type: application/json
+Content-Length: 129
+Connection: keep-alive
+access-control-allow-credentials: true
+x-amzn-requestid: e21fb892-d23c-4cc3-8e55-2dc4cf9b3423
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-amzn-errortype: UnauthorizedException
+x-amz-apigw-id: fw6j_EGMvHcEKcA=
+x-amzn-trace-id: Root=1-67103e19-551dc9f52e45ce767b4878e9
+x-cache: Error from cloudfront
+via: 1.1 7668594243430279f10ff22912314ba4.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: TNbyBeTIZMPmumhbIzrMN3DdWOa9Hl7ZjHVZZte3nZnXuX52DGt9Dg==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8d3b7bbcbe169828-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer NOT_FOUND
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+<httpSample t="313" it="0" lt="313" ct="107" ts="1729117777422" s="false" lb="ES00 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="2363" sby="281" ng="1" na="2">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:29:37 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 58580fa6e73f7a1df0ddf337e7d30730
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;; report-uri https://oktacsp.report-uri.com/r/t/csp/enforce; report-to csp
+report-to: {&quot;group&quot;:&quot;csp&quot;,&quot;max_age&quot;:31536000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://oktacsp.report-uri.com/a/t/g&quot;}],&quot;include_subdomains&quot;:true}
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 599
+x-rate-limit-reset: 1729117837
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=BB58F191215DEF6F0649FFB1DD27C4DD; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+<httpSample t="155" it="0" lt="154" ct="32" ts="1729117780432" s="false" lb="ES01 01 POST search events me" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="849" sby="380" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:29:40 GMT
+Content-Type: application/json
+Content-Length: 129
+Connection: keep-alive
+access-control-allow-credentials: true
+x-amzn-requestid: f7f6de03-fc47-4359-bd55-8c884a553e97
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-amzn-errortype: UnauthorizedException
+x-amz-apigw-id: fw6tQEshvHcEQoA=
+x-amzn-trace-id: Root=1-67103e54-06f979e514ea49bd57a6bbbe
+x-cache: Error from cloudfront
+via: 1.1 8309a274a116732f82ddcbb1f86e3614.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: _wrqlI03bYUbvvgZPKaI-Py3jagrI1CKdWH5o--g9ffhyOz9e2d6Jw==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8d3b7d302b2967e5-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer NOT_FOUND
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+<httpSample t="606" it="0" lt="606" ct="91" ts="1729118871305" s="false" lb="ES00 01 POST okta api v1 authn" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="2155" sby="281" ng="1" na="2">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:47:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 559ec4097e9b5938f592d0c321518dd8
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 598
+x-rate-limit-reset: 1729118930
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=D43B5C0B4BF5DC5409DEB912977F62C5; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+<httpSample t="160" it="0" lt="160" ct="21" ts="1729118876746" s="false" lb="ES01 01 POST search events me" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="849" sby="380" ng="1" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>no event retured</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Wed, 16 Oct 2024 22:47:56 GMT
+Content-Type: application/json
+Content-Length: 129
+Connection: keep-alive
+access-control-allow-credentials: true
+x-amzn-requestid: e4c04ed9-2ca0-4c1d-b865-2af497ed385f
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-amzn-errortype: UnauthorizedException
+x-amz-apigw-id: fw9YkEusPHcEmrw=
+x-amzn-trace-id: Root=1-6710429c-4e1bf4170e4f00da5bd592f9
+x-cache: Error from cloudfront
+via: 1.1 ea1862352a6a71b0da7914ad100ea890.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: 6baQLpN2xIVKpGd0AfcnbEQWKBy4PC3v8tTT5Z4-L66aAMf6Q5znUQ==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8d3b97f43fcd17c4-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Authorization: Bearer NOT_FOUND
+Content-Length: 137
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/search/events/me</java.net.URL>
+</httpSample>
+
+</testResults>

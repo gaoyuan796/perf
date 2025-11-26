@@ -1,0 +1,2 @@
+protocol,serverUrl,port,cleintId,oidcAuth,apiPath,redirect_uri,username,password,thinkTime,waitTime
+PROTOCOL,SERVERURL,PORT,CLIENTID,OIDCAUTH,APIPATH,REDIRECTURI,USERNAME,PASSWORD,THINKTIME,WAITTIME

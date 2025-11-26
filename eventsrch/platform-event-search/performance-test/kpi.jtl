@@ -1,0 +1,188 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1714173247739,1428,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,1427,daii-KWRW21,0,1173
+1714173249023,376,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,376,daii-KWRW21,0,128
+1714173251757,880,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,137,daii-KWRW21,0,0
+1714173250927,1710,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,176,daii-KWRW21,0,0
+1714173254930,471,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8339,2343,1,2,468,daii-KWRW21,0,57
+1714173255589,427,ES01 02 POST search events,200,OK,Thread Group 2-1,true,9295,2489,1,2,423,daii-KWRW21,0,47
+1714173257609,2396,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,2395,daii-KWRW21,0,0
+1714173258295,4286,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,4286,daii-KWRW21,0,0
+1714674849950,783,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,782,daii-KWRW21,0,162
+1714674851190,456,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,456,daii-KWRW21,0,108
+1714674852299,2083,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,472,daii-KWRW21,0,0
+1714674854370,1270,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,389,daii-KWRW21,0,0
+1714674857275,1358,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8093,2343,1,2,1356,daii-KWRW21,0,55
+1714674858071,601,ES01 02 POST search events,400,Bad Request,Thread Group 2-1,false,1167,2489,1,2,601,daii-KWRW21,0,48
+1714674860218,2956,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,2956,daii-KWRW21,0,0
+1714674861382,4892,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,4892,daii-KWRW21,0,0
+1715014811340,487,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,487,daii-KWRW21,0,235
+1715014811335,602,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,601,daii-KWRW21,0,241
+1715014813668,1017,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,184,daii-KWRW21,0,0
+1715014814559,754,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,133,daii-KWRW21,0,0
+1715014816258,315,ES01 02 POST search events,400,Bad Request,Thread Group 2-1,false,1167,2489,1,2,315,daii-KWRW21,0,52
+1715014816612,530,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8092,2343,1,2,528,daii-KWRW21,0,42
+1715014818089,1027,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,1027,daii-KWRW21,0,0
+1715014819226,1395,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,1395,daii-KWRW21,0,0
+1715102963436,666,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,666,daii-KWRW21,0,209
+1715102964519,684,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,684,daii-KWRW21,0,124
+1715102966676,1809,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,330,daii-KWRW21,0,0
+1715102967069,4079,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,334,daii-KWRW21,0,0
+1715102970879,451,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8092,2343,1,2,450,daii-KWRW21,0,48
+1715102973227,748,ES01 02 POST search events,400,Bad Request,Thread Group 2-1,false,1167,2489,1,2,748,daii-KWRW21,0,48
+1715102973681,3091,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,3090,daii-KWRW21,0,0
+1715102975575,4957,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,4957,daii-KWRW21,0,0
+1715103524007,903,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,903,daii-KWRW21,0,352
+1715103525337,459,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,459,daii-KWRW21,0,127
+1715103527269,1579,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,352,daii-KWRW21,0,0
+1715103530247,758,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8093,2343,1,2,758,daii-KWRW21,0,52
+1715103527737,4199,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,182,daii-KWRW21,0,0
+1715103534631,1145,ES01 02 POST search events,400,Bad Request,Thread Group 2-1,false,1911,2491,1,2,1145,daii-KWRW21,0,57
+1715103533086,3301,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,3300,daii-KWRW21,0,0
+1715103538540,1970,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,1969,daii-KWRW21,0,0
+1715104593473,580,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,580,daii-KWRW21,0,217
+1715104593828,673,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,673,daii-KWRW21,0,144
+1715104595673,1674,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,368,daii-KWRW21,0,0
+1715104597099,1447,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,316,daii-KWRW21,0,0
+1715104598418,1094,ES01 02 POST search events,200,OK,Thread Group 2-1,true,9049,2507,1,2,1093,daii-KWRW21,0,52
+1715104600611,668,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8092,2343,1,2,667,daii-KWRW21,0,54
+1715104600715,3446,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,3445,daii-KWRW21,0,0
+1715104604234,2163,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,2163,daii-KWRW21,0,0
+1715192877605,1681,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,1680,daii-KWRW21,0,1406
+1715192878843,604,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,603,daii-KWRW21,0,168
+1715192881106,1729,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,481,daii-KWRW21,0,0
+1715192883984,984,ES01 02 POST search events,200,OK,Thread Group 2-1,true,9295,2507,1,2,983,daii-KWRW21,0,61
+1715192881894,4517,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,410,daii-KWRW21,0,0
+1715192889340,857,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8340,2343,1,2,851,daii-KWRW21,0,64
+1715192887803,3105,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,3105,daii-KWRW21,0,0
+1715192891345,2221,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,2221,daii-KWRW21,0,0
+1715283047208,759,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,759,daii-KWRW21,0,316
+1715283048119,371,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,371,daii-KWRW21,0,112
+1715283050428,1801,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,348,daii-KWRW21,0,0
+1715283050346,2198,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,344,daii-KWRW21,0,0
+1715283053489,23934,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9231,2489,1,2,23931,daii-KWRW21,0,60
+1715283054639,23469,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8275,2343,1,2,23468,daii-KWRW21,0,57
+1715283079671,1051,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9229,2507,1,2,1050,daii-KWRW21,0,0
+1715283079253,3180,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,3179,daii-KWRW21,0,0
+1715283083667,1840,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,1840,daii-KWRW21,0,0
+1715283155641,726,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,726,daii-KWRW21,0,148
+1715283156508,380,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,377,daii-KWRW21,0,109
+1715283157978,1588,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,437,daii-KWRW21,0,0
+1715283159064,1608,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,315,daii-KWRW21,0,0
+1715283162282,25425,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8275,2343,1,2,25424,daii-KWRW21,0,51
+1715283162035,27163,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9231,2489,1,2,27162,daii-KWRW21,0,56
+1715283191804,406,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9229,2507,1,2,405,daii-KWRW21,0,0
+1715283190522,2095,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,2095,daii-KWRW21,0,0
+1715283195538,1177,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2309,304,1,2,1176,daii-KWRW21,0,0
+1715283194941,2030,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,2030,daii-KWRW21,0,0
+1715283198678,1517,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4787,1178,1,1,316,daii-KWRW21,0,0
+1715283261890,673,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,672,daii-KWRW21,0,131
+1715283263032,361,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,360,daii-KWRW21,0,119
+1715283263593,1409,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,323,daii-KWRW21,0,0
+1715283266804,776,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,773,daii-KWRW21,0,50
+1715283265999,1582,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,451,daii-KWRW21,0,0
+1715283269807,389,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8273,2343,1,2,388,daii-KWRW21,0,0
+1715283269906,1053,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9229,2489,1,2,1052,daii-KWRW21,0,54
+1715283272292,407,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,406,daii-KWRW21,0,0
+1715283273120,188,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,2,177,daii-KWRW21,0,0
+1715283274258,283,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,282,daii-KWRW21,0,0
+1715283274938,359,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,2,358,daii-KWRW21,0,0
+1715283277139,178,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,176,daii-KWRW21,0,0
+1715283277361,143,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,2,142,daii-KWRW21,0,0
+1715283278413,210,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,208,daii-KWRW21,0,0
+1715283280116,286,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9229,2489,1,2,285,daii-KWRW21,0,0
+1715283280973,222,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,222,daii-KWRW21,0,0
+1715283282791,205,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,2,204,daii-KWRW21,0,0
+1715283282808,482,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8273,2343,1,2,482,daii-KWRW21,0,0
+1715283284013,192,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,2,192,daii-KWRW21,0,0
+1715283284461,238,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,238,daii-KWRW21,0,0
+1715283286727,273,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,2,272,daii-KWRW21,0,0
+1715283287245,254,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,254,daii-KWRW21,0,0
+1715283289918,391,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,2,390,daii-KWRW21,0,0
+1715283290493,2068,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,2068,daii-KWRW21,0,0
+1715283292972,324,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,1,323,daii-KWRW21,0,0
+1715283294954,249,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,1,248,daii-KWRW21,0,0
+1715283297005,193,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,1,192,daii-KWRW21,0,0
+1715283300174,236,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,1,233,daii-KWRW21,0,0
+1715283303161,256,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,1,255,daii-KWRW21,0,0
+1715283305130,438,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9229,2489,1,1,437,daii-KWRW21,0,0
+1715283308519,328,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9229,2507,1,1,327,daii-KWRW21,0,0
+1715283310291,206,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,1,205,daii-KWRW21,0,0
+1715283311930,294,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,1,293,daii-KWRW21,0,0
+1715283313392,368,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,1,367,daii-KWRW21,0,0
+1715283315429,379,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9229,2507,1,1,379,daii-KWRW21,0,0
+1715283318704,1971,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,1970,daii-KWRW21,0,0
+1715283412057,417,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,417,daii-KWRW21,0,108
+1715283413144,663,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,663,daii-KWRW21,0,123
+1715283413821,2298,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,498,daii-KWRW21,0,0
+1715283416069,1521,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,400,daii-KWRW21,0,0
+1715283417578,527,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9228,2489,1,2,526,daii-KWRW21,0,50
+1715283419440,262,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9228,2507,1,2,261,daii-KWRW21,0,0
+1715283420417,673,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,8272,2343,1,2,673,daii-KWRW21,0,56
+1715283421057,1695,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,1694,daii-KWRW21,0,0
+1715283423822,1764,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,1764,daii-KWRW21,0,0
+1715622637137,806,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,806,daii-KWRW21,0,392
+1715622638030,368,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,2,368,daii-KWRW21,0,102
+1715622640081,2272,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,142,daii-KWRW21,0,0
+1715622640770,1582,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,141,daii-KWRW21,0,0
+1715622645294,331,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,false,944,2489,1,2,331,daii-KWRW21,0,51
+1715622645146,482,ES01 01 POST search events me,200,OK,Thread Group 1-1,false,945,2343,1,2,482,daii-KWRW21,0,58
+1715622647319,182,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,false,945,2507,1,2,182,daii-KWRW21,0,0
+1715622646962,1118,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,1118,daii-KWRW21,0,0
+1715622650361,1203,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,1203,daii-KWRW21,0,0
+1715665620675,500,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,500,daii-KWRW21,0,164
+1715665621661,585,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2507,296,1,2,584,daii-KWRW21,0,99
+1715665623074,1689,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,347,daii-KWRW21,0,0
+1715665626430,891,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,false,946,2489,1,2,891,daii-KWRW21,0,46
+1715665623951,4198,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,328,daii-KWRW21,0,0
+1715665628543,312,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,false,946,2507,1,2,311,daii-KWRW21,0,0
+1715665629557,706,ES01 01 POST search events me,200,OK,Thread Group 1-1,false,945,2343,1,2,706,daii-KWRW21,0,48
+1715665630688,2713,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,2,2713,daii-KWRW21,0,0
+1715665631776,4658,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,4657,daii-KWRW21,0,0
+1715666965795,18180,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,1,18180,daii-KWRW21,0,15532
+1715666986616,16071,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,1,7715,daii-KWRW21,0,0
+1715667004553,709,ES01 01 POST search events me,200,OK,Thread Group 1-1,false,945,2208,1,1,709,daii-KWRW21,0,51
+1715667007695,2982,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,2981,daii-KWRW21,0,0
+1715706168882,512,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,1,512,daii-KWRW21,0,154
+1715706171980,949,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4775,1178,1,1,169,daii-KWRW21,0,0
+1715706175021,430,ES01 01 POST search events me,200,OK,Thread Group 1-1,false,945,2343,1,1,430,daii-KWRW21,0,52
+1715706177881,1320,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,1320,daii-KWRW21,0,0
+1715720855456,612,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2299,296,1,1,612,daii-KWRW21,0,156
+1715720858698,1739,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,1,377,daii-KWRW21,0,0
+1715720861674,1417,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,1682,2343,1,1,1417,daii-KWRW21,0,48
+1715720864234,3151,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,1,3150,daii-KWRW21,0,0
+1715720931553,745,ES00 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2507,296,1,2,745,daii-KWRW21,0,153
+1715720932054,409,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2341,334,1,2,409,daii-KWRW21,0,123
+1715720934580,1542,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,4937,1290,1,2,391,daii-KWRW21,0,0
+1715720934650,4517,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4776,1178,1,2,321,daii-KWRW21,0,0
+1715720939049,1933,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,1738,2489,1,2,1933,daii-KWRW21,0,432
+1715720941101,1041,ES01 01 POST search events me,200,OK,Thread Group 1-1,true,3124,2343,1,2,1040,daii-KWRW21,0,53
+1715720943710,178,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,1737,2507,1,2,178,daii-KWRW21,0,0
+1715720945138,1741,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1088,1206,1,2,1741,daii-KWRW21,0,0
+1715720946681,4908,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1088,1255,1,1,4907,daii-KWRW21,0,0
+1729117714868,428,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2558,334,1,2,427,daii-KWRW21,0,132
+1729117715285,485,ES00 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,2155,281,1,2,485,daii-KWRW21,0,89
+1729117717059,1736,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4857,1191,1,2,271,daii-KWRW21,0,0
+1729117716996,2821,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,6355,1290,1,2,330,daii-KWRW21,0,0
+1729117721012,214,ES01 01 POST search events me,401,Unauthorized,Thread Group 1-1,false,849,380,1,2,214,daii-KWRW21,0,25
+1729117723922,719,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1231,183,1,2,719,daii-KWRW21,0,0
+1729117722421,2326,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9269,2557,1,1,2324,daii-KWRW21,0,27
+1729117725790,898,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9268,2575,1,1,898,daii-KWRW21,0,0
+1729117728876,2973,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1231,1323,1,1,2973,daii-KWRW21,0,0
+1729117777422,313,ES00 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,2363,281,1,2,313,daii-KWRW21,0,107
+1729117777454,367,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2558,334,1,2,367,daii-KWRW21,0,84
+1729117779084,283,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4774,1191,1,2,79,daii-KWRW21,0,0
+1729117778881,1459,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,6563,1290,1,2,353,daii-KWRW21,0,0
+1729117780432,155,ES01 01 POST search events me,401,Unauthorized,Thread Group 1-1,false,849,380,1,2,154,daii-KWRW21,0,32
+1729117782049,760,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9174,2557,1,2,758,daii-KWRW21,0,35
+1729117783546,185,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1231,183,1,2,185,daii-KWRW21,0,0
+1729117785736,246,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9173,2575,1,1,244,daii-KWRW21,0,0
+1729117787670,2403,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1231,1323,1,1,2403,daii-KWRW21,0,0
+1729118869945,738,ES00 01 POST okta api v1 authn,200,OK,Thread Group 2-1,true,2558,334,1,2,737,daii-KWRW21,0,384
+1729118871305,606,ES00 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,2155,281,1,2,606,daii-KWRW21,0,91
+1729118872159,1818,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 2-1,true,6355,1290,1,2,364,daii-KWRW21,0,0
+1729118873809,437,ES00 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4857,1191,1,2,266,daii-KWRW21,0,0
+1729118876746,160,ES01 01 POST search events me,401,Unauthorized,Thread Group 1-1,false,849,380,1,2,160,daii-KWRW21,0,21
+1729118875508,1502,ES01 02 POST search events tenantAlias,200,OK,Thread Group 2-1,true,9080,2557,1,2,1501,daii-KWRW21,0,27
+1729118879077,607,ES01 03 POST search events tenantId,200,OK,Thread Group 2-1,true,9080,2575,1,2,606,daii-KWRW21,0,0
+1729118879901,235,ES10 01 GET logout,200,OK,Thread Group 1-1,true,1231,183,1,2,235,daii-KWRW21,0,0
+1729118881399,2283,ES10 01 GET logout,200,OK,Thread Group 2-1,true,1231,1323,1,1,2283,daii-KWRW21,0,0

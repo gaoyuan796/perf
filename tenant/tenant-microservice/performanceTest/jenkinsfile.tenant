@@ -1,0 +1,302 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+awsCredentialsSBId = "${params.awsCredentialsSBId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsSBId}"
+
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "cicd.user.platform.npperf", name: "awsCredentialsId"),
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsSBId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "logoutUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "100", name: "thinkMin"),
+        string(defaultValue: "1500", name: "thinkTime"),
+        string(defaultValue: "1500", name: "thinkUser"),
+        string(defaultValue: "1500", name: "thinkUserProfile"),
+        string(defaultValue: "30000", name: "thinkCSA"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "2", name: "tenantThread"),
+        string(defaultValue: "10", name: "tenantUserThread"),
+        string(defaultValue: "2", name: "tenantUserProfileThread"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Tenant Service", name: "nodeName"),
+        string(defaultValue: "250d8548-08a7-4bf2-8024-89d7fb8a68ec", name: "appId"),
+        string(defaultValue: "initperf-PerfTN", name: "searchTenantName"),
+        string(defaultValue: "npdemo", name: "searchTenantAlias"),
+        string(defaultValue: "roche", name: "xNavifyTenant"),
+        string(defaultValue: "shs20190918120002057", name: "svcUserTenant"),
+        string(defaultValue: "initperfroche+demouser_3@gmail.com", name: "tenantAdminUser"),
+        string(defaultValue: "initperfroche+tenantadminperftest20190918120002.057_0@gmail.com", name: "csaUser"),
+        string(defaultValue: "shs20190918120002057", name: "allUserTenant"),
+        string(defaultValue: "/api/v1", name: "apiPath"),
+        string(defaultValue: "shs20190918120002057", name: "parentTenantAlias0"),
+        string(defaultValue: "shs20190918120042-144", name: "parentTenantAlias1"),
+        string(defaultValue: "shs20190918120119-660", name: "parentTenantAlias2"),
+        string(defaultValue: "shs20190918120159-256", name: "childTenantAlias0"),
+        string(defaultValue: "shs20190918120247-830", name: "childTenantAlias1"),
+        string(defaultValue: "shs20190918120327-750", name: "childTenantAlias2"),
+        string(defaultValue: "https://dev-95194474.okta.com/oauth2/aus1f9abrbGhrpxKc5d7", name: "issuer"),
+        string(defaultValue: "430a94b5-3f4a-425a-b559-ff212c11f8e0", name: "issuerId"),
+        string(defaultValue: "https://dev-95194474.okta.com/oauth2/aus1f9c2atp1s7Z8g5d7", name: "testIssuer"),
+        string(defaultValue: "efe27d85-e50a-4e81-ad7d-a8d86223ce1a", name: "testIssuerId"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "navify-perf-platform.okta.com", name: "oktaUrl"),
+        string(defaultValue: "ian.dai+002@roche.com", name: "username"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+        string(defaultValue: "https%3A%2F%2Fapi.intperf.platform.navify.com%2Fapi/v1/auth/login", name: "redirectUrl"),
+        string(defaultValue: "10", name: "tn01_01_cnt"),
+        string(defaultValue: "5", name: "tn01_03_cnt"),
+        string(defaultValue: "5", name: "tn01_04_cnt"),
+        string(defaultValue: "5", name: "tn01_05_cnt"),
+        string(defaultValue: "1", name: "tn01_06_cnt"),
+        string(defaultValue: "10", name: "tn02_02_cnt"),
+        string(defaultValue: "10", name: "tn02_03_cnt"),
+        string(defaultValue: "5", name: "tn02_04_cnt"),
+        string(defaultValue: "5", name: "tn02_06_cnt"),
+        string(defaultValue: "5", name: "tn02_07_cnt"),
+        string(defaultValue: "5", name: "tn02_08_cnt"),
+        string(defaultValue: "1", name: "tn02_09_cnt"),
+        string(defaultValue: "1", name: "tn02_10_cnt"),
+        string(defaultValue: "1", name: "tn02_11_cnt"),
+        string(defaultValue: "25", name: "tn02_12_cnt"),
+        string(defaultValue: "80", name: "tn02_13_cnt"),
+        string(defaultValue: "1", name: "tn02_14_cnt"),
+        string(defaultValue: "5", name: "tn02_15_cnt"),
+        string(defaultValue: "10", name: "tn02_16_cnt"),
+        string(defaultValue: "1", name: "tn02_17_cnt"),
+        string(defaultValue: "1", name: "tn02_18_cnt"),
+        string(defaultValue: "1", name: "tn02_19_cnt"),
+        string(defaultValue: "25", name: "tn02_21_cnt"),
+        string(defaultValue: "5", name: "tn02_31_cnt"),
+        string(defaultValue: "5", name: "tn02_40_cnt"),
+        string(defaultValue: "5", name: "tn02_41_cnt"),
+        string(defaultValue: "20", name: "tn02_42_cnt"),
+        string(defaultValue: "1", name: "tn02_43_cnt"),
+        string(defaultValue: "10", name: "tn03_02_cnt"),
+        string(defaultValue: "3", name: "tn15_06_cnt"),
+        string(defaultValue: "3", name: "tn15_08_cnt"),
+        string(defaultValue: "5", name: "loopThread"),
+
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd tenant-microservice
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listTenantUser.csv tenant-microservice/performanceTest/listTenantUser.csv
+                    cp performance-test/environments/${rocheStack}/list-params/listApp.csv tenant-microservice/performanceTest/listApp.csv
+                    cp performance-test/scripts/adminpw.py tenant-microservice/performanceTest/adminpw.py
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd tenant-microservice/performanceTest
+
+                    sed -i "s/PROTOCOL/${protocol}/g" TenantService.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" TenantService.csv
+                    sed -i "s/LOGOUTURL/${logoutUrl}/g" TenantService.csv
+                    sed -i "s/PORT/${port}/g" TenantService.csv
+                    sed -i "s/THINKMIN/${thinkMin}/g" TenantService.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" TenantService.csv
+                    sed -i "s/THINKUSER/${thinkUser}/g" TenantService.csv
+                    sed -i "s/THINKPROFILE/${thinkUserProfile}/g" TenantService.csv
+                    sed -i "s/THINKCSA/${thinkCSA}/g" TenantService.csv
+                    sed -i "s/APPID/${appId}/g" TenantService.csv
+                    sed -i "s/SEARCHTENANTNAME/${searchTenantName}/g" TenantService.csv
+                    sed -i "s/SEARCHTENANTALIAS/${searchTenantAlias}/g" TenantService.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" TenantService.csv
+                    sed -i "s/SVCUSERTENANT/${svcUserTenant}/g" TenantService.csv
+                    sed -i "s/TENANTADMINUSER/${tenantAdminUser}/g" TenantService.csv
+                    sed -i "s/CSAUSER/${csaUser}/g" TenantService.csv
+                    sed -i "s/ALLUSERTENANT/${allUserTenant}/g" TenantService.csv
+                    sed -i "s+PATH+${apiPath}+g" TenantService.csv
+                    sed -i "s+PARENTTENANTALIAS0+${parentTenantAlias0}+g" TenantService.csv
+                    sed -i "s+PARENTTENANTALIAS1+${parentTenantAlias1}+g" TenantService.csv
+                    sed -i "s+PARENTTENANTALIAS2+${parentTenantAlias2}+g" TenantService.csv
+                    sed -i "s+CHILDTENANTALIAS0+${childTenantAlias0}+g" TenantService.csv
+                    sed -i "s+CHILDTENANTALIAS1+${childTenantAlias1}+g" TenantService.csv
+                    sed -i "s+CHILDTENANTALIAS2+${childTenantAlias2}+g" TenantService.csv
+                    sed -i "s+ISSUER+${issuer}+g" TenantService.csv
+                    sed -i "s/ISERID/${issuerId}/g" TenantService.csv
+                    sed -i "s+TESTISR+${testIssuer}+g" TenantService.csv
+                    sed -i "s/TSTISRID/${testIssuerId}/g" TenantService.csv
+                    sed -i "s/ROCHESTACK/${rocheStack}/g" TenantService.csv
+                    sed -i "s/DEPLOYMENTGROUP/${deploymentGroup}/g" TenantService.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" TenantService.csv
+                    sed -i "s/USERNAME/${username}/g" TenantService.csv
+                    sed -i "s/PASSWORD/${password}/g" TenantService.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" TenantService.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" TenantService.csv
+                    sed -i "s/TN01_01_CNT/${tn01_01_cnt}/g" TenantService.csv
+                    sed -i "s/TN01_03_CNT/${tn01_03_cnt}/g" TenantService.csv
+                    sed -i "s/TN01_04_CNT/${tn01_04_cnt}/g" TenantService.csv
+                    sed -i "s/TN01_05_CNT/${tn01_05_cnt}/g" TenantService.csv
+                    sed -i "s/TN01_06_CNT/${tn01_06_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_02_CNT/${tn02_02_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_03_CNT/${tn02_03_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_04_CNT/${tn02_04_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_06_CNT/${tn02_06_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_07_CNT/${tn02_07_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_08_CNT/${tn02_08_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_09_CNT/${tn02_09_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_10_CNT/${tn02_10_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_11_CNT/${tn02_11_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_12_CNT/${tn02_12_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_13_CNT/${tn02_13_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_14_CNT/${tn02_14_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_15_CNT/${tn02_15_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_16_CNT/${tn02_16_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_17_CNT/${tn02_17_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_18_CNT/${tn02_18_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_19_CNT/${tn02_19_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_21_CNT/${tn02_21_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_31_CNT/${tn02_31_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_40_CNT/${tn02_40_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_41_CNT/${tn02_41_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_42_CNT/${tn02_42_cnt}/g" TenantService.csv
+                    sed -i "s/TN02_43_CNT/${tn02_43_cnt}/g" TenantService.csv
+                    sed -i "s/TN03_02_CNT/${tn03_02_cnt}/g" TenantService.csv
+                    sed -i "s/TN15_06_CNT/${tn15_06_cnt}/g" TenantService.csv
+                    sed -i "s/TN15_08_CNT/${tn15_08_cnt}/g" TenantService.csv
+                    sed -i "s/LOOPTHREAD/${loopThread}/g" TenantService.csv
+
+                    cat TenantService.csv
+
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+                    sed -i "s/TENANTTHREAD/${tenantThread}/g" jmeter.properties
+                    sed -i "s/TENANTUSERTHREAD/${tenantUserThread}/g" jmeter.properties
+                    sed -i "s/TENANTUSERPROFILETHREAD/${tenantUserProfileThread}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" TenantService.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" TenantService.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" TenantService.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" TenantService.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" TenantService.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" TenantService.jmx
+                    
+
+                '''
+
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                    docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                        dir('tenant-microservice/performanceTest') {
+                            docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("-u root:root --entrypoint= "){
+       
+                                sh '''
+      
+                                    #!/bin/bash
+     
+                                    # Execute JMeter command
+                                    set -e
+    
+                                    echo "START Running Jmeter on `date`"
+                                    echo "jmeter args=$@"
+    
+                                    # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                    EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+    
+   
+                                    jmeter -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t TenantService.jmx 2>&1 | tee jmeter.out
+
+                                    echo "END Running Jmeter on `date`"
+                                '''
+                            }
+                        }
+                    }
+                }
+
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+
+                
+            withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId]]) {
+                sh '''
+
+                    cd tenant-microservice/performanceTest
+                    find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+                
+                '''
+            }
+        }
+    }
+}
+
+def checkout() {
+
+    branchStr = branch
+    if (branchStr.startsWith('v')) {
+        branchStr = 'refs/tags/' + branchStr
+    }
+
+    dir ("tenant-microservice") {
+        checkout([
+            $class: 'GitSCM',
+            branches: [[name: "${branchStr}"]],
+            userRemoteConfigs: [[
+                credentialsId: github_cicd_service_user,
+                url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+                 'tenant-microservice.git'
+            ]]
+        ])
+    }   
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

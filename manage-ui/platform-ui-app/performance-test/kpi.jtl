@@ -1,0 +1,1145 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1707858154795,17444,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707858175988,4073,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='credentials_password_input'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707858235021,16829,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707858254990,4293,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='credentials_password_input'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707865297169,19302,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707865319646,5582,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707869864230,16600,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707869883950,5744,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707870182286,18422,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707870203824,5121,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707870306201,16985,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707870326295,15720,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707870471310,16997,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707870491439,15613,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707870686553,16619,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707870706308,15533,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707871288956,18314,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707871311254,29029,UA01 Login,200,OK,Thread Group 1-1,true,98384,0,1,1,0,daii-KWRW21,0,0
+1707871343690,39214,UA02 Add Tenant,200,OK,Thread Group 1-1,true,143502,0,1,1,0,daii-KWRW21,0,0
+1707871386065,2992,UA03 Subscribe App,200,OK,Thread Group 1-1,true,145151,0,1,1,0,daii-KWRW21,0,0
+1707871392112,9111,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,144028,0,1,1,0,daii-KWRW21,0,0
+1707871404293,37000,UA04 Add Admin,500,"Expected condition failed: waiting for presence of element located by: By.xpath: //td[contains(text(),'initperfroche+demouser_3@gmail.com')] (tried for 30 second(s) with 500 milliseconds interval)",Thread Group 1-1,false,1819,0,1,1,0,daii-KWRW21,0,0
+1707948935827,19480,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1707948959318,16120,UA01 Login,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1809,0,1,1,0,daii-KWRW21,0,0
+1707949010541,16171,UA00 Navigate,200,OK,Thread Group 1-1,true,109283,0,1,1,0,daii-KWRW21,0,0
+1707949030798,44087,UA01 Login,200,OK,Thread Group 1-1,true,98644,0,1,1,0,daii-KWRW21,0,0
+1707949078008,120465,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144959,0,1,1,0,daii-KWRW21,0,0
+1707949201632,9511,UA03 Subscribe App,200,OK,Thread Group 1-1,true,147719,0,1,1,0,daii-KWRW21,0,0
+1707949214267,17733,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,146596,0,1,1,0,daii-KWRW21,0,0
+1707949235245,52185,UA04 Add Admin,500,"Expected condition failed: waiting for presence of element located by: By.xpath: //td[contains(text(),'initperfroche+demouser_3@gmail.com')] (tried for 30 second(s) with 500 milliseconds interval)",Thread Group 1-1,false,1819,0,1,1,0,daii-KWRW21,0,0
+1713805001405,0,UA00 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713805668301,0,UA00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Typed variable declaration : Error in method invocation: Static method parsLong( java.lang.String ) not found in class'java.lang.Long' : at Line: 9 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parsLong ( WDS .args [ 3 ] ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 9",Thread Group 1-1,false,1285,0,1,1,0,daii-KWRW21,0,0
+1713805731642,0,UA00 Navigate,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""WDS"" at line 18, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1008,0,1,1,0,daii-KWRW21,0,0
+1713805772282,20561,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713805796841,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Typed variable declaration : Method Invocation Long.parseLong : at Line: 7 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 7",Thread Group 1-1,false,1290,0,1,1,0,daii-KWRW21,0,0
+1713806646687,16913,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713806667628,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Typed variable declaration : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 8",Thread Group 1-1,false,1290,0,1,1,0,daii-KWRW21,0,0
+1713806996330,16998,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713807017113,1,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Typed variable declaration : Attempt to resolve method: cssSelector() on undefined variable or class name: By : at Line: 16 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 16",Thread Group 1-1,false,1298,0,1,1,0,daii-KWRW21,0,0
+1713807175130,10007,UA00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 22 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: no such execution context
+  (Session info: chrome=124.0.6367.62)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:3%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.62, chrome: {chromedriverVersion: 123.0.6312.122 (31f8248cdd9..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53580}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 74c8cab0f1202b715f7235859f900ef9
+*** Element info: {Using=css selector, value=[data-e2e-label='identification_username_input']}
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 22",Thread Group 1-1,false,2598,0,1,1,0,daii-KWRW21,0,0
+1713807259533,17016,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713807280379,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Method Invocation Long.parseLong : at Line: 7 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Long .parseLong ( WDS .args [ 1 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""dataseeding.platform.account.password""
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 7",Thread Group 1-1,false,1294,0,1,1,0,daii-KWRW21,0,0
+1713807443374,20449,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713807467949,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Method Invocation Long.parseLong : at Line: 7 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Long .parseLong ( WDS .args [ 1 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""tTaWas0=sgqL""
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 7",Thread Group 1-1,false,1269,0,1,1,0,daii-KWRW21,0,0
+1713807545912,16589,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713807566664,2,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : Attempt to resolve method: cssSelector() on undefined variable or class name: By : at Line: 16 : in file: inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' : By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.support.ui.*; import org.openqa.selenium.interactions . . . '' at line number 16",Thread Group 1-1,false,1269,0,1,1,0,daii-KWRW21,0,0
+1713807766051,18395,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713807788925,23560,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713807815876,0,UA02 Add Tenant,500,"Sourced file: inline evaluation of: ``var MRN = WDS.args[0]; var username = WDS.args[1]; var waitTime = WDS.args[2];   . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 6 : in file: inline evaluation of: ``var MRN = WDS.args[0]; var username = WDS.args[1]; var waitTime = WDS.args[2];   . . . '' : org .openqa .selenium 
+ in inline evaluation of: ``var MRN = WDS.args[0]; var username = WDS.args[1]; var waitTime = WDS.args[2];   . . . '' at line number 6",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713808271062,10070,UA00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 22 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: no such execution context
+  (Session info: chrome=124.0.6367.62)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:3%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.62, chrome: {chromedriverVersion: 123.0.6312.122 (31f8248cdd9..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53928}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: babe08951100943d08f748c6e5426b93
+*** Element info: {Using=css selector, value=[data-e2e-label='identification_username_input']}
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 22",Thread Group 1-1,false,2598,0,1,1,0,daii-KWRW21,0,0
+1713808327730,18398,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713808350187,23572,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713808376879,0,UA02 Add Tenant,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713808463541,20124,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713808487711,25935,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713808517065,21177,UA02 Add Tenant,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String [ ] { { \""tenantalias\"" + MRN } )"" at line 30, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 30",Thread Group 1-1,false,1052,0,1,1,0,daii-KWRW21,0,0
+1713808610500,20258,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713808634925,39635,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-test-attribute='tenantList-addTenant']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-test-attribute='tenantList-addTenant'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1523,0,1,1,0,daii-KWRW21,0,0
+1713809176209,19778,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713809200227,26118,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713809229395,23455,UA02 Add Tenant,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String {"" at line 35, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 35",Thread Group 1-1,false,1020,0,1,1,0,daii-KWRW21,0,0
+1713809307634,20743,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713809332501,24588,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713809360177,37611,UA02 Add Tenant,200,OK,Thread Group 1-1,true,145762,0,1,1,0,daii-KWRW21,0,0
+1713809400943,0,UA03 Subscribe App,500,"Sourced file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 5 : in file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' at line number 5",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713809651477,18298,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713809673802,27668,UA01 Login,200,OK,Thread Group 1-1,true,99608,0,1,1,0,daii-KWRW21,0,0
+1713809705064,39300,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713809747503,0,UA03 Subscribe App,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713810133626,19668,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713810157478,27932,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713810188461,36442,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713810228025,5943,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713810236999,0,UA11 Subscribe Role Type,500,"Sourced file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 5 : in file: inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var waitTime = WDS.args[0];   var pkg = JavaImporter(org.openqa.selenium, org.o . . . '' at line number 5",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713810429486,19139,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713810453349,26449,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713810482921,39654,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713810525727,3876,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713810532633,0,UA11 Subscribe Role Type,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Typed variable declaration : Class or variable not found: pkg.WebDriverWait : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1212,0,1,1,0,daii-KWRW21,0,0
+1713810792839,20027,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713810817077,26715,UA01 Login,200,OK,Thread Group 1-1,true,99606,0,1,1,0,daii-KWRW21,0,0
+1713810846883,40572,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713810890591,3821,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713810897439,0,UA11 Subscribe Role Type,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Typed variable declaration : Class or variable not found: pkg.WebDriverWait : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1212,0,1,1,0,daii-KWRW21,0,0
+1713813090507,19023,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713813113400,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1261,0,1,1,0,daii-KWRW21,0,0
+1713813161326,17814,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713813183683,26950,UA01 Login,200,OK,Thread Group 1-1,true,99606,0,1,1,0,daii-KWRW21,0,0
+1713813214106,39646,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713813256903,3442,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713813263378,11993,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713813278428,0,UA04 Add Admin,500,"Sourced file: inline evaluation of: `` var username = WDS.args[0]; var tenantAdminUser = WDS.args[1]; var waitTime = W . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 7 : in file: inline evaluation of: `` var username = WDS.args[0]; var tenantAdminUser = WDS.args[1]; var waitTime = W . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var username = WDS.args[0]; var tenantAdminUser = WDS.args[1]; var waitTime = W . . . '' at line number 7",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713825514555,20421,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713825539041,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1261,0,1,1,0,daii-KWRW21,0,0
+1713825602873,18156,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713825625049,25523,UA01 Login,200,OK,Thread Group 1-1,true,99608,0,1,1,0,daii-KWRW21,0,0
+1713825653956,39787,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713825696867,3985,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713825703886,12302,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713825719245,11633,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713825733906,0,UA05 Modify Admin,500,"In file: inline evaluation of: `` var username = WDS.args[0]; var tenantAdminUser = WDS.args[1] var waitTime = WD . . . '' Encountered ""var"" at line 4, column 1.
+ in inline evaluation of: `` var username = WDS.args[0]; var tenantAdminUser = WDS.args[1] var waitTime = WD . . . '' at line number 4",Thread Group 1-1,false,1006,0,1,1,0,daii-KWRW21,0,0
+1713828086866,20335,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713828111489,28780,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713828143594,34995,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713828181981,6421,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713828191436,9777,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713828204267,10654,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713828217947,0,UA05 Modify Admin,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""waitTime"" at line 8, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1011,0,1,1,0,daii-KWRW21,0,0
+1713828263752,20079,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713828287893,27733,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713828318989,39124,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713828361275,4110,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713828368418,13156,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713828384626,10019,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713828397675,5010,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Cannot access field: length, on object: initperfroche+demouser_3@gmail.com : at Line: 41 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : tenantAdminUser .length 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 41",Thread Group 1-1,false,1216,0,1,1,0,daii-KWRW21,0,0
+1713828451493,18578,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713828474108,28567,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713828506158,42001,UA02 Add Tenant,200,OK,Thread Group 1-1,true,143415,0,1,1,0,daii-KWRW21,0,0
+1713828551401,6491,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713828560968,9744,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713828573768,10612,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713828587409,4413,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Cannot access field: length, on object: initperfroche+demouser_3@gmail.com : at Line: 41 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : tenantAdminUser .length 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 41",Thread Group 1-1,false,1216,0,1,1,0,daii-KWRW21,0,0
+1713828723971,20274,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713828748432,26897,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713828778987,34883,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713828817082,4016,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713828824123,13098,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713828840242,8295,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713828851559,4713,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Cannot access field: length, on object: initperfroche+demouser_3@gmail.com : at Line: 41 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : tenantAdminUser .length 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 41",Thread Group 1-1,false,1216,0,1,1,0,daii-KWRW21,0,0
+1713828941090,21205,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713828966501,28113,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713828997946,39185,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144119,0,1,1,0,daii-KWRW21,0,0
+1713829040432,5131,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713829048638,9478,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713829061168,10371,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713829074565,4050,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Cannot access field: length, on object: initperfroche+demouser_3@gmail.com : at Line: 41 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : tenantAdminUser .length 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 41",Thread Group 1-1,false,1216,0,1,1,0,daii-KWRW21,0,0
+1713829216829,20091,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713829241288,27650,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713829272070,41953,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144519,0,1,1,0,daii-KWRW21,0,0
+1713829317165,3866,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713829324059,12779,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713829339891,9727,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713829352644,4736,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in array initializer: null : at Line: 42 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : { 
+
+Target exception: java.lang.ClassCastException: Cannot cast org.openqa.selenium.Keys to java.lang.String
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 42",Thread Group 1-1,false,1258,0,1,1,0,daii-KWRW21,0,0
+1713829515844,19850,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713829539935,27937,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713829571338,43582,UA02 Add Tenant,200,OK,Thread Group 1-1,true,143415,0,1,1,0,daii-KWRW21,0,0
+1713829618015,4990,UA03 Subscribe App,200,OK,Thread Group 1-1,true,146468,0,1,1,0,daii-KWRW21,0,0
+1713829626082,9555,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,145340,0,1,1,0,daii-KWRW21,0,0
+1713829638676,9317,UA04 Add Admin,200,OK,Thread Group 1-1,true,78631,0,1,1,0,daii-KWRW21,0,0
+1713829651020,4699,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.remote.RemoteWebElement' : at Line: 42 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .sendKeys ( Keys .ARROW_RIGHT ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 42",Thread Group 1-1,false,1297,0,1,1,0,daii-KWRW21,0,0
+1713904732288,19853,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713904755931,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1261,0,1,1,0,daii-KWRW21,0,0
+1713904784381,17661,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713904806010,27246,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713904836606,36960,UA02 Add Tenant,200,OK,Thread Group 1-1,true,145776,0,1,1,0,daii-KWRW21,0,0
+1713904876724,3642,UA03 Subscribe App,200,OK,Thread Group 1-1,true,147714,0,1,1,0,daii-KWRW21,0,0
+1713904883396,9724,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,146586,0,1,1,0,daii-KWRW21,0,0
+1713904896178,17148,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1713904916353,4720,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.remote.RemoteWebElement' : at Line: 42 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .sendKeys ( Keys .ARROW_RIGHT ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 42",Thread Group 1-1,false,1297,0,1,1,0,daii-KWRW21,0,0
+1713905874479,19484,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713905897958,29952,UA01 Login,200,OK,Thread Group 1-1,true,99608,0,1,1,0,daii-KWRW21,0,0
+1713905931076,39259,UA02 Add Tenant,200,OK,Thread Group 1-1,true,145762,0,1,1,0,daii-KWRW21,0,0
+1713905973486,3830,UA03 Subscribe App,200,OK,Thread Group 1-1,true,147714,0,1,1,0,daii-KWRW21,0,0
+1713905980348,9206,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,146586,0,1,1,0,daii-KWRW21,0,0
+1713905992609,10182,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1713906005817,4737,UA05 Modify Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.remote.RemoteWebElement' : at Line: 42 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .sendKeys ( ( CharSequence ) Keys .ARROW_RIGHT ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 42",Thread Group 1-1,false,1314,0,1,1,0,daii-KWRW21,0,0
+1713906204262,19792,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1713906228073,31012,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713906262148,39030,UA02 Add Tenant,200,OK,Thread Group 1-1,true,144658,0,1,1,0,daii-KWRW21,0,0
+1713906304288,4672,UA03 Subscribe App,200,OK,Thread Group 1-1,true,147714,0,1,1,0,daii-KWRW21,0,0
+1713906312030,9713,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,146586,0,1,1,0,daii-KWRW21,0,0
+1713906324804,13906,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1713906341740,10943,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1713906355714,0,UA06 Delete Admin,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""waitTime"" at line 8, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1011,0,1,1,0,daii-KWRW21,0,0
+1713984677453,19430,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713984701032,28747,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713984732831,36753,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139561,0,1,1,0,daii-KWRW21,0,0
+1713984772836,3385,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713984779251,12036,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713984794346,12238,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713984809613,6758,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713984819400,166,UA06 Delete Admin,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""actions"" at line 20, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 20",Thread Group 1-1,false,1012,0,1,1,0,daii-KWRW21,0,0
+1713984929210,18752,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713984952110,26264,UA01 Login,200,OK,Thread Group 1-1,true,99608,0,1,1,0,daii-KWRW21,0,0
+1713984981900,41218,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713985026530,5508,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713985035061,8989,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713985047103,8803,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713985058936,6531,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713985068488,2228,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713985073743,5993,UA07 Delete Tenant,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.By : at Line: 24 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .By .xpath ( ""//td[contains(text(), 'platform-app-qa-"" + MRN + ""')]"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 24",Thread Group 1-1,false,1228,0,1,1,0,daii-KWRW21,0,0
+1713985195333,18864,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713985218789,25366,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713985247487,38796,UA02 Add Tenant,200,OK,Thread Group 1-1,true,138443,0,1,1,0,daii-KWRW21,0,0
+1713985289381,5059,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713985297516,9283,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713985309848,9974,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713985322851,7603,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713985333485,2605,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713985339117,10660,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100806,0,1,1,0,daii-KWRW21,0,0
+1713985352891,0,UA08 Next Page,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( Long . parseLong ( WDS . args [ 0 ] ) ;"" at line 6, column 30.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 6",Thread Group 1-1,false,1045,0,1,1,0,daii-KWRW21,0,0
+1713985456289,18980,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713985479270,29283,UA01 Login,200,OK,Thread Group 1-1,true,99606,0,1,1,0,daii-KWRW21,0,0
+1713985511786,34925,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713985549847,3441,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713985556322,11543,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713985570921,12285,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713985586230,6685,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713985595946,2278,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713985601245,10812,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100811,0,1,1,0,daii-KWRW21,0,0
+1713985615084,1935,UA08 Next Page,200,OK,Thread Group 1-1,true,101866,0,1,1,0,daii-KWRW21,0,0
+1713985620044,6086,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713985629155,0,UA10 App Attributes,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.time.Duration ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1369,0,1,1,0,daii-KWRW21,0,0
+1713985788897,19548,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713985812833,28886,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713985845335,38335,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713985886901,3607,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713985893543,10068,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713985906667,14059,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713985923745,11276,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713985938050,3628,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713985944702,11066,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100811,0,1,1,0,daii-KWRW21,0,0
+1713985958798,1380,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1713985963207,7449,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713985973719,21610,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713985998362,0,UA40 Notification Consumer,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 9 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 3 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""initperf-appalias20190918115150081""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 9",Thread Group 1-1,false,1291,0,1,1,0,daii-KWRW21,0,0
+1713986315678,19624,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713986339659,27209,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713986369919,40803,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713986413869,3569,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713986420469,9160,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713986432686,13627,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713986449335,6343,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713986458709,2513,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713986464249,10827,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100811,0,1,1,0,daii-KWRW21,0,0
+1713986478107,1959,UA08 Next Page,200,OK,Thread Group 1-1,true,101871,0,1,1,0,daii-KWRW21,0,0
+1713986483095,6800,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713986492926,10458,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713986506428,0,UA40 Notification Consumer,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( WDS . args [ 1 ] ;"" at line 7, column 49.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 7",Thread Group 1-1,false,1024,0,1,1,0,daii-KWRW21,0,0
+1713986633506,19244,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713986656777,28173,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713986688000,36890,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139561,0,1,1,0,daii-KWRW21,0,0
+1713986728176,3397,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713986734607,13924,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713986751583,10177,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713986764790,6791,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713986774612,2222,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713986779858,10141,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1713986793029,2060,UA08 Next Page,200,OK,Thread Group 1-1,true,101871,0,1,1,0,daii-KWRW21,0,0
+1713986798126,6559,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713986807716,10543,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713986821295,0,UA40 Notification Consumer,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered "")"" at line 9, column 23.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 9",Thread Group 1-1,false,1005,0,1,1,0,daii-KWRW21,0,0
+1713986905269,19622,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713986929089,24746,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713986956925,41039,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713987001117,4451,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713987008609,9060,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713987020721,11364,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713987035114,7693,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713987045833,2199,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713987051058,11485,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1713987065570,1872,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1713987070470,6300,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713987079795,11642,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713987094480,2693,UA40 Notification Consumer,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String [ ] { \""platform-app-qa-ui-ntconsumer-\"" + MRN ]"" at line 43, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 43",Thread Group 1-1,false,1067,0,1,1,0,daii-KWRW21,0,0
+1713987222197,17923,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713987244289,29353,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713987277085,43248,UA02 Add Tenant,200,OK,Thread Group 1-1,true,138443,0,1,1,0,daii-KWRW21,0,0
+1713987323423,5477,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713987331978,9130,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713987344153,10210,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713987357389,6258,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713987366678,2599,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713987372302,10868,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1713987386198,2705,UA08 Next Page,200,OK,Thread Group 1-1,true,101866,0,1,1,0,daii-KWRW21,0,0
+1713987391935,6183,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713987401137,14685,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713987418856,8567,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,78467,0,1,1,0,daii-KWRW21,0,0
+1713987430450,5066,UA41 Notification Subscribe,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.By : at Line: 51 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .By .xpath ( ""//div[@aria-hidden='true' and @style='z-index: -1; position: fixed; inset: 0px; background-color: transparent; -webkit-tap-highlight-color: transparent;']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 51",Thread Group 1-1,false,1329,0,1,1,0,daii-KWRW21,0,0
+1713987585918,18630,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713987608830,30325,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713987642209,36452,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713987681838,3648,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713987688521,9478,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713987701057,12229,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713987716309,6442,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713987725784,6099,UA06 Delete Admin,200,OK,Thread Group 1-1,true,76299,0,1,1,0,daii-KWRW21,0,0
+1713987734903,11695,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100806,0,1,1,0,daii-KWRW21,0,0
+1713987749625,2388,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1713987755042,6317,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713987764387,14834,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713987782247,7462,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,81008,0,1,1,0,daii-KWRW21,0,0
+1713987792740,6783,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,59327,0,1,1,0,daii-KWRW21,0,0
+1713987802823,6048,UA42 Manage Client,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Attempt to resolve method: xpath() on undefined variable or class name: y : at Line: 52 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : y .xpath ( ""//tr[@id='client-name-platform-app-qa-ui-oidcclient-"" + MRN + ""']/td/div/button[@aria-label='delete']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 52",Thread Group 1-1,false,1308,0,1,1,0,daii-KWRW21,0,0
+1713991376898,20034,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713991400666,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1261,0,1,1,0,daii-KWRW21,0,0
+1713991671246,18291,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713991693650,29009,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713991725785,40991,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139547,0,1,1,0,daii-KWRW21,0,0
+1713991769908,3690,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713991776630,10408,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713991790090,12709,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713991805826,6497,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713991815350,2400,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713991820776,10722,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1713991834530,1866,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1713991839420,6899,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713991849341,11829,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1713991864199,9378,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,83556,0,1,1,0,daii-KWRW21,0,0
+1713991876606,9460,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,83554,0,1,1,0,daii-KWRW21,0,0
+1713991889106,9705,UA42 Manage Client,200,OK,Thread Group 1-1,true,59655,0,1,1,0,daii-KWRW21,0,0
+1713991901836,0,UA20 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Static method ofseconds( long ) not found in class'java.time.Duration' : at Line: 6 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Duration .ofseconds ( Long .parseLong ( WDS .args [ 0 ] ) ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 6",Thread Group 1-1,false,1274,0,1,1,0,daii-KWRW21,0,0
+1713992305963,20703,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1713992330776,25056,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1713992359061,39907,UA02 Add Tenant,200,OK,Thread Group 1-1,true,139561,0,1,1,0,daii-KWRW21,0,0
+1713992402097,3752,UA03 Subscribe App,200,OK,Thread Group 1-1,true,141484,0,1,1,0,daii-KWRW21,0,0
+1713992408880,9349,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,140356,0,1,1,0,daii-KWRW21,0,0
+1713992421286,10926,UA04 Add Admin,200,OK,Thread Group 1-1,true,78633,0,1,1,0,daii-KWRW21,0,0
+1713992435237,7235,UA05 Modify Admin,200,OK,Thread Group 1-1,true,78640,0,1,1,0,daii-KWRW21,0,0
+1713992445493,2051,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1713992450573,10898,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1713992464499,1899,UA08 Next Page,200,OK,Thread Group 1-1,true,101867,0,1,1,0,daii-KWRW21,0,0
+1713992469424,6300,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1713992478749,9936,UA10 App Attributes,200,OK,Thread Group 1-1,true,99681,0,1,1,0,daii-KWRW21,0,0
+1713992491719,8874,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,86097,0,1,1,0,daii-KWRW21,0,0
+1713992503621,6138,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,59327,0,1,1,0,daii-KWRW21,0,0
+1713992512787,11478,UA42 Manage Client,200,OK,Thread Group 1-1,true,84396,0,1,1,0,daii-KWRW21,0,0
+1713992527305,13822,UA20 Logout,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713994461724,19389,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713994484235,0,UA31 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713994613537,18893,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1713994635854,0,UA31 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713994741340,18440,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713994762924,23085,UA31 Login,200,OK,Thread Group 1-1,true,60316,0,1,1,0,daii-KWRW21,0,0
+1713994789056,30324,UA35 Add Role Group,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method executeScript( java.lang.String, org.openqa.selenium.remote.RemoteWebElement ) not found in class'org.openqa.selenium.chrome.ChromeDriver' : at Line: 61 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : WDS .browser .executeScript ( ""arguments[0].click()"" , searchField ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 61",Thread Group 1-1,false,1360,0,1,1,0,daii-KWRW21,0,0
+1713995251536,21777,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713995276373,20900,UA31 Login,200,OK,Thread Group 1-1,true,60316,0,1,1,0,daii-KWRW21,0,0
+1713995300317,30118,UA35 Add Role Group,200,OK,Thread Group 1-1,true,96755,0,1,1,0,daii-KWRW21,0,0
+1713995333495,21515,UA32 Add User,200,OK,Thread Group 1-1,true,100666,0,1,1,0,daii-KWRW21,0,0
+1713995358041,8815,UA33 Assign Role,200,OK,Thread Group 1-1,true,54300,0,1,1,0,daii-KWRW21,0,0
+1713995369881,7389,UA37 Activate User,200,OK,Thread Group 1-1,true,85502,0,1,1,0,daii-KWRW21,0,0
+1713995380328,2667,UA34 Delete User,200,OK,Thread Group 1-1,true,142232,0,1,1,0,daii-KWRW21,0,0
+1713995386029,5194,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,66293,0,1,1,0,daii-KWRW21,0,0
+1713995394257,13102,UA50 Logout,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713996333787,20522,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713996357398,35934,UA61 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[id='sidebar-users']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='sidebar-users'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1475,0,1,1,0,daii-KWRW21,0,0
+1713996651569,19658,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713996674490,27630,UA61 Login,200,OK,Thread Group 1-1,true,60332,0,1,1,0,daii-KWRW21,0,0
+1713996705170,0,UA62 Pre User Attributes,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Constructor error: Can't find constructor: org.openqa.selenium.support.ui.WebDriverWait( org.openqa.selenium.chrome.ChromeDriver, java.time.Duration ) in class: org.openqa.selenium.support.ui.WebDriverWait : at Line: 11 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : new WebDriverWait ( WDS .browser , waitTime ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 11",Thread Group 1-1,false,1369,0,1,1,0,daii-KWRW21,0,0
+1713996796831,18786,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713996818687,25725,UA61 Login,200,OK,Thread Group 1-1,true,60332,0,1,1,0,daii-KWRW21,0,0
+1713996847456,16283,UA62 Pre User Attributes,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method executeScript( java.lang.String, org.openqa.selenium.remote.RemoteWebElement ) not found in class'org.openqa.selenium.chrome.ChromeDriver' : at Line: 31 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : WDS .browser .executeScript ( ""arguments[0].scrollIntoView();"" , searchField ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 31",Thread Group 1-1,false,1370,0,1,1,0,daii-KWRW21,0,0
+1713997333386,20900,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713997357459,24171,UA61 Login,200,OK,Thread Group 1-1,true,60332,0,1,1,0,daii-KWRW21,0,0
+1713997384682,27318,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1713997415439,12956,UA63 User Attributes,200,OK,Thread Group 1-1,true,224911,0,1,1,0,daii-KWRW21,0,0
+1713997431432,2256,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60359,0,1,1,0,daii-KWRW21,0,0
+1713997436713,0,UA80 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Static method parselong( java.lang.String ) not found in class'java.lang.Long' : at Line: 6 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parselong ( WDS .args [ 0 ] ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 6",Thread Group 1-1,false,1258,0,1,1,0,daii-KWRW21,0,0
+1713997503060,17935,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713997524061,25603,UA61 Login,200,OK,Thread Group 1-1,true,60332,0,1,1,0,daii-KWRW21,0,0
+1713997552714,26565,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1713997582604,12460,UA63 User Attributes,200,OK,Thread Group 1-1,true,226015,0,1,1,0,daii-KWRW21,0,0
+1713997598110,689,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60580,0,1,1,0,daii-KWRW21,0,0
+1713997601827,0,UA80 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 10 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 10",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713997662460,18424,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713997683965,24799,UA61 Login,200,OK,Thread Group 1-1,true,60332,0,1,1,0,daii-KWRW21,0,0
+1713997711810,25835,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1713997740787,11693,UA63 User Attributes,200,OK,Thread Group 1-1,true,226015,0,1,1,0,daii-KWRW21,0,0
+1713997755546,672,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60580,0,1,1,0,daii-KWRW21,0,0
+1713997759242,9999,UA80 Logout,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713998745826,19819,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713998768791,0,UA70 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Static method parse( java.lang.String ) not found in class'java.lang.Long' : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parse ( WDS .args [ 2 ] ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1250,0,1,1,0,daii-KWRW21,0,0
+1713999459698,19172,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1713999481935,36035,UA70 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[id='sidebar-audit-log']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='sidebar-audit-log'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37",Thread Group 1-1,false,1483,0,1,1,0,daii-KWRW21,0,0
+1714001242144,23264,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1714001268613,28771,UA70 Login,200,OK,Thread Group 1-1,true,112856,0,1,1,0,daii-KWRW21,0,0
+1714001300960,0,UA71 Audit Search,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 11 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 11",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1714001372635,19326,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714001395053,30435,UA70 Login,200,OK,Thread Group 1-1,true,112822,0,1,1,0,daii-KWRW21,0,0
+1714001428542,17931,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714001449500,2260,UA72 Audit Export,200,OK,Thread Group 1-1,true,80035,0,1,1,0,daii-KWRW21,0,0
+1714001454848,3,UA73 Audit Download,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.By : at Line: 16 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .By .cssSelector ( ""[id='audit-search-download-btn']"" ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 16",Thread Group 1-1,false,1213,0,1,1,0,daii-KWRW21,0,0
+1714001517380,19311,UA00 Navigate,200,OK,Thread Group 1-1,true,109289,0,1,1,0,daii-KWRW21,0,0
+1714001539855,28363,UA70 Login,200,OK,Thread Group 1-1,true,112740,0,1,1,0,daii-KWRW21,0,0
+1714001571659,18521,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714001593213,2065,UA72 Audit Export,200,OK,Thread Group 1-1,true,80035,0,1,1,0,daii-KWRW21,0,0
+1714001598372,2279,UA73 Audit Download,200,OK,Thread Group 1-1,true,40365,0,1,1,0,daii-KWRW21,0,0
+1714001603675,9432,UA79 Logout,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714003089938,19857,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714003113075,28419,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714003144546,0,UA81 Create Product,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""wait"" at line 11, column 1.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 11",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1714003209723,16848,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714003229667,26566,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714003259364,29188,UA81 Create Product,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation searchField.click : at Line: 84 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .click ( ) 
+
+Target exception: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <svg class=""MuiSvgIcon-root edit-back-arrow MuiSvgIcon-colorPrimary"" focusable=""false"" viewBox=""0 0 24 24"" aria-hidden=""true"" id=""products-back-btn"" title=""Products"">...</svg> is not clickable at point (245, 127). Other element would receive the click: <div class=""MuiDialog-container MuiDialog-scrollPaper"" role=""none presentation"" tabindex=""-1"" style=""opacity: 1; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;"">...</div>
+  (Session info: chrome=124.0.6367.62)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:3%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.62, chrome: {chromedriverVersion: 123.0.6312.122 (31f8248cdd9..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63774}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4045fdc868d9bd55fa029835351e62cd
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 84",Thread Group 1-1,false,2857,0,1,1,0,daii-KWRW21,0,0
+1714065473468,22949,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714065499587,31399,UA80 Login,200,OK,Thread Group 1-1,true,148300,0,1,1,0,daii-KWRW21,0,0
+1714065534064,34979,UA81 Create Product,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation searchField.click : at Line: 84 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .click ( ) 
+
+Target exception: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <svg class=""MuiSvgIcon-root edit-back-arrow MuiSvgIcon-colorPrimary"" focusable=""false"" viewBox=""0 0 24 24"" aria-hidden=""true"" id=""products-back-btn"" title=""Products"">...</svg> is not clickable at point (242, 127). Other element would receive the click: <div class=""MuiDialog-container MuiDialog-scrollPaper"" role=""none presentation"" tabindex=""-1"" style=""opacity: 1; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;"">...</div>
+  (Session info: chrome=124.0.6367.80)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:5%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.80, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53733}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 03d0112319f3fce48c2690d74f897c21
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 84",Thread Group 1-1,false,2857,0,1,1,0,daii-KWRW21,0,0
+1714065823497,20987,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714065847604,30372,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714065881103,29338,UA81 Create Product,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation searchField.click : at Line: 84 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .click ( ) 
+
+Target exception: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <svg class=""MuiSvgIcon-root edit-back-arrow MuiSvgIcon-colorPrimary"" focusable=""false"" viewBox=""0 0 24 24"" aria-hidden=""true"" id=""products-back-btn"" title=""Products"">...</svg> is not clickable at point (242, 127). Other element would receive the click: <div class=""MuiDialog-container MuiDialog-scrollPaper"" role=""none presentation"" tabindex=""-1"" style=""opacity: 1; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;"">...</div>
+  (Session info: chrome=124.0.6367.80)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:5%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.80, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53924}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 77739eec33870a0462734ed8987d8857
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 84",Thread Group 1-1,false,2857,0,1,1,0,daii-KWRW21,0,0
+1714065957474,21630,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714065982384,26454,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714066012091,29367,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714066044502,9000,UA82 Create Policy,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String [ ] { ["" at line 65, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 65",Thread Group 1-1,false,1026,0,1,1,0,daii-KWRW21,0,0
+1714066112165,19452,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714066134778,31062,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714066168901,30334,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714066202283,11610,UA82 Create Policy,200,OK,Thread Group 1-1,true,83732,0,1,1,0,daii-KWRW21,0,0
+1714066216920,15342,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Token Parsing Error: Lexical error at line 70, column 69.  Encountered: ""i"" (105), after : ""\'["": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,976,0,1,1,0,daii-KWRW21,0,0
+1714066966013,18392,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714066987573,28264,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714067018893,32003,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714067053958,11761,UA82 Create Policy,200,OK,Thread Group 1-1,true,84253,0,1,1,0,daii-KWRW21,0,0
+1714067068742,12890,UA83 Create License,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( ["" at line 90, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 90",Thread Group 1-1,false,1009,0,1,1,0,daii-KWRW21,0,0
+1714067360313,23152,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714067386542,31669,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714067421332,30671,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714067455048,17202,UA82 Create Policy,200,OK,Thread Group 1-1,true,84778,0,1,1,0,daii-KWRW21,0,0
+1714067475280,14248,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in array initializer: null : at Line: 90 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : { 
+
+Target exception: java.lang.ClassCastException: Cannot cast org.openqa.selenium.Keys to java.lang.String
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 90",Thread Group 1-1,false,1258,0,1,1,0,daii-KWRW21,0,0
+1714068181613,23809,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714068208498,28671,UA80 Login,200,OK,Thread Group 1-1,true,148300,0,1,1,0,daii-KWRW21,0,0
+1714068240254,30423,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714068273723,12975,UA82 Create Policy,200,OK,Thread Group 1-1,true,85301,0,1,1,0,daii-KWRW21,0,0
+1714068289725,16920,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.remote.RemoteWebElement' : at Line: 90 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .sendKeys ( Keys .ESCAPE ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 90",Thread Group 1-1,false,1292,0,1,1,0,daii-KWRW21,0,0
+1714068960379,22707,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714068986390,30671,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714069020149,28872,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714069052061,12572,UA82 Create Policy,200,OK,Thread Group 1-1,true,85817,0,1,1,0,daii-KWRW21,0,0
+1714069067669,12695,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.interactions.Actions' : at Line: 92 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : action .sendKeys ( Keys .ESCAPE ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 92",Thread Group 1-1,false,1284,0,1,1,0,daii-KWRW21,0,0
+1714069849738,22262,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714069875436,29272,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714069907885,29396,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714069940325,12675,UA82 Create Policy,200,OK,Thread Group 1-1,true,86345,0,1,1,0,daii-KWRW21,0,0
+1714069956026,17376,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Token Parsing Error: Lexical error at line 92, column 23.  Encountered: ""7"" (55), after : ""\'\\000"": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,979,0,1,1,0,daii-KWRW21,0,0
+1714070345640,23407,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714070373294,28535,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714070404878,31353,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714070439277,17868,UA82 Create Policy,200,OK,Thread Group 1-1,true,86870,0,1,1,0,daii-KWRW21,0,0
+1714070460168,13282,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Token Parsing Error: Lexical error at line 92, column 19.  Encountered: ""0"" (48), after : ""\'u"": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,975,0,1,1,0,daii-KWRW21,0,0
+1714070721798,20338,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714070745635,28310,UA80 Login,200,OK,Thread Group 1-1,true,148300,0,1,1,0,daii-KWRW21,0,0
+1714070776999,32101,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714070812140,12569,UA82 Create Policy,200,OK,Thread Group 1-1,true,87393,0,1,1,0,daii-KWRW21,0,0
+1714070827737,47100,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 85 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .xpath ( ""//ul[@aria-labelledby='licenseinfo-product-label']/li[1]"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //ul[@aria-labelledby='licenseinfo-product-label']/li[1] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 85",Thread Group 1-1,false,1535,0,1,1,0,daii-KWRW21,0,0
+1714070972435,22801,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714070998326,29171,UA80 Login,200,OK,Thread Group 1-1,true,148296,0,1,1,0,daii-KWRW21,0,0
+1714071030717,33771,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714071067532,13044,UA82 Create Policy,200,OK,Thread Group 1-1,true,87909,0,1,1,0,daii-KWRW21,0,0
+1714071083599,35340,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Error in method invocation: Method sendKeys( org.openqa.selenium.Keys ) not found in class'org.openqa.selenium.remote.RemoteWebElement' : at Line: 135 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : searchField .sendKeys ( Keys .ESCAPE ) 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 135",Thread Group 1-1,false,1294,0,1,1,0,daii-KWRW21,0,0
+1714071714434,23959,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714071741451,30354,UA80 Login,200,OK,Thread Group 1-1,true,148300,0,1,1,0,daii-KWRW21,0,0
+1714071774873,35408,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714071813322,13054,UA82 Create Policy,200,OK,Thread Group 1-1,true,88439,0,1,1,0,daii-KWRW21,0,0
+1714071829403,32312,UA83 Create License,200,OK,Thread Group 1-1,true,40371,0,1,1,0,daii-KWRW21,0,0
+1714071864740,14836,UA89 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072154164,21843,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714072180006,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1261,0,1,1,0,daii-KWRW21,0,0
+1714072367699,21684,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072393940,31534,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1714072429106,39511,UA02 Add Tenant,200,OK,Thread Group 1-1,true,140804,0,1,1,0,daii-KWRW21,0,0
+1714072471866,3756,UA03 Subscribe App,200,OK,Thread Group 1-1,true,142730,0,1,1,0,daii-KWRW21,0,0
+1714072478652,9365,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,141602,0,1,1,0,daii-KWRW21,0,0
+1714072491060,14199,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1714072508279,10418,UA05 Modify Admin,200,OK,Thread Group 1-1,true,77499,0,1,1,0,daii-KWRW21,0,0
+1714072521721,3484,UA06 Delete Admin,200,OK,Thread Group 1-1,true,57156,0,1,1,0,daii-KWRW21,0,0
+1714072528225,11466,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1714072542718,1906,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1714072547652,6509,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1714072557186,10649,UA10 App Attributes,200,OK,Thread Group 1-1,true,99681,0,1,1,0,daii-KWRW21,0,0
+1714072570856,9694,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,78467,0,1,1,0,daii-KWRW21,0,0
+1714072583572,10132,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,78465,0,1,1,0,daii-KWRW21,0,0
+1714072596728,10964,UA42 Manage Client,200,OK,Thread Group 1-1,true,59655,0,1,1,0,daii-KWRW21,0,0
+1714072610711,14134,UA20 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072628066,21379,UA31 Login,200,OK,Thread Group 1-1,true,61400,0,1,1,0,daii-KWRW21,0,0
+1714072652464,40877,UA35 Add Role Group,200,OK,Thread Group 1-1,true,96755,0,1,1,0,daii-KWRW21,0,0
+1714072696367,20689,UA32 Add User,200,OK,Thread Group 1-1,true,100666,0,1,1,0,daii-KWRW21,0,0
+1714072720146,14773,UA33 Assign Role,200,OK,Thread Group 1-1,true,54280,0,1,1,0,daii-KWRW21,0,0
+1714072737955,7867,UA37 Activate User,200,OK,Thread Group 1-1,true,85502,0,1,1,0,daii-KWRW21,0,0
+1714072748856,2174,UA34 Delete User,200,OK,Thread Group 1-1,true,142228,0,1,1,0,daii-KWRW21,0,0
+1714072754058,5895,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,66314,0,1,1,0,daii-KWRW21,0,0
+1714072762980,13252,UA50 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072779283,22512,UA61 Login,200,OK,Thread Group 1-1,true,60243,0,1,1,0,daii-KWRW21,0,0
+1714072804810,32127,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1714072839974,19652,UA63 User Attributes,200,OK,Thread Group 1-1,true,224911,0,1,1,0,daii-KWRW21,0,0
+1714072862665,2125,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60359,0,1,1,0,daii-KWRW21,0,0
+1714072867822,11714,UA80 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072882571,21764,UA70 Login,200,OK,Thread Group 1-1,true,40330,0,1,1,0,daii-KWRW21,0,0
+1714072917342,15982,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714072936349,8084,UA72 Audit Export,200,OK,Thread Group 1-1,true,80035,0,1,1,0,daii-KWRW21,0,0
+1714072947456,3923,UA73 Audit Download,200,OK,Thread Group 1-1,true,92104,0,1,1,0,daii-KWRW21,0,0
+1714072954506,12529,UA79 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714072970069,27339,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714073000436,6,UA81 Create Product,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation WDS.browser.findElement : at Line: 17 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : WDS .browser .findElement ( By .cssSelector ( ""[id='manage-product-tab']"" ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: disconnected: not connected to DevTools
+  (failed to check if window was closed: disconnected: not connected to DevTools)
+  (Session info: chrome=124.0.6367.80)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a002:9aa0:0:0:0:5%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.80, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56964}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f98e358ca701b6fbb5cd947cc06f883e
+*** Element info: {Using=css selector, value=[id='manage-product-tab']}
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 17",Thread Group 1-1,false,2626,0,1,1,0,daii-KWRW21,0,0
+1714092380884,21006,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714092406101,29290,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1714092438503,41461,UA02 Add Tenant,200,OK,Thread Group 1-1,true,142033,0,1,1,0,daii-KWRW21,0,0
+1714092483101,3250,UA03 Subscribe App,200,OK,Thread Group 1-1,true,143976,0,1,1,0,daii-KWRW21,0,0
+1714092489387,9887,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,142848,0,1,1,0,daii-KWRW21,0,0
+1714092502330,14826,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1714092520176,10336,UA05 Modify Admin,200,OK,Thread Group 1-1,true,77499,0,1,1,0,daii-KWRW21,0,0
+1714092533539,2993,UA06 Delete Admin,200,OK,Thread Group 1-1,true,76324,0,1,1,0,daii-KWRW21,0,0
+1714092539579,11632,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1714092554243,2331,UA08 Next Page,200,OK,Thread Group 1-1,true,101871,0,1,1,0,daii-KWRW21,0,0
+1714092559606,6470,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1714092569101,10773,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1714092582903,8796,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,83556,0,1,1,0,daii-KWRW21,0,0
+1714092594718,10442,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,83547,0,1,1,0,daii-KWRW21,0,0
+1714092608189,8228,UA42 Manage Client,200,OK,Thread Group 1-1,true,59655,0,1,1,0,daii-KWRW21,0,0
+1714092619445,13398,UA20 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714092635898,10052,UA31 Login,200,OK,Thread Group 1-1,true,61400,0,1,1,0,daii-KWRW21,0,0
+1714092648980,16183,UA35 Add Role Group,200,OK,Thread Group 1-1,true,96762,0,1,1,0,daii-KWRW21,0,0
+1714092668192,16991,UA32 Add User,200,OK,Thread Group 1-1,true,100666,0,1,1,0,daii-KWRW21,0,0
+1714092688203,6432,UA33 Assign Role,200,OK,Thread Group 1-1,true,54280,0,1,1,0,daii-KWRW21,0,0
+1714092697660,4457,UA37 Activate User,200,OK,Thread Group 1-1,true,85502,0,1,1,0,daii-KWRW21,0,0
+1714092705149,2279,UA34 Delete User,200,OK,Thread Group 1-1,true,142226,0,1,1,0,daii-KWRW21,0,0
+1714092710461,4603,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,66314,0,1,1,0,daii-KWRW21,0,0
+1714092718103,8413,UA50 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714092729549,21024,UA61 Login,200,OK,Thread Group 1-1,true,60336,0,1,1,0,daii-KWRW21,0,0
+1714092753703,25496,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1714092782239,10674,UA63 User Attributes,200,OK,Thread Group 1-1,true,224911,0,1,1,0,daii-KWRW21,0,0
+1714092796055,1289,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60359,0,1,1,0,daii-KWRW21,0,0
+1714092800373,11284,UA80 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714092814688,8529,UA70 Login,200,OK,Thread Group 1-1,true,40330,0,1,1,0,daii-KWRW21,0,0
+1714092826241,17527,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714092846796,1341,UA72 Audit Export,200,OK,Thread Group 1-1,true,80035,0,1,1,0,daii-KWRW21,0,0
+1714092851155,1903,UA73 Audit Download,200,OK,Thread Group 1-1,true,40365,0,1,1,0,daii-KWRW21,0,0
+1714092856085,9395,UA79 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714092868516,41002,UA80 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 36 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='manage-product-tab']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: [id='manage-product-tab'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.93, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49406}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:49406/devtoo..., se:cdpVersion: 124.0.6367.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 64389d7f63e6b69c2b35e87e64742a4e
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 36",Thread Group 1-1,false,2513,0,1,1,0,daii-KWRW21,0,0
+1714098773981,21958,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714098799806,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1262,0,1,1,0,daii-KWRW21,0,0
+1714112691288,23617,UA00 Navigate,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714112719163,31428,UA01 Login,200,OK,Thread Group 1-1,true,99610,0,1,1,0,daii-KWRW21,0,0
+1714112753950,38142,UA02 Add Tenant,200,OK,Thread Group 1-1,true,142033,0,1,1,0,daii-KWRW21,0,0
+1714112795223,3599,UA03 Subscribe App,200,OK,Thread Group 1-1,true,143976,0,1,1,0,daii-KWRW21,0,0
+1714112801855,8881,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,142848,0,1,1,0,daii-KWRW21,0,0
+1714112813789,14826,UA04 Add Admin,200,OK,Thread Group 1-1,true,78632,0,1,1,0,daii-KWRW21,0,0
+1714112831633,9905,UA05 Modify Admin,200,OK,Thread Group 1-1,true,77499,0,1,1,0,daii-KWRW21,0,0
+1714112844564,2985,UA06 Delete Admin,200,OK,Thread Group 1-1,true,76317,0,1,1,0,daii-KWRW21,0,0
+1714112850575,11818,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,100813,0,1,1,0,daii-KWRW21,0,0
+1714112865419,2077,UA08 Next Page,200,OK,Thread Group 1-1,true,101873,0,1,1,0,daii-KWRW21,0,0
+1714112870526,6182,UA09 Tenant Search,200,OK,Thread Group 1-1,true,74313,0,1,1,0,daii-KWRW21,0,0
+1714112879732,10689,UA10 App Attributes,200,OK,Thread Group 1-1,true,99683,0,1,1,0,daii-KWRW21,0,0
+1714112893452,8882,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,86097,0,1,1,0,daii-KWRW21,0,0
+1714112905367,10060,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,86095,0,1,1,0,daii-KWRW21,0,0
+1714112918454,8498,UA42 Manage Client,200,OK,Thread Group 1-1,true,60750,0,1,1,0,daii-KWRW21,0,0
+1714112929974,15257,UA20 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714112948372,19659,UA31 Login,200,OK,Thread Group 1-1,true,61507,0,1,1,0,daii-KWRW21,0,0
+1714112971061,19139,UA35 Add Role Group,200,OK,Thread Group 1-1,true,96755,0,1,1,0,daii-KWRW21,0,0
+1714112993228,18276,UA32 Add User,200,OK,Thread Group 1-1,true,100666,0,1,1,0,daii-KWRW21,0,0
+1714113014525,7270,UA33 Assign Role,200,OK,Thread Group 1-1,true,54280,0,1,1,0,daii-KWRW21,0,0
+1714113024826,4731,UA37 Activate User,200,OK,Thread Group 1-1,true,85502,0,1,1,0,daii-KWRW21,0,0
+1714113032590,2132,UA34 Delete User,200,OK,Thread Group 1-1,true,142228,0,1,1,0,daii-KWRW21,0,0
+1714113037752,4504,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,66314,0,1,1,0,daii-KWRW21,0,0
+1714113045285,9080,UA50 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714113057403,21709,UA61 Login,200,OK,Thread Group 1-1,true,60243,0,1,1,0,daii-KWRW21,0,0
+1714113089748,20006,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,224891,0,1,1,0,daii-KWRW21,0,0
+1714113112793,10155,UA63 User Attributes,200,OK,Thread Group 1-1,true,231154,0,1,1,0,daii-KWRW21,0,0
+1714113125977,883,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,60580,0,1,1,0,daii-KWRW21,0,0
+1714113129890,10493,UA80 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714113143413,33330,UA70 Login,200,OK,Thread Group 1-1,true,112860,0,1,1,0,daii-KWRW21,0,0
+1714113184178,40351,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714113227556,3958,UA72 Audit Export,200,OK,Thread Group 1-1,true,80035,0,1,1,0,daii-KWRW21,0,0
+1714113234544,4329,UA73 Audit Download,200,OK,Thread Group 1-1,true,40365,0,1,1,0,daii-KWRW21,0,0
+1714113241897,47306,UA79 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 18 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1714113651056,22332,UA00 Navigate,200,OK,Thread Group 1-1,true,109295,0,1,1,0,daii-KWRW21,0,0
+1714113676478,29830,UA70 Login,200,OK,Thread Group 1-1,true,112714,0,1,1,0,daii-KWRW21,0,0
+1714113709466,18483,UA71 Audit Search,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714113730977,2574,UA72 Audit Export,200,OK,Thread Group 1-1,true,69983,0,1,1,0,daii-KWRW21,0,0
+1714113736579,2325,UA73 Audit Download,200,OK,Thread Group 1-1,true,40365,0,1,1,0,daii-KWRW21,0,0
+1714113741933,9782,UA79 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1714113754749,13494,UA80 Login,200,OK,Thread Group 1-1,true,148302,0,1,1,0,daii-KWRW21,0,0
+1714113771284,19598,UA81 Create Product,200,OK,Thread Group 1-1,true,76991,0,1,1,0,daii-KWRW21,0,0
+1714113793924,16761,UA82 Create Policy,200,OK,Thread Group 1-1,true,93671,0,1,1,0,daii-KWRW21,0,0
+1714113813712,23909,UA83 Create License,200,OK,Thread Group 1-1,true,40371,0,1,1,0,daii-KWRW21,0,0
+1714113840647,10541,UA89 Logout,200,OK,Thread Group 1-1,true,109301,0,1,1,0,daii-KWRW21,0,0
+1716486196243,22387,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716486221783,35469,UA80 Login,200,OK,Thread Group 1-1,true,153835,0,1,1,0,daii-KWRW21,0,0
+1716486260302,49646,UA81 Create Product,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 50 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='product-creation-btn']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: [id='product-creation-btn'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.210, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51951}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:51951/devtoo..., se:cdpVersion: 124.0.6367.210, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2bdbbebd62746d13b795e65cc03c5235
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 50",Thread Group 1-1,false,2519,0,1,1,0,daii-KWRW21,0,0
+1716488148599,23794,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716488175524,34309,UA80 Login,200,OK,Thread Group 1-1,true,153837,0,1,1,0,daii-KWRW21,0,0
+1716488212917,20420,UA81 Create Product,200,OK,Thread Group 1-1,true,81413,0,1,1,0,daii-KWRW21,0,0
+1716488236364,31331,UA82 Create Policy,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 20 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='policy-creation-btn']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: [id='policy-creation-btn'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.210, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52712}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:52712/devtoo..., se:cdpVersion: 124.0.6367.210, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7275acfaf5ca80859b28edcb49b4e9a8
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 20",Thread Group 1-1,false,2517,0,1,1,0,daii-KWRW21,0,0
+1716489109754,24348,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716489137195,33748,UA80 Login,200,OK,Thread Group 1-1,true,153837,0,1,1,0,daii-KWRW21,0,0
+1716489173996,21915,UA81 Create Product,200,OK,Thread Group 1-1,true,81413,0,1,1,0,daii-KWRW21,0,0
+1716489198943,1869,UA82 Create Policy,200,OK,Thread Group 1-1,true,87604,0,1,1,0,daii-KWRW21,0,0
+1716489203844,31357,UA83 Create License,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 22 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='create-License']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: [id='create-License'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.210, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53030}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:53030/devtoo..., se:cdpVersion: 124.0.6367.210, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a8d4619b0eb9266d2a092abe29e2a4f
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 22",Thread Group 1-1,false,2507,0,1,1,0,daii-KWRW21,0,0
+1716489393825,14467,UA00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: no such execution context
+  (Session info: chrome=124.0.6367.210)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bbac722f26c5c44a6f536bafc20a248a, findElement {using=css selector, value=[data-e2e-label='identification_username_input']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.210, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53156}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:53156/devtoo..., se:cdpVersion: 124.0.6367.210, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bbac722f26c5c44a6f536bafc20a248a
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,2582,0,1,1,0,daii-KWRW21,0,0
+1716489903915,24919,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716489932015,37222,UA80 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 36 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='manage-product-tab']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: [id='manage-product-tab'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 124.0.6367.210, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53319}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:53319/devtoo..., se:cdpVersion: 124.0.6367.210, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b0bab779cb1d745b363a863e33c6e51a
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 36",Thread Group 1-1,false,2515,0,1,1,0,daii-KWRW21,0,0
+1716490047037,23741,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716490073846,32425,UA80 Login,200,OK,Thread Group 1-1,true,153837,0,1,1,0,daii-KWRW21,0,0
+1716490109350,21127,UA81 Create Product,200,OK,Thread Group 1-1,true,81413,0,1,1,0,daii-KWRW21,0,0
+1716490133508,1943,UA82 Create Policy,200,OK,Thread Group 1-1,true,87604,0,1,1,0,daii-KWRW21,0,0
+1716490138485,1371,UA83 Create License,200,OK,Thread Group 1-1,true,153853,0,1,1,0,daii-KWRW21,0,0
+1716490142888,12626,UA89 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716490347405,22756,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716490373234,30028,UA80 Login,200,OK,Thread Group 1-1,true,153837,0,1,1,0,daii-KWRW21,0,0
+1716490406376,21264,UA81 Create Product,200,OK,Thread Group 1-1,true,81413,0,1,1,0,daii-KWRW21,0,0
+1716490430670,1905,UA82 Create Policy,200,OK,Thread Group 1-1,true,87604,0,1,1,0,daii-KWRW21,0,0
+1716490435607,927,UA83 Create License,200,OK,Thread Group 1-1,true,153853,0,1,1,0,daii-KWRW21,0,0
+1716490439562,9869,UA89 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716933635418,21453,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716933661339,34920,UA01 Login,200,OK,Thread Group 1-1,true,105419,0,1,1,0,daii-KWRW21,0,0
+1716933699751,39003,UA02 Add Tenant,200,OK,Thread Group 1-1,true,151847,0,1,1,0,daii-KWRW21,0,0
+1716933741942,3591,UA03 Subscribe App,200,OK,Thread Group 1-1,true,153800,0,1,1,0,daii-KWRW21,0,0
+1716933748568,9291,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,152672,0,1,1,0,daii-KWRW21,0,0
+1716933760916,10584,UA04 Add Admin,200,OK,Thread Group 1-1,true,84715,0,1,1,0,daii-KWRW21,0,0
+1716933774529,12452,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83582,0,1,1,0,daii-KWRW21,0,0
+1716933790013,2663,UA06 Delete Admin,200,OK,Thread Group 1-1,true,63242,0,1,1,0,daii-KWRW21,0,0
+1716933795703,12211,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106628,0,1,1,0,daii-KWRW21,0,0
+1716933810949,1996,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1716933815973,6368,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1716933825370,10842,UA10 App Attributes,200,OK,Thread Group 1-1,true,105496,0,1,1,0,daii-KWRW21,0,0
+1716933839240,8071,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,84289,0,1,1,0,daii-KWRW21,0,0
+1716933850341,5219,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,84287,0,1,1,0,daii-KWRW21,0,0
+1716933858590,13259,UA42 Manage Client,200,OK,Thread Group 1-1,true,66565,0,1,1,0,daii-KWRW21,0,0
+1716933874875,15697,UA20 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716933893606,15925,UA31 Login,200,OK,Thread Group 1-1,true,67044,0,1,1,0,daii-KWRW21,0,0
+1716933912567,14370,UA35 Add Role Group,200,OK,Thread Group 1-1,true,106776,0,1,1,0,daii-KWRW21,0,0
+1716933929962,16404,UA32 Add User,200,OK,Thread Group 1-1,true,108562,0,1,1,0,daii-KWRW21,0,0
+1716933949398,6759,UA33 Assign Role,200,OK,Thread Group 1-1,true,60086,0,1,1,0,daii-KWRW21,0,0
+1716933959177,3896,UA37 Activate User,200,OK,Thread Group 1-1,true,91308,0,1,1,0,daii-KWRW21,0,0
+1716933966123,2457,UA34 Delete User,200,OK,Thread Group 1-1,true,150098,0,1,1,0,daii-KWRW21,0,0
+1716933971615,4219,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,71830,0,1,1,0,daii-KWRW21,0,0
+1716933978860,9881,UA50 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716933991780,20923,UA61 Login,200,OK,Thread Group 1-1,true,65780,0,1,1,0,daii-KWRW21,0,0
+1716934015721,24385,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,231421,0,1,1,0,daii-KWRW21,0,0
+1716934043144,10068,UA63 User Attributes,200,OK,Thread Group 1-1,true,231441,0,1,1,0,daii-KWRW21,0,0
+1716934056264,957,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,65896,0,1,1,0,daii-KWRW21,0,0
+1716934060247,10813,UA80 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716934074090,19067,UA70 Login,200,OK,Thread Group 1-1,true,45867,0,1,1,0,daii-KWRW21,0,0
+1716934096179,38379,UA71 Audit Search,200,OK,Thread Group 1-1,true,92977,0,1,1,0,daii-KWRW21,0,0
+1716934137589,2870,UA72 Audit Export,200,OK,Thread Group 1-1,true,95907,0,1,1,0,daii-KWRW21,0,0
+1716934143489,2179,UA73 Audit Download,200,OK,Thread Group 1-1,true,45902,0,1,1,0,daii-KWRW21,0,0
+1716934148684,40145,UA79 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1716934192208,52635,UA80 Login,200,OK,Thread Group 1-1,true,153837,0,1,1,0,daii-KWRW21,0,0
+1716934247874,60100,UA81 Create Product,200,OK,Thread Group 1-1,true,81413,0,1,1,0,daii-KWRW21,0,0
+1716934311016,680,UA82 Create Policy,200,OK,Thread Group 1-1,true,55860,0,1,1,0,daii-KWRW21,0,0
+1716934314726,3589,UA83 Create License,200,OK,Thread Group 1-1,true,153849,0,1,1,0,daii-KWRW21,0,0
+1716934321338,43387,UA89 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 18 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1717014206261,13020,UA00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: no such execution context
+  (Session info: chrome=125.0.6422.78)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3c23c0daafcdb63bdcd038306d8d5c42, findElement {using=css selector, value=[data-e2e-label='identification_username_input']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.78, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52697}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:52697/devtoo..., se:cdpVersion: 125.0.6422.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3c23c0daafcdb63bdcd038306d8d5c42
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,2579,0,1,1,0,daii-KWRW21,0,0
+1717014273372,19277,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717014296632,35574,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717014335306,43947,UA02 Add Tenant,200,OK,Thread Group 1-1,true,154472,0,1,1,0,daii-KWRW21,0,0
+1717014382511,4054,UA03 Subscribe App,200,OK,Thread Group 1-1,true,157538,0,1,1,0,daii-KWRW21,0,0
+1717014389673,9143,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,156410,0,1,1,0,daii-KWRW21,0,0
+1717014401877,13749,UA04 Add Admin,200,OK,Thread Group 1-1,true,84717,0,1,1,0,daii-KWRW21,0,0
+1717014418656,9414,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83584,0,1,1,0,daii-KWRW21,0,0
+1717014431093,2138,UA06 Delete Admin,200,OK,Thread Group 1-1,true,63242,0,1,1,0,daii-KWRW21,0,0
+1717014436260,12916,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106626,0,1,1,0,daii-KWRW21,0,0
+1717014452206,2135,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1717014457365,6276,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717014466664,17090,UA10 App Attributes,200,OK,Thread Group 1-1,true,105498,0,1,1,0,daii-KWRW21,0,0
+1717014486798,7299,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,84282,0,1,1,0,daii-KWRW21,0,0
+1717014497119,6467,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,84287,0,1,1,0,daii-KWRW21,0,0
+1717014506638,7903,UA42 Manage Client,200,OK,Thread Group 1-1,true,66565,0,1,1,0,daii-KWRW21,0,0
+1717014517569,15322,UA20 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717014535920,20893,UA31 Login,200,OK,Thread Group 1-1,true,66937,0,1,1,0,daii-KWRW21,0,0
+1717014559828,23213,UA35 Add Role Group,200,OK,Thread Group 1-1,true,106776,0,1,1,0,daii-KWRW21,0,0
+1717014586067,31615,UA32 Add User,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 53 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[id='npdemo-chip-role-roles-commonUser']"" ) ) ) 
+
+Target exception: org.openqa.selenium.WebDriverException: disconnected: not connected to DevTools
+  (failed to check if window was closed: disconnected: not connected to DevTools)
+  (Session info: chrome=125.0.6422.78)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [204ee447dc3a8cb71f437d775d5b86f1, findElement {using=css selector, value=[id='npdemo-chip-role-roles-commonUser']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.78, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52741}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:52741/devtoo..., se:cdpVersion: 125.0.6422.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 204ee447dc3a8cb71f437d775d5b86f1
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 53",Thread Group 1-1,false,2659,0,1,1,0,daii-KWRW21,0,0
+1717014998940,17315,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717015020399,40707,UA01 Login,200,OK,Thread Group 1-1,true,105421,0,1,1,0,daii-KWRW21,0,0
+1717015064503,133622,UA02 Add Tenant,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 60 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[id='id-aliasappperftest']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='id-aliasappperftest'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 60",Thread Group 1-1,false,1488,0,1,1,0,daii-KWRW21,0,0
+1717015284324,22978,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717015311377,33585,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717015348514,34004,UA02 Add Tenant,200,OK,Thread Group 1-1,true,155576,0,1,1,0,daii-KWRW21,0,0
+1717015385682,3958,UA03 Subscribe App,200,OK,Thread Group 1-1,true,157538,0,1,1,0,daii-KWRW21,0,0
+1717015392666,12096,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,156410,0,1,1,0,daii-KWRW21,0,0
+1717015407813,11577,UA04 Add Admin,200,OK,Thread Group 1-1,true,84717,0,1,1,0,daii-KWRW21,0,0
+1717015422418,8813,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83584,0,1,1,0,daii-KWRW21,0,0
+1717015434264,2484,UA06 Delete Admin,200,OK,Thread Group 1-1,true,63242,0,1,1,0,daii-KWRW21,0,0
+1717015439772,10614,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106626,0,1,1,0,daii-KWRW21,0,0
+1717015453418,2001,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1717015458451,6391,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717015467868,9691,UA10 App Attributes,200,OK,Thread Group 1-1,true,105498,0,1,1,0,daii-KWRW21,0,0
+1717015480586,10913,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,86823,0,1,1,0,daii-KWRW21,0,0
+1717015494538,14584,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,86828,0,1,1,0,daii-KWRW21,0,0
+1717015512153,8641,UA42 Manage Client,200,OK,Thread Group 1-1,true,90211,0,1,1,0,daii-KWRW21,0,0
+1717015523828,14925,UA20 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717015541795,17416,UA31 Login,200,OK,Thread Group 1-1,true,67044,0,1,1,0,daii-KWRW21,0,0
+1717015562233,22896,UA35 Add Role Group,200,OK,Thread Group 1-1,true,108261,0,1,1,0,daii-KWRW21,0,0
+1717015588166,27912,UA32 Add User,200,OK,Thread Group 1-1,true,109258,0,1,1,0,daii-KWRW21,0,0
+1717015619104,6268,UA33 Assign Role,200,OK,Thread Group 1-1,true,60086,0,1,1,0,daii-KWRW21,0,0
+1717015628404,12938,UA37 Activate User,200,OK,Thread Group 1-1,true,86442,0,1,1,0,daii-KWRW21,0,0
+1717015644387,5270,UA34 Delete User,200,OK,Thread Group 1-1,true,150146,0,1,1,0,daii-KWRW21,0,0
+1717015652694,6505,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,71830,0,1,1,0,daii-KWRW21,0,0
+1717015662232,14335,UA50 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717015679599,18572,UA61 Login,200,OK,Thread Group 1-1,true,65780,0,1,1,0,daii-KWRW21,0,0
+1717015701189,26667,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,231421,0,1,1,0,daii-KWRW21,0,0
+1717015730906,17633,UA63 User Attributes,200,OK,Thread Group 1-1,true,237663,0,1,1,0,daii-KWRW21,0,0
+1717015751579,2892,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,65896,0,1,1,0,daii-KWRW21,0,0
+1717015757669,18400,UA80 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717015779121,9370,UA70 Login,200,OK,Thread Group 1-1,true,45867,0,1,1,0,daii-KWRW21,0,0
+1717015791513,62214,UA71 Audit Search,200,OK,Thread Group 1-1,true,92977,0,1,1,0,daii-KWRW21,0,0
+1717015856772,6181,UA72 Audit Export,200,OK,Thread Group 1-1,true,92977,0,1,1,0,daii-KWRW21,0,0
+1717015865977,7369,UA73 Audit Download,200,OK,Thread Group 1-1,true,97641,0,1,1,0,daii-KWRW21,0,0
+1717015876374,38463,UA79 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 18 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1717022441623,21728,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717022467350,32830,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717022503589,34047,UA02 Add Tenant,200,OK,Thread Group 1-1,true,154472,0,1,1,0,daii-KWRW21,0,0
+1717022540725,3734,UA03 Subscribe App,200,OK,Thread Group 1-1,true,157538,0,1,1,0,daii-KWRW21,0,0
+1717022547559,12295,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,156410,0,1,1,0,daii-KWRW21,0,0
+1717022562892,12522,UA04 Add Admin,200,OK,Thread Group 1-1,true,84717,0,1,1,0,daii-KWRW21,0,0
+1717022578438,9641,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83584,0,1,1,0,daii-KWRW21,0,0
+1717022591102,2066,UA06 Delete Admin,200,OK,Thread Group 1-1,true,63242,0,1,1,0,daii-KWRW21,0,0
+1717022596196,12718,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106628,0,1,1,0,daii-KWRW21,0,0
+1717022611941,2225,UA08 Next Page,200,OK,Thread Group 1-1,true,107686,0,1,1,0,daii-KWRW21,0,0
+1717022617196,6395,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717022626623,10032,UA10 App Attributes,200,OK,Thread Group 1-1,true,105498,0,1,1,0,daii-KWRW21,0,0
+1717022639683,19393,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,89364,0,1,1,0,daii-KWRW21,0,0
+1717022662113,7265,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,89369,0,1,1,0,daii-KWRW21,0,0
+1717022672407,8042,UA42 Manage Client,200,OK,Thread Group 1-1,true,90211,0,1,1,0,daii-KWRW21,0,0
+1717022683478,15695,UA20 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717022702226,10250,UA31 Login,200,OK,Thread Group 1-1,true,66937,0,1,1,0,daii-KWRW21,0,0
+1717022715505,21013,UA35 Add Role Group,200,OK,Thread Group 1-1,true,108268,0,1,1,0,daii-KWRW21,0,0
+1717022739557,26006,UA32 Add User,200,OK,Thread Group 1-1,true,109258,0,1,1,0,daii-KWRW21,0,0
+1717022768587,6103,UA33 Assign Role,200,OK,Thread Group 1-1,true,60086,0,1,1,0,daii-KWRW21,0,0
+1717022777716,19119,UA37 Activate User,200,OK,Thread Group 1-1,true,91308,0,1,1,0,daii-KWRW21,0,0
+1717022799892,2883,UA34 Delete User,200,OK,Thread Group 1-1,true,150146,0,1,1,0,daii-KWRW21,0,0
+1717022805810,6182,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,71830,0,1,1,0,daii-KWRW21,0,0
+1717022815020,11327,UA50 Logout,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717022829380,19366,UA61 Login,200,OK,Thread Group 1-1,true,65873,0,1,1,0,daii-KWRW21,0,0
+1717022851784,41099,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,231421,0,1,1,0,daii-KWRW21,0,0
+1717022896090,58356,UA63 User Attributes,200,OK,Thread Group 1-1,true,231441,0,1,1,0,daii-KWRW21,0,0
+1717022957495,5416,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,65896,0,1,1,0,daii-KWRW21,0,0
+1717022965938,41212,UA80 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 18 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1717098469742,18522,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717098492372,30065,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717098525489,40476,UA02 Add Tenant,200,OK,Thread Group 1-1,true,154472,0,1,1,0,daii-KWRW21,0,0
+1717098569048,3840,UA03 Subscribe App,200,OK,Thread Group 1-1,true,157538,0,1,1,0,daii-KWRW21,0,0
+1717098575983,11387,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,156410,0,1,1,0,daii-KWRW21,0,0
+1717098590422,14604,UA04 Add Admin,200,OK,Thread Group 1-1,true,84716,0,1,1,0,daii-KWRW21,0,0
+1717098608054,19058,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83583,0,1,1,0,daii-KWRW21,0,0
+1717098630182,7199,UA06 Delete Admin,200,OK,Thread Group 1-1,true,82403,0,1,1,0,daii-KWRW21,0,0
+1717098640409,36733,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106628,0,1,1,0,daii-KWRW21,0,0
+1717098680161,1830,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1717098685020,7762,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717098695803,20382,UA10 App Attributes,200,OK,Thread Group 1-1,true,105498,0,1,1,0,daii-KWRW21,0,0
+1717098719393,36369,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,83146,0,1,1,0,daii-KWRW21,0,0
+1717098758790,23581,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,84287,0,1,1,0,daii-KWRW21,0,0
+1717098785401,18329,UA42 Manage Client,200,OK,Thread Group 1-1,true,66565,0,1,1,0,daii-KWRW21,0,0
+1717098806758,37602,UA20 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 18 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1717109487719,24450,UA00 Navigate,200,OK,Thread Group 1-1,true,115753,0,1,1,0,daii-KWRW21,0,0
+1717109516305,34735,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717109554147,41502,UA02 Add Tenant,200,OK,Thread Group 1-1,true,154472,0,1,1,0,daii-KWRW21,0,0
+1717109598739,4130,UA03 Subscribe App,200,OK,Thread Group 1-1,true,157538,0,1,1,0,daii-KWRW21,0,0
+1717109605977,10731,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,156410,0,1,1,0,daii-KWRW21,0,0
+1717109619960,14686,UA04 Add Admin,200,OK,Thread Group 1-1,true,84716,0,1,1,0,daii-KWRW21,0,0
+1717109637678,9186,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83583,0,1,1,0,daii-KWRW21,0,0
+1717109649893,3600,UA06 Delete Admin,200,OK,Thread Group 1-1,true,82403,0,1,1,0,daii-KWRW21,0,0
+1717109656513,12138,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106621,0,1,1,0,daii-KWRW21,0,0
+1717109671680,1973,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1717109676682,6181,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717109685891,9539,UA10 App Attributes,200,OK,Thread Group 1-1,true,105496,0,1,1,0,daii-KWRW21,0,0
+1717109698452,101680,UA40 Notification Consumer,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 67 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .xpath ( ""//tr/td[contains(text(),'platform-app-qa-ui-ntconsumer-"" + MRN + ""')]/following-sibling::td//button/span[contains(text(),'VALIDATE')]/parent::button"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //tr/td[contains(text(),'platform-app-qa-ui-ntconsumer-20240530155231129-1')]/following-sibling::td//button/span[contains(text(),'VALIDATE')]/parent::button (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.141, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58751}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:58751/devtoo..., se:cdpVersion: 125.0.6422.141, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8321434964e956814e625ff9209bf306
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 67",Thread Group 1-1,false,2757,0,1,1,0,daii-KWRW21,0,0
+1717455443987,27870,UA00 Navigate,200,OK,Thread Group 1-1,true,115777,0,1,1,0,daii-KWRW21,0,0
+1717455476232,36843,UA01 Login,200,OK,Thread Group 1-1,true,105423,0,1,1,0,daii-KWRW21,0,0
+1717455516598,37606,UA02 Add Tenant,200,OK,Thread Group 1-1,true,147014,0,1,1,0,daii-KWRW21,0,0
+1717455557296,4143,UA03 Subscribe App,200,OK,Thread Group 1-1,true,150062,0,1,1,0,daii-KWRW21,0,0
+1717455564551,13731,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,148934,0,1,1,0,daii-KWRW21,0,0
+1717455581365,12584,UA04 Add Admin,200,OK,Thread Group 1-1,true,84715,0,1,1,0,daii-KWRW21,0,0
+1717455596972,9670,UA05 Modify Admin,200,OK,Thread Group 1-1,true,83582,0,1,1,0,daii-KWRW21,0,0
+1717455609668,2916,UA06 Delete Admin,200,OK,Thread Group 1-1,true,82403,0,1,1,0,daii-KWRW21,0,0
+1717455615611,11194,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,106626,0,1,1,0,daii-KWRW21,0,0
+1717455629837,2160,UA08 Next Page,200,OK,Thread Group 1-1,true,107688,0,1,1,0,daii-KWRW21,0,0
+1717455635052,6213,UA09 Tenant Search,200,OK,Thread Group 1-1,true,80128,0,1,1,0,daii-KWRW21,0,0
+1717455644285,11154,UA10 App Attributes,200,OK,Thread Group 1-1,true,105498,0,1,1,0,daii-KWRW21,0,0
+1717455658471,12324,UA40 Notification Consumer,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 30 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .elementToBeClickable ( By .cssSelector ( ""[id='add-consumer']"" ) ) ) 
+
+Target exception: org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.3.1', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4cb3a338c9ed399378de79a0abe963c0, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 125.0.6422.141, chrome: {chromedriverVersion: 124.0.6367.78 (a087f2dd364d..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55513}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(system), se:cdp: ws://localhost:55513/devtoo..., se:cdpVersion: 125.0.6422.141, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4cb3a338c9ed399378de79a0abe963c0
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 30",Thread Group 1-1,false,2500,0,1,1,0,daii-KWRW21,0,0
+1755627609519,5696,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755627619441,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1262,0,1,1,0,daii-KWRW21,0,0
+1755628285572,5453,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755628295072,0,UA01 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation Long.parseLong : at Line: 8 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Long .parseLong ( WDS .args [ 2 ] ) 
+
+Target exception: java.lang.NumberFormatException: For input string: ""path""
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 8",Thread Group 1-1,false,1262,0,1,1,0,daii-KWRW21,0,0
+1755628431029,4946,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755628440099,9403,UA01 Login,200,OK,Thread Group 1-1,true,114853,0,1,1,0,daii-KWRW21,0,0
+1755628452537,5011,UA02 Add Tenant,200,OK,Thread Group 1-1,true,163959,0,1,1,0,daii-KWRW21,0,0
+1755628460572,630,UA03 Subscribe App,200,OK,Thread Group 1-1,true,166692,0,1,1,0,daii-KWRW21,0,0
+1755628464236,6251,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,165552,0,1,1,0,daii-KWRW21,0,0
+1755628473531,31885,UA04 Add Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 49 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .xpath ( ""//td[contains(text(),'"" + tenantAdminUser + ""')]"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //td[contains(text(),'initperfroche+demouser_3@gmail.com')] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 49",Thread Group 1-1,false,1531,0,1,1,0,daii-KWRW21,0,0
+1755749328518,5976,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749338978,6478,UA01 Login,200,OK,Thread Group 1-1,true,114853,0,1,1,0,daii-KWRW21,0,0
+1755749348494,4354,UA02 Add Tenant,200,OK,Thread Group 1-1,true,162716,0,1,1,0,daii-KWRW21,0,0
+1755749355886,653,UA03 Subscribe App,200,OK,Thread Group 1-1,true,165446,0,1,1,0,daii-KWRW21,0,0
+1755749359566,6224,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,164306,0,1,1,0,daii-KWRW21,0,0
+1755749368837,31521,UA04 Add Admin,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 49 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .xpath ( ""//td[contains(text(),'"" + tenantAdminUser + ""')]"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //td[contains(text(),'initperfroche+demouser_3@gmail.com')] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 49",Thread Group 1-1,false,1531,0,1,1,0,daii-KWRW21,0,0
+1755749419558,6068,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749429934,6801,UA01 Login,200,OK,Thread Group 1-1,true,114853,0,1,1,0,daii-KWRW21,0,0
+1755749439762,4850,UA02 Add Tenant,200,OK,Thread Group 1-1,true,162716,0,1,1,0,daii-KWRW21,0,0
+1755749447642,631,UA03 Subscribe App,200,OK,Thread Group 1-1,true,165433,0,1,1,0,daii-KWRW21,0,0
+1755749451301,6229,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,164306,0,1,1,0,daii-KWRW21,0,0
+1755749460573,15414,UA04 Add Admin,200,OK,Thread Group 1-1,true,101325,0,1,1,0,daii-KWRW21,0,0
+1755749479021,4922,UA05 Modify Admin,200,OK,Thread Group 1-1,true,100218,0,1,1,0,daii-KWRW21,0,0
+1755749486973,780,UA06 Delete Admin,200,OK,Thread Group 1-1,true,74253,0,1,1,0,daii-KWRW21,0,0
+1755749490781,7334,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,116050,0,1,1,0,daii-KWRW21,0,0
+1755749501143,570,UA08 Next Page,200,OK,Thread Group 1-1,true,117110,0,1,1,0,daii-KWRW21,0,0
+1755749504746,5630,UA09 Tenant Search,200,OK,Thread Group 1-1,true,89558,0,1,1,0,daii-KWRW21,0,0
+1755749513406,4238,UA10 App Attributes,200,OK,Thread Group 1-1,true,114928,0,1,1,0,daii-KWRW21,0,0
+1755749520683,2842,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,94099,0,1,1,0,daii-KWRW21,0,0
+1755749526552,2184,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,74543,0,1,1,0,daii-KWRW21,0,0
+1755749531759,2057,UA42 Manage Client,200,OK,Thread Group 1-1,true,74871,0,1,1,0,daii-KWRW21,0,0
+1755749536841,3983,UA20 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749543857,5095,UA31 Login,200,OK,Thread Group 1-1,true,75041,0,1,1,0,daii-KWRW21,0,0
+1755749551980,4633,UA35 Add Role Group,200,OK,Thread Group 1-1,true,169985,0,1,1,0,daii-KWRW21,0,0
+1755749559643,5082,UA32 Add User,200,OK,Thread Group 1-1,true,142426,0,1,1,0,daii-KWRW21,0,0
+1755749567762,4918,UA33 Assign Role,200,OK,Thread Group 1-1,true,69481,0,1,1,0,daii-KWRW21,0,0
+1755749575703,1313,UA37 Activate User,200,OK,Thread Group 1-1,true,102325,0,1,1,0,daii-KWRW21,0,0
+1755749580041,1640,UA34 Delete User,200,OK,Thread Group 1-1,true,181272,0,1,1,0,daii-KWRW21,0,0
+1755749584710,1840,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,82802,0,1,1,0,daii-KWRW21,0,0
+1755749589574,3202,UA50 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749595809,5122,UA61 Login,200,OK,Thread Group 1-1,true,75294,0,1,1,0,daii-KWRW21,0,0
+1755749603961,5492,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,248985,0,1,1,0,daii-KWRW21,0,0
+1755749612487,2413,UA63 User Attributes,200,OK,Thread Group 1-1,true,255217,0,1,1,0,daii-KWRW21,0,0
+1755749617931,65,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,75543,0,1,1,0,daii-KWRW21,0,0
+1755749621007,2773,UA80 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749626810,4760,UA70 Login,200,OK,Thread Group 1-1,true,55292,0,1,1,0,daii-KWRW21,0,0
+1755749634587,1719,UA71 Audit Search,200,OK,Thread Group 1-1,true,84945,0,1,1,0,daii-KWRW21,0,0
+1755749639323,604,UA72 Audit Export,200,OK,Thread Group 1-1,true,84945,0,1,1,0,daii-KWRW21,0,0
+1755749642943,605,UA73 Audit Download,200,OK,Thread Group 1-1,true,55327,0,1,1,0,daii-KWRW21,0,0
+1755749646570,3140,UA79 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755749652742,9641,UA80 Login,200,OK,Thread Group 1-1,true,163398,0,1,1,0,daii-KWRW21,0,0
+1755749665401,1431,UA81 Create Product,200,OK,Thread Group 1-1,true,74817,0,1,1,0,daii-KWRW21,0,0
+1755749669854,68,UA82 Create Policy,200,OK,Thread Group 1-1,true,65421,0,1,1,0,daii-KWRW21,0,0
+1755749672944,84,UA83 Create License,200,OK,Thread Group 1-1,true,163634,0,1,1,0,daii-KWRW21,0,0
+1755749676052,3181,UA89 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798315135,6172,UA00 Navigate,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798326013,6015,UA01 Login,200,OK,Thread Group 1-1,true,114853,0,1,1,0,daii-KWRW21,0,0
+1755798335059,3899,UA02 Add Tenant,200,OK,Thread Group 1-1,true,170174,0,1,1,0,daii-KWRW21,0,0
+1755798341990,659,UA03 Subscribe App,200,OK,Thread Group 1-1,true,172909,0,1,1,0,daii-KWRW21,0,0
+1755798345680,6222,UA11 Subscribe Role Type,200,OK,Thread Group 1-1,true,171782,0,1,1,0,daii-KWRW21,0,0
+1755798354934,4508,UA04 Add Admin,200,OK,Thread Group 1-1,true,101324,0,1,1,0,daii-KWRW21,0,0
+1755798362463,5067,UA05 Modify Admin,200,OK,Thread Group 1-1,true,100217,0,1,1,0,daii-KWRW21,0,0
+1755798370556,759,UA06 Delete Admin,200,OK,Thread Group 1-1,true,74253,0,1,1,0,daii-KWRW21,0,0
+1755798374344,7822,UA07 Delete Tenant,200,OK,Thread Group 1-1,true,116050,0,1,1,0,daii-KWRW21,0,0
+1755798385182,554,UA08 Next Page,200,OK,Thread Group 1-1,true,117110,0,1,1,0,daii-KWRW21,0,0
+1755798388758,5630,UA09 Tenant Search,200,OK,Thread Group 1-1,true,89558,0,1,1,0,daii-KWRW21,0,0
+1755798397416,3633,UA10 App Attributes,200,OK,Thread Group 1-1,true,115150,0,1,1,0,daii-KWRW21,0,0
+1755798404076,2778,UA40 Notification Consumer,200,OK,Thread Group 1-1,true,94099,0,1,1,0,daii-KWRW21,0,0
+1755798409868,2104,UA41 Notification Subscribe,200,OK,Thread Group 1-1,true,74543,0,1,1,0,daii-KWRW21,0,0
+1755798414992,2041,UA42 Manage Client,200,OK,Thread Group 1-1,true,75958,0,1,1,0,daii-KWRW21,0,0
+1755798420050,3611,UA20 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798426688,5598,UA31 Login,200,OK,Thread Group 1-1,true,75252,0,1,1,0,daii-KWRW21,0,0
+1755798435306,3016,UA35 Add Role Group,200,OK,Thread Group 1-1,true,169978,0,1,1,0,daii-KWRW21,0,0
+1755798441352,4559,UA32 Add User,200,OK,Thread Group 1-1,true,142426,0,1,1,0,daii-KWRW21,0,0
+1755798448945,2325,UA33 Assign Role,200,OK,Thread Group 1-1,true,69481,0,1,1,0,daii-KWRW21,0,0
+1755798454289,1318,UA37 Activate User,200,OK,Thread Group 1-1,true,102325,0,1,1,0,daii-KWRW21,0,0
+1755798458633,1120,UA34 Delete User,200,OK,Thread Group 1-1,true,181229,0,1,1,0,daii-KWRW21,0,0
+1755798462778,1805,UA36 Delete Role Group,200,OK,Thread Group 1-1,true,82802,0,1,1,0,daii-KWRW21,0,0
+1755798467609,2525,UA50 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798473157,4686,UA61 Login,200,OK,Thread Group 1-1,true,75294,0,1,1,0,daii-KWRW21,0,0
+1755798480862,5429,UA62 Pre User Attributes,200,OK,Thread Group 1-1,true,248985,0,1,1,0,daii-KWRW21,0,0
+1755798489322,1928,UA63 User Attributes,200,OK,Thread Group 1-1,true,255217,0,1,1,0,daii-KWRW21,0,0
+1755798494272,40,UA64 Post User Attributes,200,OK,Thread Group 1-1,true,75543,0,1,1,0,daii-KWRW21,0,0
+1755798497336,2593,UA80 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798502952,4708,UA70 Login,200,OK,Thread Group 1-1,true,55292,0,1,1,0,daii-KWRW21,0,0
+1755798510686,1759,UA71 Audit Search,200,OK,Thread Group 1-1,true,84945,0,1,1,0,daii-KWRW21,0,0
+1755798515474,624,UA72 Audit Export,200,OK,Thread Group 1-1,true,84945,0,1,1,0,daii-KWRW21,0,0
+1755798519118,616,UA73 Audit Download,200,OK,Thread Group 1-1,true,55327,0,1,1,0,daii-KWRW21,0,0
+1755798522749,3175,UA79 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0
+1755798528953,6362,UA80 Login,200,OK,Thread Group 1-1,true,163398,0,1,1,0,daii-KWRW21,0,0
+1755798538337,1474,UA81 Create Product,200,OK,Thread Group 1-1,true,74817,0,1,1,0,daii-KWRW21,0,0
+1755798542831,56,UA82 Create Policy,200,OK,Thread Group 1-1,true,65421,0,1,1,0,daii-KWRW21,0,0
+1755798545904,69,UA83 Create License,200,OK,Thread Group 1-1,true,163634,0,1,1,0,daii-KWRW21,0,0
+1755798548992,3164,UA89 Logout,200,OK,Thread Group 1-1,true,115784,0,1,1,0,daii-KWRW21,0,0

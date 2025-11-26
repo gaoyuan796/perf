@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="90" it="0" lt="89" ct="0" ts="1711130054954" s="false" lb="PA01 03 token" rc="400" rm="Bad Request" tn=" OIDC Login 1-1" dt="text" de="" by="916" sby="2502" ng="1" na="1">
+  <assertionResult>
+    <name>access_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;access_token&apos;]</failureMessage>
+  </assertionResult>
+  <assertionResult>
+    <name>id_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;id_token&apos;]</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Fri, 22 Mar 2024 17:54:15 GMT
+Content-Type: application/json
+Content-Length: 62
+Connection: keep-alive
+set-cookie: AWSALB=pPGvP8M8PitddqciZHgmZ8YRzvkdw9MpmOjaBDz8bSpNwkCE/1tJfMWXA+sgJZ+uMizM7TM+S13RmWnbgJMzvB3NuEgvvs/bMfL5AEgNM3GBY+P++3XUpmdgATRy; Expires=Fri, 29 Mar 2024 17:54:15 GMT; Path=/
+set-cookie: AWSALBCORS=pPGvP8M8PitddqciZHgmZ8YRzvkdw9MpmOjaBDz8bSpNwkCE/1tJfMWXA+sgJZ+uMizM7TM+S13RmWnbgJMzvB3NuEgvvs/bMfL5AEgNM3GBY+P++3XUpmdgATRy; Expires=Fri, 29 Mar 2024 17:54:15 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store
+pragma: no-cache
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 86880bbba97b9878-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Length: 114
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+Host: keycloak.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.12 (Java/21.0.2)
+Authorization: Basic cGVyZm9ybWFuY2UtdGVzdGluZzozYzg2YmVmMS02NjMyLTQyN2QtOThlNS02OTcyYTIxOTQ0YWU=
+</requestHeader>
+  <java.net.URL>https://keycloak.intperf.platform.navify.com/auth/realms/patients/protocol/openid-connect/token</java.net.URL>
+</httpSample>
+
+
+
+<httpSample t="63" it="0" lt="63" ct="0" ts="1712791118243" s="false" lb="PA01 03 token" rc="400" rm="Bad Request" tn=" OIDC Login 1-1" dt="text" de="" by="916" sby="2502" ng="1" na="1">
+  <assertionResult>
+    <name>access_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;access_token&apos;]</failureMessage>
+  </assertionResult>
+  <assertionResult>
+    <name>id_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;id_token&apos;]</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Wed, 10 Apr 2024 23:18:38 GMT
+Content-Type: application/json
+Content-Length: 62
+Connection: keep-alive
+set-cookie: AWSALB=GoxxFivkSuJ7w57TsgiQkzZReJpefb0+ehUqh0Q4d8MgkZ5a+zqKAHG03IvUzsCLC73GVWZYOnPGDWPBmu3wIl7+ppBfs04/pcNTit9rUN4DI4r6Gwo9A+CYprFR; Expires=Wed, 17 Apr 2024 23:18:38 GMT; Path=/
+set-cookie: AWSALBCORS=GoxxFivkSuJ7w57TsgiQkzZReJpefb0+ehUqh0Q4d8MgkZ5a+zqKAHG03IvUzsCLC73GVWZYOnPGDWPBmu3wIl7+ppBfs04/pcNTit9rUN4DI4r6Gwo9A+CYprFR; Expires=Wed, 17 Apr 2024 23:18:38 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store
+pragma: no-cache
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 872675094deb9849-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Length: 114
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+Host: keycloak.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.12 (Java/21.0.2)
+Authorization: Basic cGVyZm9ybWFuY2UtdGVzdGluZzozYzg2YmVmMS02NjMyLTQyN2QtOThlNS02OTcyYTIxOTQ0YWU=
+</requestHeader>
+  <java.net.URL>https://keycloak.intperf.platform.navify.com/auth/realms/patients/protocol/openid-connect/token</java.net.URL>
+</httpSample>
+
+<httpSample t="72" it="0" lt="72" ct="0" ts="1712791272191" s="false" lb="PA01 03 token" rc="400" rm="Bad Request" tn=" OIDC Login 1-1" dt="text" de="" by="916" sby="2502" ng="1" na="1">
+  <assertionResult>
+    <name>access_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;access_token&apos;]</failureMessage>
+  </assertionResult>
+  <assertionResult>
+    <name>id_token in response</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>No results for path: $[&apos;id_token&apos;]</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Wed, 10 Apr 2024 23:21:12 GMT
+Content-Type: application/json
+Content-Length: 62
+Connection: keep-alive
+set-cookie: AWSALB=n48SogXOmKjOERDQluBTwXOZqSnLnhBgsea9ZODyUXkZUeVz8geHxbtkkL79IHRqui/pqDoeka7qtbGeBwPodPcoGa8dlze37k6mfcS4gawmPRO23CB3pC6KDLaG; Expires=Wed, 17 Apr 2024 23:21:12 GMT; Path=/
+set-cookie: AWSALBCORS=n48SogXOmKjOERDQluBTwXOZqSnLnhBgsea9ZODyUXkZUeVz8geHxbtkkL79IHRqui/pqDoeka7qtbGeBwPodPcoGa8dlze37k6mfcS4gawmPRO23CB3pC6KDLaG; Expires=Wed, 17 Apr 2024 23:21:12 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store
+pragma: no-cache
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 872678cb6b5d7ae6-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Length: 114
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+Host: keycloak.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.12 (Java/21.0.2)
+Authorization: Basic cGVyZm9ybWFuY2UtdGVzdGluZzozYzg2YmVmMS02NjMyLTQyN2QtOThlNS02OTcyYTIxOTQ0YWU=
+</requestHeader>
+  <java.net.URL>https://keycloak.intperf.platform.navify.com/auth/realms/patients/protocol/openid-connect/token</java.net.URL>
+</httpSample>
+
+
+<httpSample t="0" it="0" lt="0" ct="0" ts="1725899549436" s="false" lb="PA01 02 login" rc="Non HTTP response code: java.net.URISyntaxException" rm="Non HTTP response message: Illegal character in path at index 46: https://keycloak.intperf.platform.navify.com/${form_action}" tn=" OIDC Login 1-1" dt="text" de="" by="1195" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>User Was Redirected</name>
+    <failure>true</failure>
+    <error>false</error>
+    <failureMessage>Test failed: code expected to match /302/</failureMessage>
+  </assertionResult>
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <java.net.URL>https://keycloak.intperf.platform.navify.com/${form_action}</java.net.URL>
+</httpSample>
+
+
+</testResults>

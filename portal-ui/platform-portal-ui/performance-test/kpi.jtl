@@ -1,0 +1,58 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1713507059141,0,PT10 Navigate,500,"Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' : org .openqa .selenium 
+ in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . '' at line number 8",Thread Group 1-1,false,1215,0,1,1,0,daii-KWRW21,0,0
+1713507909957,0,PT10 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713507953867,0,PT10 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Token Parsing Error: Lexical error at line 17, column 30.  Encountered: ""/"" (47), after : ""\':"": <at unknown location>
+ in <unknown file>",Thread Group 1-1,false,975,0,1,1,0,daii-KWRW21,0,0
+1713508032602,53944,PT10 Navigate,200,OK,Thread Group 1-1,true,109140,0,1,1,0,daii-KWRW21,0,0
+1713508089626,0,PT11 Login,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 11 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 11",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713508129709,100033,PT10 Navigate,200,OK,Thread Group 1-1,true,109158,0,1,1,0,daii-KWRW21,0,0
+1713508232817,956,PT11 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String [ ] ("" at line 18, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1024,0,1,1,0,daii-KWRW21,0,0
+1713508362068,57738,PT10 Navigate,200,OK,Thread Group 1-1,true,109287,0,1,1,0,daii-KWRW21,0,0
+1713508422854,437,PT11 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered "")"" at line 18, column 45.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1007,0,1,1,0,daii-KWRW21,0,0
+1713508485679,55632,PT10 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,1531,0,1,1,0,daii-KWRW21,0,0
+1713508671483,62704,PT10 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,1531,0,1,1,0,daii-KWRW21,0,0
+1713508814212,153329,PT10 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( ""[data-e2e-label='identification_username_input']"" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='identification_username_input'] (tried for 100 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 21",Thread Group 1-1,false,1532,0,1,1,0,daii-KWRW21,0,0
+1713508991569,10906,PT10 Navigate,200,OK,Thread Group 1-1,true,109287,0,1,1,0,daii-KWRW21,0,0
+1713509005546,106356,PT11 Login,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1713509114931,378,PT12 Click App,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1713509118329,19147,PT15 Logout,200,OK,Thread Group 1-1,true,109308,0,1,1,0,daii-KWRW21,0,0
+1713509140730,0,PT00 Navigate,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 12",Thread Group 1-1,false,1183,0,1,1,0,daii-KWRW21,0,0
+1713509204088,10694,PT00 Navigate,200,OK,Thread Group 1-1,true,109293,0,1,1,0,daii-KWRW21,0,0
+1713509217855,645,PT01 Login,500,"In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' Encountered ""( new String [ ] ("" at line 18, column 21.
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 18",Thread Group 1-1,false,1024,0,1,1,0,daii-KWRW21,0,0
+1713509268910,10690,PT00 Navigate,200,OK,Thread Group 1-1,true,109293,0,1,1,0,daii-KWRW21,0,0
+1713509282672,17760,PT01 Login,200,OK,Thread Group 1-1,true,13038,0,1,1,0,daii-KWRW21,0,0
+1713509303462,0,PT05 Logout,500,"Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Class or variable not found: pkg.WebDriverWait : at Line: 9 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : pkg .WebDriverWait 
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 9",Thread Group 1-1,false,1181,0,1,1,0,daii-KWRW21,0,0
+1713509336430,11152,PT00 Navigate,200,OK,Thread Group 1-1,true,109293,0,1,1,0,daii-KWRW21,0,0
+1713509350663,25279,PT01 Login,200,OK,Thread Group 1-1,true,13315,0,1,1,0,daii-KWRW21,0,0
+1713509380118,7064,PT05 Logout,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1713509467414,11773,PT10 Navigate,200,OK,Thread Group 1-1,true,109287,0,1,1,0,daii-KWRW21,0,0
+1713509482270,113842,PT11 Login,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1713509599139,425,PT12 Click App,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1713509602583,18476,PT15 Logout,200,OK,Thread Group 1-1,true,109308,0,1,1,0,daii-KWRW21,0,0
+1713509624088,15393,PT00 Navigate,200,OK,Thread Group 1-1,true,109308,0,1,1,0,daii-KWRW21,0,0
+1713509642519,29907,PT01 Login,200,OK,Thread Group 1-1,true,13038,0,1,1,0,daii-KWRW21,0,0
+1713509675443,8037,PT05 Logout,200,OK,Thread Group 1-1,true,12805,0,1,1,0,daii-KWRW21,0,0
+1714156606937,11899,PT10 Navigate,200,OK,Thread Group 1-1,true,109293,0,1,1,0,daii-KWRW21,0,0
+1714156622264,38595,PT11 Login,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1714156663914,305,PT12 Click App,200,OK,Thread Group 1-1,true,32623,0,1,1,0,daii-KWRW21,0,0
+1714156667245,8632,PT15 Logout,200,OK,Thread Group 1-1,true,109308,0,1,1,0,daii-KWRW21,0,0
+1714156678911,2283,PT00 Navigate,200,OK,Thread Group 1-1,true,109308,0,1,1,0,daii-KWRW21,0,0
+1714156684252,11143,PT01 Login,200,OK,Thread Group 1-1,true,12811,0,1,1,0,daii-KWRW21,0,0
+1714156698419,4350,PT05 Logout,200,OK,Thread Group 1-1,true,12811,0,1,1,0,daii-KWRW21,0,0

@@ -1,0 +1,135 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "100", name: "thinkMin"),
+        string(defaultValue: "60000", name: "thinkTime"),
+        string(defaultValue: "1000", name: "numberOfUsers"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PA Patient Auth", name: "nodeName"),
+        string(defaultValue: "true", name: "listener"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "keycloak.intperf.platform.navify.com", name: "keycloak_hostname"),
+        string(defaultValue: "performance-testing", name: "client_id"),
+        string(defaultValue: "3c86bef1-6632-427d-98e5-6972a21944ae", name: "client_secret"),
+        string(defaultValue: "http://localhost:5000/oidc/callback", name: "redirect_uri"),
+        string(defaultValue: "openid", name: "scope"),
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd np-patient-auth-keycloak
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    cd np-patient-auth-keycloak/performance-test
+
+                    sed -i "s/THINKMIN/${thinkMin}/g" PatientAuth.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" PatientAuth.csv
+                    sed -i "s/KEYCLOAK_HOSTNAME/${keycloak_hostname}/g" PatientAuth.csv
+                    sed -i "s/CLIENT_ID/${client_id}/g" PatientAuth.csv
+                    sed -i "s/CLIENT_SECRET/${client_secret}/g" PatientAuth.csv
+                    sed -i "s+REDIRECT_URI+${redirect_uri}+g" PatientAuth.csv
+                    sed -i "s+SCOPE+${scope}+g" PatientAuth.csv
+
+                    cat PatientAuth.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" PatientAuth.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" PatientAuth.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" PatientAuth.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" PatientAuth.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" PatientAuth.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" PatientAuth.jmx
+
+                '''
+
+                withCredentials([string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                    sh '''
+                        cd np-patient-auth-keycloak/performance-test
+                        ~/jmeter/apache-jmeter-5.6.3/bin/jmeter.sh -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t PatientAuth.jmx 2>&1 | tee jmeter.out
+
+                    '''
+                }
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+                sh '''
+                    cd np-patient-auth-keycloak/performance-test
+                    find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+
+                '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("np-patient-auth-keycloak") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'np-patient-auth-keycloak.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

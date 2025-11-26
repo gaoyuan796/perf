@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713507059141" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . &apos;&apos; : Typed variable declaration : Class or variable not found: org.openqa.selenium : at Line: 8 : in file: inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . &apos;&apos; : org .openqa .selenium &#xa; in inline evaluation of: `` var protocol = WDS.args[0]; var serverUrl = WDS.args[1]; var port = WDS.args[2] . . . &apos;&apos; at line number 8" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1215" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713507909957" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : pkg .WebDriverWait &#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 12" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1183" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713507953867" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; Token Parsing Error: Lexical error at line 17, column 30.  Encountered: &quot;/&quot; (47), after : &quot;\&apos;:&quot;: &lt;at unknown location&gt;&#xa; in &lt;unknown file&gt;" tn="Thread Group 1-1" dt="text" de="UTF-8" by="975" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713508089626" s="false" lb="PT11 Login" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Class or variable not found: pkg.WebDriverWait : at Line: 11 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : pkg .WebDriverWait &#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 11" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1183" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="956" it="0" lt="0" ct="0" ts="1713508232817" s="false" lb="PT11 Login" rc="500" rm="In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; Encountered &quot;( new String [ ] (&quot; at line 18, column 21.&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 18" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1024" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="437" it="0" lt="0" ct="0" ts="1713508422854" s="false" lb="PT11 Login" rc="500" rm="In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; Encountered &quot;)&quot; at line 18, column 45.&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 18" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1007" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="55632" it="0" lt="0" ct="0" ts="1713508485679" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( &quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot; ) ) ) &#xa;&#xa;Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label=&apos;identification_username_input&apos;] (tried for 30 second(s) with 500 milliseconds interval)&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 21" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1531" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="62704" it="0" lt="0" ct="0" ts="1713508671483" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( &quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot; ) ) ) &#xa;&#xa;Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label=&apos;identification_username_input&apos;] (tried for 30 second(s) with 500 milliseconds interval)&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 21" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1531" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="153329" it="0" lt="0" ct="0" ts="1713508814212" s="false" lb="PT10 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Method Invocation wait.until : at Line: 21 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( &quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot; ) ) ) &#xa;&#xa;Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label=&apos;identification_username_input&apos;] (tried for 100 second(s) with 500 milliseconds interval)&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 21" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1532" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713509140730" s="false" lb="PT00 Navigate" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Class or variable not found: pkg.WebDriverWait : at Line: 12 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : pkg .WebDriverWait &#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 12" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1183" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="645" it="0" lt="0" ct="0" ts="1713509217855" s="false" lb="PT01 Login" rc="500" rm="In file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; Encountered &quot;( new String [ ] (&quot; at line 18, column 21.&#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 18" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1024" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+<sample t="0" it="0" lt="0" ct="0" ts="1713509303462" s="false" lb="PT05 Logout" rc="500" rm="Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : Class or variable not found: pkg.WebDriverWait : at Line: 9 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; : pkg .WebDriverWait &#xa; in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . &apos;&apos; at line number 9" tn="Thread Group 1-1" dt="text" de="UTF-8" by="1181" sby="0" ng="1" na="1">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+</sample>
+
+
+
+
+</testResults>

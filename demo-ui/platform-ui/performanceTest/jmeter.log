@@ -1,0 +1,149 @@
+2025-06-10 14:14:12,748 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-06-10 14:14:12,761 INFO o.a.j.JMeter: Loading user properties from: /Users/daii/jmeter/apache-jmeter-5.6.3/bin/user.properties
+2025-06-10 14:14:12,762 INFO o.a.j.JMeter: Loading system properties from: /Users/daii/jmeter/apache-jmeter-5.6.3/bin/system.properties
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: Version 5.6.3
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: java.version=23.0.2
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-06-10 14:14:12,765 INFO o.a.j.JMeter: os.arch=aarch64
+2025-06-10 14:14:12,766 INFO o.a.j.JMeter: os.version=14.6.1
+2025-06-10 14:14:12,766 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-06-10 14:14:12,766 INFO o.a.j.JMeter: java.awt.headless=null
+2025-06-10 14:14:12,766 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-06-10 14:14:12,766 INFO o.a.j.JMeter: Available Processors =10
+2025-06-10 14:14:12,775 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-06-10 14:14:12,776 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-06-10 14:14:12,776 INFO o.a.j.JMeter: JMeterHome=/Users/daii/jmeter/apache-jmeter-5.6.3
+2025-06-10 14:14:12,776 INFO o.a.j.JMeter: user.dir  =/Users/daii/dai/demo-ui/platform-ui/performanceTest
+2025-06-10 14:14:12,776 INFO o.a.j.JMeter: PWD       =/Users/daii/dai/demo-ui/platform-ui/performanceTest
+2025-06-10 14:14:12,805 INFO o.a.j.JMeter: IP: 192.168.0.11 Name: daii-KWRW21 FullName: mrdrlab01e-l11.nwd.roche.com
+2025-06-10 14:14:12,818 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-06-10 14:14:13,071 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: laf:javax.swing.plaf.nimbus.NimbusLookAndFeel
+2025-06-10 14:14:14,039 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,043 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,050 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,085 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,241 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,241 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,241 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,243 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:14,277 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/asm-9.6.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/asm-1.0.2.jar
+2025-06-10 14:14:14,278 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/jmeter-plugins-cmn-jmeter-0.7.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/jmeter-plugins-cmn-jmeter-0.4.jar
+2025-06-10 14:14:14,278 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-path-2.8.0.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-path-2.4.0.jar
+2025-06-10 14:14:14,278 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-smart-2.5.0.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-smart-2.3.jar
+2025-06-10 14:14:14,315 INFO o.j.r.JARSourceHTTP: Found cached repo
+2025-06-10 14:14:14,406 INFO o.j.r.PluginManager: Plugins Status: [jpgc-json=2.7, jpgc-plugins-manager=1.10, jpgc-webdriver=4.13.0.0, jmeter-core=5.6.3, jmeter-ftp=5.6.3, jmeter-http=5.6.3, jmeter-jdbc=5.6.3, jmeter-jms=5.6.3, jmeter-junit=5.6.3, jmeter-java=5.6.3, jmeter-ldap=5.6.3, jmeter-mail=5.6.3, jmeter-mongodb=5.6.3, jmeter-native=5.6.3, jmeter-tcp=5.6.3, jmeter-components=5.6.3]
+2025-06-10 14:14:14,407 INFO o.j.r.PluginManagerMenuItem: Plugins Manager has upgrades: [jpgc-plugins-manager, jpgc-webdriver]
+2025-06-10 14:14:24,355 INFO o.a.j.s.FileServer: Default base='/Users/daii/dai/demo-ui/platform-ui/performanceTest'
+2025-06-10 14:14:24,362 INFO o.a.j.g.a.Load: Loading file: /Users/daii/dai/demo-ui/platform-ui/performanceTest/SeleniumHelloWorld.jmx
+2025-06-10 14:14:24,362 INFO o.a.j.s.FileServer: Set new base='/Users/daii/dai/demo-ui/platform-ui/performanceTest'
+2025-06-10 14:14:24,486 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-06-10 14:14:24,492 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-06-10 14:14:24,493 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-06-10 14:14:24,494 INFO o.a.j.s.SaveService: Loading file: /Users/daii/dai/demo-ui/platform-ui/performanceTest/SeleniumHelloWorld.jmx
+2025-06-10 14:14:24,554 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2025-06-10 14:14:24,555 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-06-10 14:14:24,572 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-06-10 14:14:24,573 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-06-10 14:14:24,573 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-06-10 14:14:24,573 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-06-10 14:14:24,573 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-06-10 14:14:24,788 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,788 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,789 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,791 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,818 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,818 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,818 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,820 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,831 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,831 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,832 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,833 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:14:24,882 INFO o.a.j.s.FileServer: Set new base='/Users/daii/dai/demo-ui/platform-ui/performanceTest'
+2025-06-10 14:15:30,195 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-06-10 14:15:30,197 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-06-10 14:15:30,198 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-06-10 14:15:30,198 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-06-10 14:15:30,199 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-06-10 14:15:30,220 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:15:30,221 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:15:30,222 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:15:30,224 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-06-10 14:15:30,238 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-06-10 14:15:30,266 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2025-06-10 14:15:30,266 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2025-06-10 14:15:30,266 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-06-10 14:15:30,266 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-06-10 14:15:30,276 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-06-10 14:15:30,276 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-06-10 14:15:30,277 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2025-06-10 14:15:39,604 INFO o.a.j.s.FileServer: Stored: SeleniumHelloWorld.csv
+2025-06-10 14:15:44,390 INFO c.g.j.p.w.c.WebDriverConfig: Created browser object: ChromeDriver: chrome on mac (null)
+2025-06-10 14:15:51,404 INFO c.g.j.p.w.s.WebDriverSampler: navigated to npdemo.demoapp.intperf.platform.navify.com
+2025-06-10 14:15:54,084 INFO o.a.j.e.J.JSR223 PostProcessor: SessionID=151996efa4671c7bec3cf56da85ae07a
+2025-06-10 14:16:35,705 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-06-10 14:16:42,395 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-06-10 14:17:15,060 ERROR c.g.j.p.w.s.WebDriverSampler: Sourced file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : Method Invocation wait.until : at Line: 37 : in file: inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' : wait .until ( ExpectedConditions .presenceOfElementLocated ( By .cssSelector ( "[data-e2e-label='patientListButton']" ) ) ) 
+
+Target exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: [data-e2e-label='patientListButton'] (tried for 30 second(s) with 500 milliseconds interval)
+ in inline evaluation of: ``import org.openqa.selenium.*; import org.openqa.selenium.support.ui.*; import or . . . '' at line number 37
+2025-06-10 14:17:15,064 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2025-06-10 14:17:15,064 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2025-06-10 14:17:15,281 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown thread groups
+2025-06-10 14:17:15,281 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown ThreadGroup: 1 : tearDown Thread Group
+2025-06-10 14:17:15,281 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group tearDown Thread Group.
+2025-06-10 14:17:15,281 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-06-10 14:17:15,281 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-06-10 14:17:15,282 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-06-10 14:17:15,282 INFO o.a.j.t.JMeterThread: Thread started: tearDown Thread Group 1-1
+2025-06-10 14:17:15,289 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = daii-KWRW21
+2025-06-10 14:17:15,291 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-06-10 14:17:15,436 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-06-10 14:17:15,438 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-06-10 14:17:15,438 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-06-10 14:17:15,454 INFO o.a.j.u.SSLManager: JmeterKeyStore Location: ptkeystore.jks type JKS
+2025-06-10 14:17:15,454 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-06-10 14:17:15,455 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-06-10 14:17:15,610 INFO o.a.j.t.JMeterThread: Thread is done: tearDown Thread Group 1-1
+2025-06-10 14:17:15,610 INFO o.a.j.t.JMeterThread: Thread finished: tearDown Thread Group 1-1
+2025-06-10 14:17:15,611 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-06-10 14:17:15,611 INFO o.a.j.s.FileServer: Close: SeleniumHelloWorld.csv
+2025-06-10 14:17:15,613 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2025-06-11 14:26:53,112 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-06-11 14:26:53,116 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-06-11 14:26:53,122 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-06-11 14:26:53,224 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2025-06-11 14:26:53,224 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2025-06-11 14:26:53,224 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-06-11 14:26:53,224 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-06-11 14:26:53,230 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-06-11 14:26:53,230 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-06-11 14:26:53,231 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2025-06-11 14:27:29,276 INFO o.a.j.s.FileServer: Stored: SeleniumHelloWorld.csv
+2025-06-11 14:27:34,383 INFO c.g.j.p.w.c.WebDriverConfig: Created browser object: ChromeDriver: chrome on mac (null)
+2025-06-11 14:27:40,750 INFO c.g.j.p.w.s.WebDriverSampler: navigated to npdemo.demoapp.intperf.platform.navify.com
+2025-06-11 14:27:43,645 INFO o.a.j.e.J.JSR223 PostProcessor: SessionID=a3e32010181058907411dd3c1c200e1a
+2025-06-11 14:28:16,210 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-06-11 14:28:23,813 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-06-11 14:29:39,575 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-06-11 14:29:39,596 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2025-06-11 14:29:39,597 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2025-06-11 14:29:39,762 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown thread groups
+2025-06-11 14:29:39,762 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown ThreadGroup: 1 : tearDown Thread Group
+2025-06-11 14:29:39,762 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group tearDown Thread Group.
+2025-06-11 14:29:39,762 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-06-11 14:29:39,763 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-06-11 14:29:39,763 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-06-11 14:29:39,764 INFO o.a.j.t.JMeterThread: Thread started: tearDown Thread Group 1-1
+2025-06-11 14:29:40,067 INFO o.a.j.t.JMeterThread: Thread is done: tearDown Thread Group 1-1
+2025-06-11 14:29:40,068 INFO o.a.j.t.JMeterThread: Thread finished: tearDown Thread Group 1-1
+2025-06-11 14:29:40,068 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-06-11 14:29:40,068 INFO o.a.j.s.FileServer: Close: SeleniumHelloWorld.csv
+2025-06-11 14:29:40,069 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

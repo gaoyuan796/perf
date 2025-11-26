@@ -1,0 +1,242 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+awsCredentialsSBId = "${params.awsCredentialsSBId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsSBId}"
+
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "cicd.user.platform.npperf", name: "awsCredentialsId"),
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsSBId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "logoutUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "1000", name: "thinkMin"),
+        string(defaultValue: "2000", name: "thinkTime"),
+        string(defaultValue: "60000", name: "oidcClientThink"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "10", name: "rmThread"),
+        string(defaultValue: "3", name: "oidcClientThread"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Role Service", name: "nodeName"),
+        string(defaultValue: "a4488454-fe75-43d0-b1bd-31eec34c66bc", name: "tenantId"),
+        string(defaultValue: "shs20190604160955.057", name: "tenantAlias"),
+        string(defaultValue: "250d8548-08a7-4bf2-8024-89d7fb8a68ec", name: "appId"),
+        string(defaultValue: "aliasappperftest", name: "appAlias"),
+        string(defaultValue: "617c4dcb-b17e-4b06-b846-a4c08b9d6e9d", name: "platformAppId"),
+        string(defaultValue: "platform", name: "platformAppAlias"),
+        string(defaultValue: "0d79d8cf-6eb2-4ee8-9b0b-2adb000c9b24", name: "localDependentAppId"),
+        string(defaultValue: "ceb3f949-5251-42a0-808b-e814e1beeca2", name: "userId"),
+        string(defaultValue: "00uodk1zbKetIPUPz356", name: "userExtId"),
+        string(defaultValue: "false", name: "setup"),
+        string(defaultValue: "roche", name: "xNavifyTenant"),
+        string(defaultValue: "/api/v1", name: "apiPath"),
+        string(defaultValue: "2fefb4ba-469b-4648-b5ff-bceba54e74a7", name: "oidcClientId"),
+        string(defaultValue: "initperf-appalias20190918115157624", name: "oidcClientAppAlias"),
+        string(defaultValue: "09ddae6e-cba4-4a0e-ab3b-11a37cc2b83a", name: "roleTypeAppId"),
+        string(defaultValue: "navify-perf-platform.okta.com", name: "oktaUrl"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+        string(defaultValue: "https%3A%2F%2Fapi.intperf.platform.navify.com%2Fapi/v1/auth/login", name: "redirectUrl"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "10", name: "rm01_02_cnt"),
+        string(defaultValue: "3", name: "rm01_04_cnt"),
+        string(defaultValue: "1", name: "rm01_06_cnt"),
+        string(defaultValue: "10", name: "rm02_01_cnt"),
+        string(defaultValue: "10", name: "rm02_02_cnt"),
+        string(defaultValue: "10", name: "rm03_02_cnt"),
+        string(defaultValue: "3", name: "rm03_08_cnt"),
+        string(defaultValue: "3", name: "rm03_09_cnt"),
+        string(defaultValue: "1", name: "rm04_02_cnt"),
+        string(defaultValue: "1", name: "rm05_02_cnt"),
+        string(defaultValue: "5", name: "loopThread"),
+        string(defaultValue: "True", name: "cleanup")
+
+    ])
+])
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd role-microservice
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listTenantUser.csv role-microservice/performance-test/listTenantUser.csv
+                    cp performance-test/scripts/adminpw.py role-microservice/performance-test/adminpw.py
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd role-microservice/performance-test
+
+                    sed -i "s/PROTOCOL/${protocol}/g" RoleMgmt.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" RoleMgmt.csv
+                    sed -i "s/LOGOUTURL/${logoutUrl}/g" RoleMgmt.csv
+                    sed -i "s/PORT/${port}/g" RoleMgmt.csv
+                    sed -i "s/THINKMIN/${thinkMin}/g" RoleMgmt.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" RoleMgmt.csv
+                    sed -i "s/OIDCCLIENTTHINK/${oidcClientThink}/g" RoleMgmt.csv
+                    sed -i "s/TENANTID/${tenantId}/g" RoleMgmt.csv
+                    sed -i "s/TENANTALIAS/${tenantAlias}/g" RoleMgmt.csv
+                    sed -i "s/APPID/${appId}/g" RoleMgmt.csv
+                    sed -i "s/APPALIAS/${appAlias}/g" RoleMgmt.csv
+                    sed -i "s/APPPLATFORMID/${platformAppId}/g" RoleMgmt.csv
+                    sed -i "s/APPPLATFORMALIAS/${platformAppAlias}/g" RoleMgmt.csv
+                    sed -i "s/LOCALDEPENDENTAPID/${localDependentAppId}/g" RoleMgmt.csv
+                    sed -i "s/USERID/${userId}/g" RoleMgmt.csv
+                    sed -i "s/USEREXTID/${userExtId}/g" RoleMgmt.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" RoleMgmt.csv
+                    sed -i "s+PATH+${apiPath}+g" RoleMgmt.csv
+                    sed -i "s/OIDCCLIENTID/${oidcClientId}/g" RoleMgmt.csv
+                    sed -i "s/OIDCCLIENTAPALIAS/${oidcClientAppAlias}/g" RoleMgmt.csv
+                    sed -i "s/ROLETYPEAPID/${roleTypeAppId}/g" RoleMgmt.csv
+                    sed -i "s/ROCHESTACK/${rocheStack}/g" RoleMgmt.csv
+                    sed -i "s/DEPLOYMENTGROUP/${deploymentGroup}/g" RoleMgmt.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" RoleMgmt.csv
+                    sed -i "s/PASSWORD/${password}/g" RoleMgmt.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" RoleMgmt.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" RoleMgmt.csv
+                    sed -i "s/RM01_02_CNT/${rm01_02_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM01_04_CNT/${rm01_04_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM01_06_CNT/${rm01_06_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM02_01_CNT/${rm02_01_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM02_02_CNT/${rm02_02_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM03_02_CNT/${rm03_02_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM03_08_CNT/${rm03_08_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM03_09_CNT/${rm03_09_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM04_02_CNT/${rm04_02_cnt}/g" RoleMgmt.csv
+                    sed -i "s/RM05_02_CNT/${rm05_02_cnt}/g" RoleMgmt.csv
+                    sed -i "s/LOOPTHREAD/${loopThread}/g" RoleMgmt.csv
+
+                    cat RoleMgmt.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+                    sed -i "s/RMTHREAD/${rmThread}/g" jmeter.properties
+                    sed -i "s/OIDCCLIENTTHREAD/${oidcClientThread}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" RoleMgmt.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" RoleMgmt.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" RoleMgmt.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" RoleMgmt.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" RoleMgmt.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" RoleMgmt.jmx
+                    sed -i "s/SETUP/${setup}/g" RoleMgmt.jmx
+
+                '''
+
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                    docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                        dir('role-microservice/performance-test') {
+                            docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("-u root:root --entrypoint= "){
+       
+                                sh '''
+      
+                                    #!/bin/bash
+     
+                                    # Execute JMeter command
+                                    set -e
+    
+                                    echo "START Running Jmeter on `date`"
+                                    echo "jmeter args=$@"
+    
+                                    # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                    EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+    
+    
+                                    jmeter -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t RoleMgmt.jmx 2>&1 | tee jmeter.out
+
+                                    echo "END Running Jmeter on `date`"
+                                '''
+                            }
+                        }
+                    }
+                }
+
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+
+            withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId]]) {
+
+                sh '''
+
+                    cd role-microservice/performance-test
+                    find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+                
+                    if [ "${cleanup}" = "True" ]; then
+
+                        ./removeUserRoles.sh ${rocheStack} ${deploymentGroup} ${tenantId} ${appId}
+                    fi
+         
+                '''
+         
+            }
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("role-microservice") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'role-microservice.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

@@ -1,0 +1,222 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+awsCredentialsSBId = "${params.awsCredentialsSBId}"
+jenkins_slave_ecr_url = 'https://632051273742.dkr.ecr.us-west-2.amazonaws.com'
+jenkins_slave_ecr_cred = "ecr:us-west-2:${awsCredentialsSBId}"
+
+perf_influxdb_password_credentialId = 'perf_influxdb_password'
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "cicd.user.platform.npperf", name: "awsCredentialsId"),
+        string(defaultValue: "8afaed09-4da9-4b55-bb79-20f1336b3ff4", name: "awsCredentialsSBId"),
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "api.intperf.platform.navify.com", name: "logoutUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "100", name: "thinkMin"),
+        string(defaultValue: "6000", name: "thinkTime"),
+        string(defaultValue: "10", name: "numberOfUsers"),
+        string(defaultValue: "180", name: "rampUpPeriod"),
+        string(defaultValue: "250000", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "3", name: "eventThread"),
+        string(defaultValue: "vpce-047d77530c9f13233-yemxjlwv.vpce-svc-05074a7abae0e0e83.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "v1-readwrite", name: "influxDBUser"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Notification Service", name: "nodeName"),
+        string(defaultValue: "shs20190918120002057", name: "tenantAlias"),
+        string(defaultValue: "e86e0096-1cba-45bb-be10-44ea517f4b31", name: "tenantId"),
+        string(defaultValue: "initperf-appalias20190918115150081", name: "appAlias1"),
+        string(defaultValue: "initperf-appalias20190918115157624", name: "appAlias2"),
+        string(defaultValue: "initperf-appalias20190918115159037", name: "appAlias3"),
+        string(defaultValue: "roche", name: "xNavifyTenant"),
+        string(defaultValue: "https://notificationserv.traefik.intperf.platform.navify.com/platform/api/v1/notificationserv/private/functionaltest", name: "webhookUrl"),
+        string(defaultValue: "256bc53d-4f98-416b-a252-b3545ccb11b6", name: "messageConsumerId1"),
+        string(defaultValue: "1603f636-1dab-45ac-b90a-3a4fd38fbc72", name: "messageConsumerId2"),
+        string(defaultValue: "02fec23a-3b39-44c9-b25f-20520a2e9e80", name: "messageConsumerId3"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "/api/v1", name: "apiPath"),
+        string(defaultValue: "navify-perf-platform.okta.com", name: "oktaUrl"),
+        string(defaultValue: "rocheplatformuser@yahoo.com", name: "username"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "0oamfij9aTSGGMj7b356", name: "oktaClientId"),
+        string(defaultValue: "https%3A%2F%2Fapi.intperf.platform.navify.com%2Fapi/v1/auth/login", name: "redirectUrl"),
+        string(defaultValue: "10", name: "nt01_02_cnt"),
+        string(defaultValue: "10", name: "loopThread"),
+        string(defaultValue: "True", name: "cleanup"),
+
+    ])
+])
+
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd notificationserv 
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+                    cp performance-test/environments/${rocheStack}/list-params/listApp.csv notificationserv/performance-test/listApp.csv
+                    cp performance-test/scripts/adminpw.py notificationserv/performance-test/adminpw.py
+
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd notificationserv/performance-test
+
+                    sed -i "s/PROTOCOL/${protocol}/g" Notification.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" Notification.csv
+                    sed -i "s/LOGOUTURL/${logoutUrl}/g" Notification.csv
+                    sed -i "s/PORT/${port}/g" Notification.csv
+                    sed -i "s/THINKMIN/${thinkMin}/g" Notification.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" Notification.csv
+                    sed -i "s/XNAVIFYTENANT/${xNavifyTenant}/g" Notification.csv
+                    sed -i "s+PATH+${apiPath}+g" Notification.csv
+                    sed -i "s+WEBHOOKURL+${webhookUrl}+g" Notification.csv
+                    sed -i "s/TENANTALIAS/${tenantAlias}/g" Notification.csv
+                    sed -i "s/TENANTID/${tenantId}/g" Notification.csv
+                    sed -i "s/APPALIAS1/${appAlias1}/g" Notification.csv
+                    sed -i "s/MESSAGECONSUMERID1/${messageConsumerId1}/g" Notification.csv
+                    sed -i "s/APPALIAS2/${appAlias2}/g" Notification.csv
+                    sed -i "s/MESSAGECONSUMERID2/${messageConsumerId2}/g" Notification.csv
+                    sed -i "s/APPALIAS3/${appAlias3}/g" Notification.csv
+                    sed -i "s/MESSAGECONSUMERID3/${messageConsumerId3}/g" Notification.csv
+                    sed -i "s/ROCHESTACK/${rocheStack}/g" Notification.csv
+                    sed -i "s/DEPLOYMENTGROUP/${deploymentGroup}/g" Notification.csv
+                    sed -i "s/OKTAURL/${oktaUrl}/g" Notification.csv
+                    sed -i "s/USERNAME/${username}/g" Notification.csv
+                    sed -i "s/PASSWORD/${password}/g" Notification.csv
+                    sed -i "s/OKTACLIENTID/${oktaClientId}/g" Notification.csv
+                    sed -i "s+REDIRECTURL+${redirectUrl}+g" Notification.csv
+                    sed -i "s/NT01_02_CNT/${nt01_02_cnt}/g" Notification.csv
+                    sed -i "s/LOOPTHREAD/${loopThread}/g" Notification.csv
+
+                    cat Notification.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+                    sed -i "s/EVENTTHREAD/${eventThread}/g" jmeter.properties
+
+                    cat jmeter.properties
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" Notification.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" Notification.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" Notification.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" Notification.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" Notification.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" Notification.jmx
+
+
+                '''
+
+                try {
+
+                    withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId], string(credentialsId: perf_influxdb_password_credentialId , variable: 'influx_pwd')]) {
+                        docker.withRegistry(jenkins_slave_ecr_url, jenkins_slave_ecr_cred) {
+                            dir('notificationserv/performance-test') {
+                                docker.image('ddo-jenkins-slave-jmeter-python:latest').inside("-u root:root --entrypoint= "){
+
+                                    sh '''
+
+                                        #!/bin/bash
+
+                                        # Execute JMeter command
+                                        set -e
+
+                                        echo "START Running Jmeter on `date`"
+                                        echo "jmeter args=$@"
+
+                                        # Keep entrypoint simple: we must pass the standard JMeter arguments
+                                        EXTRA_ARGS=-Dlog4j2.formatMsgNoLookups=true
+
+
+                                        jmeter -JinfluxdbPwd=${influx_pwd} -p jmeter.properties -n -t Notification.jmx 2>&1 | tee jmeter.out
+
+                                        echo "END Running Jmeter on `date`"
+                                    '''
+                                }
+                            }
+                        }
+                    }
+ 
+
+
+                } catch(e) {
+                    println("run jmeter failed: " + e)
+                }
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+                                
+            withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: awsCredentialsId]]) {
+                sh '''
+
+                    cd notificationserv/performance-test
+                    find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+                    
+                    if [ "${cleanup}" = "True" ]; then
+                        ./removeConsumer.sh ${rocheStack} ${deploymentGroup}
+                    fi
+
+                '''
+            }
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("notificationserv") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'notificationserv.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

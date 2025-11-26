@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+
+<httpSample t="436" it="0" lt="434" ct="356" ts="1727403868222" s="false" lb="NT00 01 POST okta api v1 authn" rc="400" rm="Bad Request" tn="Thread Group 1-1" dt="text" de="" by="2256" sby="281" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 400 Bad Request
+Date: Fri, 27 Sep 2024 02:24:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: nginx
+x-okta-request-id: 6d94fb411415685710c2f942355d5cc2
+x-xss-protection: 0
+p3p: CP=&quot;HONK&quot;
+set-cookie: sid=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: xids=&quot;&quot;;Version=1;Path=/;Max-Age=0
+set-cookie: autolaunch_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+set-cookie: activate_ca_modal_triggered=&quot;&quot;; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/
+content-security-policy: default-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; connect-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com *.oktacdn.com *.mixpanel.com *.mapbox.com *.mtls.okta.com navify-perf-platform.kerberos.okta.com https://oinmanager.okta.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com; script-src &apos;unsafe-inline&apos; &apos;unsafe-eval&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; style-src &apos;unsafe-inline&apos; &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com; frame-src &apos;self&apos; navify-perf-platform.okta.com navify-perf-platform-admin.okta.com login.okta.com *.vidyard.com; img-src &apos;self&apos; navify-perf-platform.okta.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: data.pendo.io pendo-static-5634101834153984.storage.googleapis.com pendo-static-5391521872216064.storage.googleapis.com blob:; font-src &apos;self&apos; navify-perf-platform.okta.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors &apos;self&apos;
+x-rate-limit-limit: 600
+x-rate-limit-remaining: 599
+x-rate-limit-reset: 1727403928
+cache-control: no-cache, no-store
+pragma: no-cache
+expires: 0
+set-cookie: JSESSIONID=CB360C2A809387768B8AB4E482D5E8A6; Path=/; Secure; HttpOnly
+referrer-policy: strict-origin-when-cross-origin
+accept-ch: Sec-CH-UA-Platform-Version
+x-content-type-options: nosniff
+Strict-Transport-Security: max-age=315360000; includeSubDomains
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+Content-Type: application/json
+Accept: application/json
+Content-Length: 59
+Host: navify-perf-platform.okta.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://navify-perf-platform.okta.com/api/v1/authn</java.net.URL>
+</httpSample>
+<httpSample t="256" it="0" lt="256" ct="70" ts="1727403873905" s="false" lb="NT01 01 POST apps appAlias consumers" rc="401" rm="Unauthorized" tn="Thread Group 1-1" dt="text" de="" by="849" sby="521" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 401 Unauthorized
+Date: Fri, 27 Sep 2024 02:24:34 GMT
+Content-Type: application/json
+Content-Length: 129
+Connection: keep-alive
+access-control-allow-credentials: true
+x-amzn-requestid: d9ce6a97-dc4b-4ee3-b3a0-1db63f121eae
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-amzn-errortype: UnauthorizedException
+x-amz-apigw-id: eviXYHZ6PHcEjdQ=
+x-amzn-trace-id: Root=1-66f61762-3facdfe16fab7975488e4990
+x-cache: Error from cloudfront
+via: 1.1 cb388bd211d74501b42f8d7e6127d4ac.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P4
+x-amz-cf-id: 3JJLl1qKjm3-jx0ZYn1kwRDOedRhiDd3Y1uBWqSsjRaKPe8nwIpS8g==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8c9809c4fc6c15b0-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: roche
+Content-Type: application/json
+Authorization: Bearer NOT_FOUND
+Content-Length: 221
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/apps/initperf-appalias20190918115150081/consumers</java.net.URL>
+</httpSample>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<httpSample t="893" it="0" lt="893" ct="50" ts="1727467228385" s="false" lb="NT01 07 POST apps appAlias consumers messageConsumerId validate" rc="406" rm="Not Acceptable" tn="Thread Group 1-1" dt="text" de="utf-8" by="1109" sby="2351" ng="1" na="1">
+  <responseHeader class="java.lang.String">HTTP/1.1 406 Not Acceptable
+Date: Fri, 27 Sep 2024 20:00:29 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 168
+Connection: keep-alive
+x-amzn-remapped-date: Fri, 27 Sep 2024 20:00:29 GMT
+x-amzn-requestid: 25ff74c6-d295-40b8-9202-5328ca470950
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-envoy-upstream-service-time: 121
+x-amz-apigw-id: ex9ChFiQvHcEY8Q=
+Cache-Control: no-cache, no-store, must-revalidate
+x-amzn-remapped-server: istio-envoy
+expires: 0
+x-powered-by: Express
+x-amzn-trace-id: Root=1-66f70edc-6d089b39127b725935729e97
+x-platform-traceid: 5ac113fbe65af87396d6a9f3d339023b
+pragma: no-cache
+x-cache: Error from cloudfront
+via: 1.1 bb763d35677c62f9f5d9728bba884662.cloudfront.net (CloudFront)
+x-amz-cf-pop: SEA19-C3
+x-amz-cf-id: bFXMkk6j11rgiobmL2qNRfz9epLXPBei71b46xU0iSsqtD0v-FArGA==
+CF-Cache-Status: DYNAMIC
+Server: cloudflare
+CF-RAY: 8c9e14824db615b8-SJC
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: keep-alive
+X-Navify-Tenant: roche
+Content-Type: application/json
+Authorization: Bearer eyJraWQiOiJoUUJjUXFuTnQwU3JyamtXWDE4eHUyLWZoWEtVSk0zRzlhOUVzVVZIdG9vIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULmdlLVp2Zzk5WS02RjV5Q3JpMUtRZVJRMXR6MWNHSkl4eUlRMjQ3ZFdlcEkub2FyNG5wMmZsbWdaR0w4bm8zNTciLCJpc3MiOiJodHRwczovL25hdmlmeS1wZXJmLXBsYXRmb3JtLm9rdGEuY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiYXBpOi8vZGVmYXVsdCIsImlhdCI6MTcyNzQ2NzIyNSwiZXhwIjoxNzI3NDY5MDI1LCJjaWQiOiIwb2FtZmlqOWFUU0dHTWo3YjM1NiIsInVpZCI6IjAwdW1uYXJjY24xWWhSRVdJMzU2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIiwicHJvZmlsZSJdLCJhdXRoX3RpbWUiOjE3Mjc0NjcyMjIsInN1YiI6InJvY2hlcGxhdGZvcm11c2VyQHlhaG9vLmNvbSJ9.aMKEMwBheqsWqZsFxc055Ni1CU-YLaKPbIGL0CWwtYMK28TDPVuHrrhtAIGhD1hrIHItUp31u8S7m1fzTmsQEcf5nshsxw_Uwb12NOLCfhGlCbWW7e_yopnLYr7fj2LtJ56KmZR4MQSsN63toJAbLsLcdrLrb7xip-Cl7rdYhYKPdVcd7tUNz6WCwhDwTGoDXMX2IbdscNkN9ueTPLd9k8vMxsAPOe57I9t_WBXAcigJBoFQi-xNc42yqezFwKFyWqHiUvEIxLbti58JC_d86G7d2Dk1CAuBow3WhRw-5Ahd8CygdWhxjd0zYNLOTjnbcH8KNC_EQZHaf7ur5pmrxQ
+Content-Length: 0
+Host: api.intperf.platform.navify.com
+User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.2)
+</requestHeader>
+  <java.net.URL>https://api.intperf.platform.navify.com/api/v1/apps/platform/consumers/a6c48047-11c6-464b-a642-3285f0c66dca/validate</java.net.URL>
+</httpSample>
+
+
+
+
+</testResults>

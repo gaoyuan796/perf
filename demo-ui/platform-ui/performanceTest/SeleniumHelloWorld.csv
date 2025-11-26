@@ -1,0 +1,2 @@
+protocol,serverUrl,port,username,password,thinkTime,waitTime
+https,npdemo.demoapp.intperf.platform.navify.com,443,initperfroche+demouser_21@gmail.com,Rm91bmRhdGlvbjEhMkAzIw==,3000,30

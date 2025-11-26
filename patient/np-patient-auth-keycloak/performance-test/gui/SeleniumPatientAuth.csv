@@ -1,0 +1,2 @@
+protocol,serverUrl,port,path,password,thinkTime,waitTime
+PROTOCOL,SERVERURL,PORT,PATH,PASSWORD,THINKTIME,WAITTIME

@@ -1,0 +1,2932 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.4.1">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan" enabled="true">
+      <stringProp name="TestPlan.comments"></stringProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <stringProp name="TestPlan.user_define_classpath"></stringProp>
+    </TestPlan>
+    <hashTree>
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
+        <stringProp name="delimiter">,</stringProp>
+        <stringProp name="fileEncoding"></stringProp>
+        <stringProp name="filename">PlatformUIApp.csv</stringProp>
+        <boolProp name="ignoreFirstLine">true</boolProp>
+        <boolProp name="quotedData">false</boolProp>
+        <boolProp name="recycle">true</boolProp>
+        <stringProp name="shareMode">shareMode.all</stringProp>
+        <boolProp name="stopThread">false</boolProp>
+        <stringProp name="variableNames">protocol,serverUrl,port,username,adminuser,perfTestAdmin,password,listUser,tenantAdminUser,auditUser,licenseAdmin,rocheStack,deploymentGroup,thinkTime,waitTime,webhookUrl</stringProp>
+      </CSVDataSet>
+      <hashTree/>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group" enabled="true">
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <stringProp name="LoopController.loops">${__P(loopCount,1)}</stringProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">${__P(numberOfUsers,1)}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${__P(rampUpPeriod,1)}</stringProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
+        <stringProp name="ThreadGroup.duration">${__P(duration,1800)}</stringProp>
+        <stringProp name="ThreadGroup.delay"></stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
+          <stringProp name="filename">./listApp.csv</stringProp>
+          <stringProp name="fileEncoding"></stringProp>
+          <stringProp name="variableNames">listAppId,listVersion,listTenantAlias,listTenantAdmin,listAppAlias</stringProp>
+          <boolProp name="ignoreFirstLine">false</boolProp>
+          <stringProp name="delimiter">,</stringProp>
+          <boolProp name="quotedData">false</boolProp>
+          <boolProp name="recycle">true</boolProp>
+          <boolProp name="stopThread">false</boolProp>
+          <stringProp name="shareMode">shareMode.all</stringProp>
+        </CSVDataSet>
+        <hashTree/>
+        <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
+          <collectionProp name="CookieManager.cookies"/>
+          <boolProp name="CookieManager.clearEachIteration">false</boolProp>
+          <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
+        </CookieManager>
+        <hashTree/>
+        <CacheManager guiclass="CacheManagerGui" testclass="CacheManager" testname="HTTP Cache Manager" enabled="true">
+          <boolProp name="clearEachIteration">true</boolProp>
+          <boolProp name="useExpires">true</boolProp>
+          <boolProp name="CacheManager.controlledByThread">false</boolProp>
+        </CacheManager>
+        <hashTree/>
+        <com.googlecode.jmeter.plugins.webdriver.config.RemoteDriverConfig guiclass="com.googlecode.jmeter.plugins.webdriver.config.gui.RemoteDriverConfigGui" testclass="com.googlecode.jmeter.plugins.webdriver.config.RemoteDriverConfig" testname="jp@gc - Remote Driver Config" enabled="true">
+          <stringProp name="RemoteDriverConfig.general.selenium.grid.url">http://${__P(sauceUser,rocheplatformuser)}:${__P(sauceKey)}@ondemand.saucelabs.com:80/wd/hub</stringProp>
+          <stringProp name="RemoteDriverConfig.general.selenium.capability">CHROME</stringProp>
+          <stringProp name="RemoteDriverConfig.general.selenium.file.detector">USELESS</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.config.RemoteDriverConfig>
+        <hashTree/>
+        <com.googlecode.jmeter.plugins.webdriver.config.ChromeDriverConfig guiclass="com.googlecode.jmeter.plugins.webdriver.config.gui.ChromeDriverConfigGui" testclass="com.googlecode.jmeter.plugins.webdriver.config.ChromeDriverConfig" testname="jp@gc - Chrome Driver Config" enabled="false">
+          <stringProp name="WebDriverConfig.proxy_type">SYSTEM</stringProp>
+          <stringProp name="WebDriverConfig.proxy_pac_url"></stringProp>
+          <stringProp name="WebDriverConfig.http_host"></stringProp>
+          <intProp name="WebDriverConfig.http_port">8080</intProp>
+          <boolProp name="WebDriverConfig.use_http_for_all_protocols">true</boolProp>
+          <stringProp name="WebDriverConfig.https_host"></stringProp>
+          <intProp name="WebDriverConfig.https_port">8080</intProp>
+          <stringProp name="WebDriverConfig.ftp_host"></stringProp>
+          <intProp name="WebDriverConfig.ftp_port">8080</intProp>
+          <stringProp name="WebDriverConfig.socks_host"></stringProp>
+          <intProp name="WebDriverConfig.socks_port">8080</intProp>
+          <stringProp name="WebDriverConfig.no_proxy">localhost</stringProp>
+          <boolProp name="WebDriverConfig.maximize_browser">false</boolProp>
+          <boolProp name="WebDriverConfig.reset_per_iteration">true</boolProp>
+          <boolProp name="WebDriverConfig.dev_mode">false</boolProp>
+          <stringProp name="ChromeDriverConfig.chromedriver_path">./chromedriver</stringProp>
+          <boolProp name="ChromeDriverConfig.android_enabled">false</boolProp>
+          <boolProp name="ChromeDriverConfig.headless_enabled">true</boolProp>
+          <boolProp name="ChromeDriverConfig.insecurecerts_enabled">false</boolProp>
+          <boolProp name="ChromeDriverConfig.incognito_enabled">false</boolProp>
+          <boolProp name="ChromeDriverConfig.no_sandbox_enabled">false</boolProp>
+        </com.googlecode.jmeter.plugins.webdriver.config.ChromeDriverConfig>
+        <hashTree/>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA00 Navigate" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+var protocol = WDS.args[0];
+var serverUrl = WDS.args[1];
+var port = WDS.args[2];
+var waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[3]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.browser.get(protocol + &quot;://&quot; + serverUrl + &quot;:&quot; + port); 
+WDS.log.info(&quot;navigated to &quot; + serverUrl);
+
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${protocol} ${serverUrl} ${port} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">1</intProp>
+          </ResultAction>
+          <hashTree/>
+          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor" enabled="true">
+            <stringProp name="scriptLanguage">groovy</stringProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="cacheKey">true</stringProp>
+            <stringProp name="script">def session = vars.getObject(&quot;Browser&quot;);
+String sessionId = session.getSessionId();
+vars.put(&quot;sessionId&quot;, sessionId);
+log.info(&quot;SessionID=&quot; + sessionId);
+vars.put(&quot;testPassed&quot;, Boolean.toString(prev.isSuccessful()))
+</stringProp>
+          </JSR223PostProcessor>
+          <hashTree/>
+          <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell PostProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">${__setProperty(session_id_${__threadNum},${sessionId})}
+${__setProperty(testPassed_${__threadNum},${testPassed})}</stringProp>
+          </BeanShellPostProcessor>
+          <hashTree/>
+        </hashTree>
+        <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="Constant Timer" enabled="true">
+          <stringProp name="ConstantTimer.delay">${thinkTime}</stringProp>
+        </ConstantTimer>
+        <hashTree/>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA01 Login" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+password = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter username&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_submit_button&apos;]&quot;));
+
+searchField.click();
+Thread.sleep(1000);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{password}); 
+WDS.log.info(&quot;Enter password&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-test-attribute=&apos;tenantList-addTenant&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${username} ${passwd} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="script">
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+
+String rocheStack = vars.get(&quot;rocheStack&quot;);
+
+log.info(&quot;before adminpw&quot;);
+String response = &quot;&quot;;
+String pw = &quot;&quot;;
+
+try {
+    Runtime r = Runtime.getRuntime();
+    Process p = r.exec(&quot;python3 adminpw.py --deployment_group Astack --rochestack &quot; + rocheStack + &quot; --aws_region us-west-2 &quot;);
+    p.waitFor();
+    BufferedReader b = new BufferedReader(new InputStreamReader(p.getInputStream()));
+    while ((response = b.readLine()) != null) {
+        //log.info(&quot;response &quot; + response);
+        pw = response;
+    }
+    b.close();
+} catch (Throwable ex) {
+    log.error(&quot;adminpw went wrong&quot;, ex);
+    throw ex;
+}
+log.info(&quot;after adminpw &quot;);
+
+vars.put(&quot;passwd&quot;,pw.toString());</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA02 Add Tenant" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+username = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;tenantList-addTenant&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-form-save&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-name&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-&quot; + MRN}); 
+WDS.log.info(&quot;Enter tenant name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-alias&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;tenantalias&quot; + MRN}); 
+WDS.log.info(&quot;Enter tenant alias&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-tenantEmail&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter tenant email&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-address&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;tenant address&quot;}); 
+WDS.log.info(&quot;Enter tenant address&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-city&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;tenant city&quot;}); 
+WDS.log.info(&quot;Enter tenant city&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-postalCode&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;tenant postal code&quot;}); 
+WDS.log.info(&quot;Enter tenant postal code&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-countryCode&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;US&quot;}); 
+WDS.log.info(&quot;Enter tenant country code&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-form-save&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-aliasappperftest&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${username} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA03 Subscribe App" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-aliasapproletype&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;app-table-manageRoleTypes-btn-aliasapproletype&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA11 Subscribe Role Type" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-manageRoleTypes-btn-aliasapproletype&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-roleType-management&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-roleType-management&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;roletype-close&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;roletype-close&apos;]&quot;));
+
+searchField.click();
+
+
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;tenant-tab-admininfo&apos;]&quot;)));
+Thread.sleep(5000);
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA04 Add Admin" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+var username = WDS.args[0];
+var tenantAdminUser = WDS.args[1];
+var waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-tab-admininfo&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;admininfo-add-admin&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;admininfo-add-admin&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-admin-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-firstName&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;First Name&quot;}); 
+WDS.log.info(&quot;Enter first name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-lastName&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;Last Name&quot;}); 
+WDS.log.info(&quot;Enter last name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-userEmail&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{tenantAdminUser}); 
+WDS.log.info(&quot;Enter user email&quot;);
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-admin-confirm&apos;]&quot;));
+
+searchField.click();
+Thread.sleep(1000);
+
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(),&apos;&quot; + tenantAdminUser + &quot;&apos;)]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${username} ${tenantAdminUser} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA05 Modify Admin" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+tenantAdminUser = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(),&apos;&quot; + tenantAdminUser + &quot;&apos;)]&quot;));
+
+actions = new org.openqa.selenium.interactions.Actions(WDS.browser);
+actions.moveToElement(searchField).perform();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;test-admin-edit&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-admin-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-firstName&apos;]&quot;));
+searchField.click();
+searchField.clear();
+searchField.sendKeys(new String[]{&quot;Demo User&quot;}); 
+WDS.log.info(&quot;Enter first name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-lastName&apos;]&quot;));
+searchField.click();
+searchField.clear();
+searchField.sendKeys(new String[]{&quot;Perf Test&quot;}); 
+WDS.log.info(&quot;Enter last name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-userEmail&apos;]&quot;));
+searchField.click();
+for (i = 0; i &lt; tenantAdminUser.length(); i ++)
+  searchField.sendKeys(new String[]{Keys.ARROW_RIGHT.toString()});
+for (i = 0; i &lt; tenantAdminUser.length(); i ++)
+  searchField.sendKeys(new String[]{Keys.BACK_SPACE.toString()});
+//searchField.clear();
+searchField.sendKeys(new String[]{tenantAdminUser}); 
+WDS.log.info(&quot;Enter user email&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-admin-confirm&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(),&apos;&quot; + tenantAdminUser + &quot;&apos;)]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${username} ${tenantAdminUser} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA06 Delete Admin" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+tenantAdminUser = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(),&apos;&quot; + tenantAdminUser + &quot;&apos;)]&quot;));
+
+actions = new org.openqa.selenium.interactions.Actions(WDS.browser);
+actions.moveToElement(searchField).perform();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;test-admin-delete&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;tenantInfo-back&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${username} ${tenantAdminUser} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA07 Delete Tenant" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenantInfo-back&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//td[contains(text(), &apos;platform-app-qa-&quot; + MRN + &quot;&apos;)]&quot;)));
+Thread.sleep(5000);
+WDS.log.info(&quot;after click Back&quot;);
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(), &apos;platform-app-qa-&quot; + MRN + &quot;&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-form-delete&apos;]&quot;)));
+WDS.log.info(&quot;after click Tenant&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-form-delete&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+WDS.log.info(&quot;after delete&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//button[@title=&apos;Next page&apos;]&quot;)));
+WDS.log.info(&quot;after confirm&quot;);
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA08 Next Page" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button[@title=&apos;Next page&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-search-search-input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA09 Tenant Search" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//div[@data-test-attribute=&apos;tenant-search-search-input&apos;]/div/input&quot;));
+Thread.sleep(5000);
+searchField.click();
+searchField.sendKeys(new String[]{&quot;npdemo&quot;}); 
+WDS.log.info(&quot;Enter search text&quot;);
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;tenant-search-search-icon&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(),&apos;npdemo&apos;)]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA10 App Attributes" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click npdemo tenant&quot;);
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(),&apos;NPDemo&apos;)]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click npdemo tenant&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click app info&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;app-table-metadata-btn-npdemo&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-metadata-btn-npdemo&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click app npdemo attributes&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;metadata-bool-BooleanAttribute-falsevalue&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;metadata-bool-BooleanAttribute-falsevalue&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click FALSE&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;metadata-bool-BooleanAttribute-truevalue&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;metadata-bool-BooleanAttribute-truevalue&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click TRUE&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;metadata-confim-BooleanAttribute&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;metadata-confim-BooleanAttribute&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Confirm&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;app-table-metadata-close&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-metadata-close&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Close&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Tenants&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;tenantList-table-header&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA40 Notification Consumer" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+webhookUrl = WDS.args[2];
+appAlias = WDS.args[3];
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click Application Settings&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-application-settings&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Application Settings&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;app-settings-table-btn-&quot; + appAlias + &quot;-notify&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-settings-table-btn-&quot; + appAlias + &quot;-notify&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Manage Notification&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;add-consumer&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;add-consumer&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click CREATE COMSUMER&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-consumer-name&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-consumer-name&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-ui-ntconsumer-&quot; + MRN}); 
+WDS.log.info(&quot;enter comsumer name&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-consumer-webhookUrl&apos;]&quot;)));
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-consumer-webhookUrl&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{webhookUrl + &quot;/uuidlater/webhook&quot;}); 
+WDS.log.info(&quot;enter webhook url&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-consumer-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-consumer-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click SAVE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;notification-confirm-dialog-close&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;notification-confirm-dialog-close&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click CLOSE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//tr/td[contains(text(),&apos;platform-app-qa-ui-ntconsumer-&quot; + MRN + &quot;&apos;)]/following-sibling::td//button/span[contains(text(),&apos;VALIDATE&apos;)]/parent::button&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr/td[contains(text(),&apos;platform-app-qa-ui-ntconsumer-&quot; + MRN + &quot;&apos;)]/following-sibling::td//button/span[contains(text(),&apos;VALIDATE&apos;)]/parent::button&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click VALIDATE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//tr/td[contains(text(),&apos;platform-app-qa-ui-ntconsumer-&quot; + MRN + &quot;&apos;)]/following-sibling::td//button/span[contains(text(),&apos;MANAGE SUBSCRIPTIONS&apos;)]/parent::button&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime} ${webhookUrl} ${listAppAlias}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="false">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA41 Notification Subscribe" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+appAlias = WDS.args[2];
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr/td[contains(text(),&apos;platform-app-qa-ui-ntconsumer-&quot; + MRN + &quot;&apos;)]/following-sibling::td//button/span[contains(text(),&apos;MANAGE SUBSCRIPTIONS&apos;)]/parent::button&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click MANAGE SUBSCRIPTIONS&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//button[@title=&apos;Open&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button[@title=&apos;Open&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Open&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//li[contains(text(),&apos;&quot; + appAlias + &quot;&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//li[contains(text(),&apos;&quot; + appAlias + &quot;&apos;)]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Select app&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//div/label[contains(text(),&apos;Subscribe to events&apos;)]/following-sibling::div//div&quot;)));
+
+var searchField = WDS.browser.findElement(By.xpath(&quot;//div/label[contains(text(),&apos;Subscribe to events&apos;)]/following-sibling::div//div&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click sub event&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//div/span[contains(text(),&apos;Create user&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//div/span[contains(text(),&apos;Create user&apos;)]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Select event&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//div[@aria-hidden=&apos;true&apos; and @style=&apos;z-index: -1; position: fixed; inset: 0px; background-color: transparent; -webkit-tap-highlight-color: transparent;&apos;]&quot;)));
+
+var searchField = WDS.browser.findElement(By.xpath(&quot;//div[@aria-hidden=&apos;true&apos; and @style=&apos;z-index: -1; position: fixed; inset: 0px; background-color: transparent; -webkit-tap-highlight-color: transparent;&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click screen&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;consumer-subscription-confirm&apos;]&quot;)));
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;consumer-subscription-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click SAVE&quot;);
+
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;sidebar-application-settings&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime} ${listAppAlias}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA42 Manage Client" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+appAlias = WDS.args[2];
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click Application Settings&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-application-settings&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Application Settings&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;app-settings-table-btn-&quot; + appAlias + &quot;-client&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-settings-table-btn-&quot; + appAlias + &quot;-client&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Manage Clients&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;oidc-addCLient&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;oidc-addCLient&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click CREATE CLIENT&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-oidc-clientName&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-oidc-clientName&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-ui-oidcclient-&quot; + MRN}); 
+WDS.log.info(&quot;enter client name&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-client-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-client-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Save client&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//tr[@id=&apos;client-name-platform-app-qa-ui-oidcclient-&quot; + MRN + &quot;&apos;]/td/div/button[@aria-label=&apos;delete&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr[@id=&apos;client-name-platform-app-qa-ui-oidcclient-&quot; + MRN + &quot;&apos;]/td/div/button[@aria-label=&apos;delete&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Delete Client&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click DELETE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime} ${listAppAlias}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="false">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA20 Logout" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click Logout&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA31 Login" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+password = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter username&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;)));
+
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{password}); 
+WDS.log.info(&quot;Enter password&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;sidebar-users&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${adminuser} ${password} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="script">String password = vars.get(&quot;password&quot;);
+
+password = new String(Base64.getDecoder().decode(password));
+
+vars.put(&quot;password&quot;, password);
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA35 Add Role Group" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click npdemo tenant&quot;);
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(),&apos;NPDemo&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;)));
+WDS.log.info(&quot;Click npdemo tenant&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;app-table-roleGroup-btn-npdemo&apos;]&quot;)));
+WDS.log.info(&quot;Click app info&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-roleGroup-btn-npdemo&apos;]&quot;));
+
+searchField.click();
+
+action = new Actions(WDS.browser); 
+action.moveToElement(WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;add-rolegroup&apos;]&quot;))); 
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;add-rolegroup&apos;]&quot;)));
+WDS.log.info(&quot;Click manage role group&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;add-rolegroup&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-roleGroupName&apos;]&quot;)));
+WDS.log.info(&quot;Click add role group&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-roleGroupName&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-rolegroup&quot; + MRN}); 
+WDS.log.info(&quot;Enter role group name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-roleGroup-commonUser&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Select Common User Role&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-roleGroup-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-roleGroup-confirm&apos;]&quot;));
+searchField.click();
+//WDS.browser.executeScript(&quot;arguments[0].click()&quot;, searchField);
+
+WDS.log.info(&quot;Save role group&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(),&apos;rolegroup&quot; + MRN + &quot;&apos;)]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA32 Add User" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+username = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-users&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(), &apos;NPDemo&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(), &apos;NPDemo&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;users-userList-addUser&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;users-userList-addUser&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;user-firstName&apos;]&quot;)));
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-firstName&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;userfirstname&quot;}); 
+WDS.log.info(&quot;Enter user first name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-lastName&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;userlastname&quot;}); 
+WDS.log.info(&quot;Enter user last name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-userEmail&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform.app.qa+&quot; + MRN + &quot;@gmail.com&quot;}); 
+WDS.log.info(&quot;Enter user email&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-form-save&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-roles-commonUser&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${username} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA33 Assign Role" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-roles-commonUser&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//label[@id=&apos;time-bound-no-expiry-checkbox&apos;]/span/span/input&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//label[@id=&apos;time-bound-no-expiry-checkbox&apos;]/span/span/input&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;rolesinfo-time-bound-save&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;rolesinfo-time-bound-save&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-appDefined-intern-doctors&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-appDefined-intern-doctors&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-custom-platform-app-qa-rolegroup&quot; + MRN + &quot;&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;npdemo-chip-role-custom-platform-app-qa-rolegroup&quot; + MRN + &quot;&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;user-tab-userinfo&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA37 Activate User" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-users&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Users button&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(), &apos;NPDemo&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(), &apos;NPDemo&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//tr[td[contains(text(), &apos;platform.app.qa+&quot; + MRN + &quot;@gmail.com&apos;)]]/td/button&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr[td[contains(text(), &apos;platform.app.qa+&quot; + MRN + &quot;@gmail.com&apos;)]]/td/button&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Inactive button&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Send activate email&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//tr/td[contains(text(),&apos;platform.app.qa+&quot; + MRN + &quot;@gmail.com&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr/td[contains(text(),&apos;platform.app.qa+&quot; + MRN + &quot;@gmail.com&apos;)]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Select user&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;user-form-delete&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA34 Delete User" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-form-delete&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+WDS.log.info(&quot;after delete user&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;users-userList-addUser&apos;]&quot;)));
+WDS.log.info(&quot;after confirm&quot;);
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA36 Delete Role Group" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//td[contains(text(),&apos;NPDemo&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//td[contains(text(),&apos;NPDemo&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-tab-appinfo&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;app-table-roleGroup-btn-npdemo&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-roleGroup-btn-npdemo&apos;]&quot;));
+
+searchField.click();
+//pkg.Thread.sleep(1000);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//tr[td[contains(text(), &apos;platform-app-qa-rolegroup&quot; + MRN + &quot;&apos;)]]/td/div/button[@aria-label=&apos;delete&apos;]&quot;)));
+WDS.log.info(&quot;Wait delete icon&quot;);
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr[td[contains(text(), &apos;platform-app-qa-rolegroup&quot; + MRN + &quot;&apos;)]]/td/div/button[@aria-label=&apos;delete&apos;]&quot;));
+WDS.log.info(&quot;Find delete icon&quot;);
+
+searchField.click();
+WDS.log.info(&quot;Click delete icon&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//button[span[contains(text(), &apos;REMOVE&apos;)]][@id=&apos;id-confirm&apos;]&quot;)));
+WDS.log.info(&quot;Wait for confirm&quot;);
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button[span[contains(text(), &apos;REMOVE&apos;)]][@id=&apos;id-confirm&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Delete role group&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA50 Logout" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click Logout&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA61 Login" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+password = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter username&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;)));
+
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{password}); 
+WDS.log.info(&quot;Enter password&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;sidebar-users&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${perfTestAdmin} ${password} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="script">String password = vars.get(&quot;password&quot;);
+
+password = new String(Base64.getDecoder().decode(password));
+
+vars.put(&quot;password&quot;, password);
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA62 Pre User Attributes" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+listUser = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-users&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//tr/td[contains(text(),&apos;&quot; + listUser + &quot;&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr/td[contains(text(),&apos;&quot; + listUser + &quot;&apos;)]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;user-tab-roleinfo&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;user-tab-roleinfo&apos;]&quot;));
+
+//scroll down to an element until it is visible
+//WDS.browser.executeScript(&quot;arguments[0].scrollIntoView();&quot;, searchField);
+actions = new Actions(WDS.browser);
+actions.moveToElement(searchField);
+actions.perform();
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;id-roleinfo-aliasappperftest-configureAttribute&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${listUser} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA63 User Attributes" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+MRN = WDS.args[0];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[1]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-roleinfo-aliasappperftest-configureAttribute&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;metadata-string-userAttr1&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;metadata-string-userAttr1&apos;]&quot;));
+
+searchField.click();
+for (var i = 0; i &lt; 28; i ++)
+  searchField.sendKeys(new String[]{Keys.ARROW_RIGHT.toString()});
+for (var i = 0; i &lt; 28; i ++)
+  searchField.sendKeys(new String[]{Keys.BACK_SPACE.toString()});
+//searchField.clear();
+searchField.sendKeys(new String[]{&quot;userAttr-&quot; + MRN});
+WDS.log.info(&quot;Enter user attribute&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;metadata-confim-userAttr1&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;metadata-confim-userAttr1&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;app-table-metadata-close&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;app-table-metadata-close&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${MRN} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA64 Post User Attributes" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-tenants&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA80 Logout" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click Logout&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA70 Login" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+password = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter username&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;)));
+
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{password}); 
+WDS.log.info(&quot;Enter password&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;sidebar-audit-log&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${auditUser} ${password} ${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="false">
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="script">String password = vars.get(&quot;password&quot;);
+
+password = new String(Base64.getDecoder().decode(password));
+
+vars.put(&quot;password&quot;, password);
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA71 Audit Search" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+dayStr = WDS.args[1];
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click Audit Log&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;sidebar-audit-log&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Audit Log&quot;);
+
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;audit-from-date-picker&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;audit-from-date-picker&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click from date &quot; + dayStr);
+
+//if (!dayStr.equals(&quot;1&quot;) &amp;&amp; !dayStr.equals(&quot;2&quot;)) {
+//  wait.until(pkg.ExpectedConditions.elementToBeClickable(pkg.By.xpath(&quot;//button/span/p[contains(text(), &apos;&quot; + dayStr + &quot;&apos;)]&quot;)));
+
+//  var searchField = WDS.browser.findElement(pkg.By.xpath(&quot;//button/span/p[contains(text(), &apos;&quot; + dayStr + &quot;&apos;)]&quot;));
+//  searchField.click();
+//  WDS.log.info(&quot;Pick from date&quot;);
+//}
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button/span[contains(text(), &apos;OK&apos;)]&quot;));
+searchField.click();
+WDS.log.info(&quot;Select from date&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;audit-to-date-picker&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;audit-to-date-picker&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click to date&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//button/span[contains(text(), &apos;OK&apos;)]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button/span[contains(text(), &apos;OK&apos;)]&quot;));
+searchField.click();
+WDS.log.info(&quot;Select to date&quot;);
+
+
+//wait.until(pkg.ExpectedConditions.elementToBeClickable(pkg.By.cssSelector(&quot;[id=&apos;audit-search-filter&apos;]&quot;)));
+
+//var searchField = WDS.browser.findElement(pkg.By.cssSelector(&quot;[id=&apos;audit-search-filter&apos;]&quot;));
+
+//searchField.click();
+//WDS.log.info(&quot;Click Filter&quot;);
+
+//wait.until(pkg.ExpectedConditions.elementToBeClickable(pkg.By.cssSelector(&quot;[id=&apos;id-appAlias&apos;]&quot;)));
+
+//var searchField = WDS.browser.findElement(pkg.By.cssSelector(&quot;[id=&apos;id-appAlias&apos;]&quot;));
+
+//searchField.click();
+//searchField.sendKeys([&quot;audit-service&quot;]); 
+//WDS.log.info(&quot;enter audit-service&quot;);
+
+//wait.until(pkg.ExpectedConditions.elementToBeClickable(pkg.By.cssSelector(&quot;[id=&apos;audit-filter-apply&apos;]&quot;)));
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;audit-search-apply&apos;]&quot;)));
+
+//var searchField = WDS.browser.findElement(pkg.By.cssSelector(&quot;[id=&apos;audit-filter-apply&apos;]&quot;));
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;audit-search-apply&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Apply&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;audit-search-export&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime} ${dayStr}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+String day = dtFmtStr.substring(6, 8);
+
+int dayInt = Integer.parseInt(day);
+if (dayInt != 1) {
+	dayInt = dayInt - 1;
+}
+dayStr = Integer.toString(dayInt);
+//log.info(&quot;dayStr &quot; + dayStr);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+vars.put(&quot;dayStr&quot;, dayStr);
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA72 Audit Export" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click Audit Export&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;audit-search-export&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click EXPORT&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-confirm&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click OK&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;audit-search-download-btn&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA73 Audit Download" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click Audit Download&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;audit-search-download-btn&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click DOWNLOAD&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//tr/td[contains(text(),&apos;COMPLETED&apos;)]/following-sibling::td&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//tr/td[contains(text(),&apos;COMPLETED&apos;)]/following-sibling::td&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click download&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;sidebar-audit-log&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+          <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="true">
+            <stringProp name="filename"></stringProp>
+            <stringProp name="parameters"></stringProp>
+            <boolProp name="resetInterpreter">false</boolProp>
+            <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+          </BeanShellPreProcessor>
+          <hashTree/>
+        </hashTree>
+        <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA79 Logout" enabled="true">
+          <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click Logout&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+          <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+          <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+        </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+        <hashTree>
+          <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+            <intProp name="OnError.action">4</intProp>
+          </ResultAction>
+          <hashTree/>
+        </hashTree>
+        <IfController guiclass="IfControllerPanel" testclass="IfController" testname="If Controller" enabled="true">
+          <stringProp name="IfController.condition">${__groovy(&quot;${rocheStack}&quot;.equals(&quot;intperf&quot;))}</stringProp>
+          <boolProp name="IfController.evaluateAll">false</boolProp>
+          <boolProp name="IfController.useExpression">true</boolProp>
+        </IfController>
+        <hashTree>
+          <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA80 Login" enabled="true">
+            <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+username = WDS.args[0];
+password = WDS.args[1];
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[2]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{username}); 
+WDS.log.info(&quot;Enter username&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;identification_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;)));
+
+
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_password_input&apos;]&quot;));
+searchField.click();
+searchField.sendKeys(new String[]{password}); 
+WDS.log.info(&quot;Enter password&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-e2e-label=&apos;credentials_submit_button&apos;]&quot;));
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;manage-product-tab&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+            <stringProp name="WebDriverSampler.parameters">${licenseAdmin} ${password} ${waitTime}</stringProp>
+            <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+          </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+          <hashTree>
+            <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+              <intProp name="OnError.action">4</intProp>
+            </ResultAction>
+            <hashTree/>
+            <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="false">
+              <boolProp name="resetInterpreter">false</boolProp>
+              <stringProp name="parameters"></stringProp>
+              <stringProp name="filename"></stringProp>
+              <stringProp name="script">String password = vars.get(&quot;password&quot;);
+
+password = new String(Base64.getDecoder().decode(password));
+
+vars.put(&quot;password&quot;, password);
+</stringProp>
+            </BeanShellPreProcessor>
+            <hashTree/>
+          </hashTree>
+          <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA81 Create Product" enabled="true">
+            <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+MRN = WDS.args[1];
+listAppAlias = WDS.args[2];
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click MANAGE Product&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;manage-product-tab&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click MANAGE Product&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;license-app-search-enter-icon&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;license-app-search-enter-icon&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Search Application&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;license-app-search-input&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;license-app-search-input&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{listAppAlias}); 
+WDS.log.info(&quot;enter listAppAlias&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;license-app-search-enter-icon&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;license-app-search-enter-icon&apos;]&quot;));
+
+searchField.click(); 
+WDS.log.info(&quot;click search icon&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;license-product-apps-table-btn-&quot; + listAppAlias + &quot;-products&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;license-product-apps-table-btn-&quot; + listAppAlias + &quot;-products&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;click Manage Product&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;product-creation-btn&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;product-creation-btn&apos;]&quot;));
+ 
+searchField.click();
+WDS.log.info(&quot;click CREATE PRODUCT&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;id-product-productName&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-product-productName&apos;]&quot;));
+
+searchField.sendKeys(new String[]{&quot;Perf UI Product&quot;}); 
+searchField.click();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-product-productAlias&apos;]&quot;));
+
+searchField.sendKeys(new String[]{&quot;platform-app-qa-ui-product-&quot; + MRN}); 
+searchField.click();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;id-product-productDescription&apos;]&quot;));
+
+searchField.sendKeys(new String[]{&quot;perf ui product&quot;}); 
+searchField.click();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;product-creation-apply&apos;]&quot;));
+//var searchField = WDS.browser.findElement(pkg.By.cssSelector(&quot;[id=&apos;product-creation-cancel&apos;]&quot;));
+ 
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;products-back-btn&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;products-back-btn&apos;]&quot;));
+
+searchField.click();
+ 
+WDS.log.info(&quot;back to MANAGE POLICY tab&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;manage-policy-tab&apos;]&quot;)));
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+            <stringProp name="WebDriverSampler.parameters">${waitTime} ${MRN} ${listAppAlias}</stringProp>
+            <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+          </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+          <hashTree>
+            <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+              <intProp name="OnError.action">4</intProp>
+            </ResultAction>
+            <hashTree/>
+            <BeanShellPreProcessor guiclass="TestBeanGUI" testclass="BeanShellPreProcessor" testname="BeanShell PreProcessor" enabled="false">
+              <stringProp name="filename"></stringProp>
+              <stringProp name="parameters"></stringProp>
+              <boolProp name="resetInterpreter">false</boolProp>
+              <stringProp name="script">import java.text.SimpleDateFormat;
+import java.util.Date;
+
+
+Date dt = new Date();
+
+SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyyMMddHHmmssSSS&quot;);
+		
+String dtFmtStr = sdf.format(dt);
+
+vars.put(&quot;MRN&quot;, dtFmtStr + &quot;-&quot; + ${__threadNum});
+
+</stringProp>
+            </BeanShellPreProcessor>
+            <hashTree/>
+          </hashTree>
+          <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA82 Create Policy" enabled="true">
+            <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+MRN = WDS.args[1];
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click MANAGE POLICY&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;manage-policy-tab&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click MANAGE POLICY&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;policy-creation-btn&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policy-creation-btn&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click CREATE POLICY&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;policyinfo-policyName&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-policyName&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;Perf UI Policy&quot;}); 
+WDS.log.info(&quot;enter policy name&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-policyAlias&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-ui-policy-&quot; + MRN}); 
+WDS.log.info(&quot;enter policy alias&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-policyDescription&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;perf ui policy&quot;}); 
+WDS.log.info(&quot;enter policy description&quot;);
+
+var searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-type&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;policyinfo-type-TIME_BASED&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-type-TIME_BASED&apos;]&quot;));
+
+searchField.click();
+ 
+WDS.log.info(&quot;select policy type&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;policyinfo-timePeriod&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-timePeriod&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;90&quot;}); 
+WDS.log.info(&quot;enter time period&quot;); 
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;policyinfo-save&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;policyinfo-save&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click SAVE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;manage-license-tab&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+            <stringProp name="WebDriverSampler.parameters">${waitTime} ${MRN}</stringProp>
+            <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+          </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+          <hashTree>
+            <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+              <intProp name="OnError.action">4</intProp>
+            </ResultAction>
+            <hashTree/>
+          </hashTree>
+          <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA83 Create License" enabled="true">
+            <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+MRN = WDS.args[1];
+listTenantAlias = WDS.args[2];
+listAppAlias = WDS.args[3];
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+WDS.log.info(&quot;Before click LICENSE&quot;);
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;manage-license-tab&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click LICENSE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;create-License&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;create-License&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click CREATE LICENSE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-tenant&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-tenant&apos;]&quot;));
+
+searchField.click();
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;tenant-select-dialog-search&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-select-dialog-search&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{listTenantAlias}); 
+WDS.log.info(&quot;enter search tenant alias&quot;);
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-select-dialog-search-adornment&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click Search&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[id=&apos;&quot; + listTenantAlias + &quot;&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;&quot; + listTenantAlias + &quot;&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Select Tenant&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;tenant-select-dialog-save&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;tenant-select-dialog-save&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click SAVE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-app&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-app&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click appAlias&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-app-&quot; + listAppAlias + &quot;&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-app-&quot; + listAppAlias + &quot;&apos;]&quot;));
+
+searchField.click();
+
+WDS.log.info(&quot;Select Application&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-product&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-product&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click product&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(&quot;//ul[@aria-labelledby=&apos;licenseinfo-product-label&apos;]/li[1]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//ul[@aria-labelledby=&apos;licenseinfo-product-label&apos;]/li[1]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{Keys.ESCAPE.toString()});
+
+WDS.log.info(&quot;Select Product&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-policy&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-policy&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa-ui-policy-&quot; + MRN});
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-policy-option-0&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-policy-option-0&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;select policy&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-licenseName&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-licenseName&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;platform-app-qa Perf UI License &quot; + MRN}); 
+WDS.log.info(&quot;enter license name&quot;); 
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-licenseDescription&apos;]&quot;));
+
+searchField.click();
+searchField.sendKeys(new String[]{&quot;perf ui license&quot;}); 
+WDS.log.info(&quot;enter license description&quot;); 
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-effDate&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;click effective date&quot;); 
+
+wait.until(ExpectedConditions.elementToBeClickable(By.xpath(&quot;//button[@class=&apos;MuiButtonBase-root MuiIconButton-root MuiPickersDay-day MuiPickersDay-current MuiPickersDay-daySelected&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.xpath(&quot;//button[@class=&apos;MuiButtonBase-root MuiIconButton-root MuiPickersDay-day MuiPickersDay-current MuiPickersDay-daySelected&apos;]&quot;));
+
+searchField.click(); 
+searchField.sendKeys(new String[]{Keys.ESCAPE.toString()});
+WDS.log.info(&quot;select effective date&quot;); 
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[id=&apos;licenseinfo-save&apos;]&quot;)));
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[id=&apos;licenseinfo-save&apos;]&quot;));
+
+searchField.click();
+WDS.log.info(&quot;Click SAVE&quot;);
+
+wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+            <stringProp name="WebDriverSampler.parameters">${waitTime} ${MRN} ${listTenantAlias} ${listAppAlias}</stringProp>
+            <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+          </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+          <hashTree>
+            <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+              <intProp name="OnError.action">4</intProp>
+            </ResultAction>
+            <hashTree/>
+          </hashTree>
+          <com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler guiclass="com.googlecode.jmeter.plugins.webdriver.sampler.gui.WebDriverSamplerGui" testclass="com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler" testname="UA89 Logout" enabled="true">
+            <stringProp name="WebDriverSampler.script">import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.interactions.*;
+import java.time.*;
+
+waitTime = Duration.ofSeconds(Long.parseLong(WDS.args[0]));
+
+
+wait = new WebDriverWait(WDS.browser, waitTime);
+
+
+WDS.sampleResult.sampleStart();
+
+searchField = WDS.browser.findElement(By.cssSelector(&quot;[data-test-attribute=&apos;header-logout&apos;]&quot;));
+searchField.click();
+WDS.log.info(&quot;Click Logout&quot;);
+
+wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(&quot;[data-e2e-label=&apos;identification_username_input&apos;]&quot;)));
+
+
+WDS.sampleResult.sampleEnd();
+</stringProp>
+            <stringProp name="WebDriverSampler.parameters">${waitTime}</stringProp>
+            <stringProp name="WebDriverSampler.language">beanshell</stringProp>
+          </com.googlecode.jmeter.plugins.webdriver.sampler.WebDriverSampler>
+          <hashTree>
+            <ResultAction guiclass="ResultActionGui" testclass="ResultAction" testname="Result Status Action Handler" enabled="true">
+              <intProp name="OnError.action">4</intProp>
+            </ResultAction>
+            <hashTree/>
+          </hashTree>
+        </hashTree>
+      </hashTree>
+      <PostThreadGroup guiclass="PostThreadGroupGui" testclass="PostThreadGroup" testname="tearDown Thread Group" enabled="true">
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <stringProp name="LoopController.loops">1</stringProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">1</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">1</stringProp>
+        <boolProp name="ThreadGroup.scheduler">false</boolProp>
+        <stringProp name="ThreadGroup.duration"></stringProp>
+        <stringProp name="ThreadGroup.delay"></stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+      </PostThreadGroup>
+      <hashTree>
+        <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor" enabled="true">
+          <stringProp name="cacheKey">true</stringProp>
+          <stringProp name="filename"></stringProp>
+          <stringProp name="parameters"></stringProp>
+          <stringProp name="script">prev.setIgnore()</stringProp>
+          <stringProp name="scriptLanguage">groovy</stringProp>
+        </JSR223PostProcessor>
+        <hashTree/>
+        <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">true</boolProp>
+          <stringProp name="LoopController.loops">${__P(numberOfUsers,1)}</stringProp>
+        </LoopController>
+        <hashTree>
+          <CounterConfig guiclass="CounterConfigGui" testclass="CounterConfig" testname="Counter" enabled="true">
+            <stringProp name="CounterConfig.start">1</stringProp>
+            <stringProp name="CounterConfig.end">${__P(numberOfUsers,1)}</stringProp>
+            <stringProp name="CounterConfig.incr">1</stringProp>
+            <stringProp name="CounterConfig.name">sauce_count</stringProp>
+            <stringProp name="CounterConfig.format"></stringProp>
+            <boolProp name="CounterConfig.per_user">false</boolProp>
+          </CounterConfig>
+          <hashTree/>
+          <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Simple Controller" enabled="true"/>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="" elementType="Header">
+                  <stringProp name="Header.name">Content-Type</stringProp>
+                  <stringProp name="Header.value">application/json</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+            <AuthManager guiclass="AuthPanel" testclass="AuthManager" testname="HTTP Authorization Manager" enabled="true">
+              <collectionProp name="AuthManager.auth_list">
+                <elementProp name="" elementType="Authorization">
+                  <stringProp name="Authorization.url"></stringProp>
+                  <stringProp name="Authorization.username">${__P(sauseUser,rocheplatformuser)}</stringProp>
+                  <stringProp name="Authorization.password">${__P(sauceKey)}</stringProp>
+                  <stringProp name="Authorization.domain"></stringProp>
+                  <stringProp name="Authorization.realm"></stringProp>
+                </elementProp>
+              </collectionProp>
+              <boolProp name="AuthManager.controlledByThreadGroup">false</boolProp>
+            </AuthManager>
+            <hashTree/>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="HTTP Request" enabled="true">
+              <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                <collectionProp name="Arguments.arguments">
+                  <elementProp name="" elementType="HTTPArgument">
+                    <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                    <stringProp name="Argument.value">{&quot;passed&quot;: ${__property(testPassed_${sauce_count})} ,&quot;tags&quot;: [&quot;jmeter&quot;, &quot;UA&quot;], &quot;name&quot;: &quot;Jmeter UA&quot;, &quot;build&quot;: &quot;build#&quot;}</stringProp>
+                    <stringProp name="Argument.metadata">=</stringProp>
+                  </elementProp>
+                </collectionProp>
+              </elementProp>
+              <stringProp name="HTTPSampler.domain">saucelabs.com</stringProp>
+              <stringProp name="HTTPSampler.port"></stringProp>
+              <stringProp name="HTTPSampler.protocol">https</stringProp>
+              <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+              <stringProp name="HTTPSampler.path">/rest/v1/${__P(sauceUser,rocheplatformuser)}/jobs/${__property(session_id_${sauce_count})}</stringProp>
+              <stringProp name="HTTPSampler.method">PUT</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+              <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+              <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+              <stringProp name="HTTPSampler.response_timeout"></stringProp>
+            </HTTPSamplerProxy>
+            <hashTree/>
+          </hashTree>
+        </hashTree>
+      </hashTree>
+      <BackendListener guiclass="BackendListenerGui" testclass="BackendListener" testname="Backend Listener" enabled="true">
+        <elementProp name="arguments" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" enabled="true">
+          <collectionProp name="Arguments.arguments">
+            <elementProp name="testName" elementType="Argument">
+              <stringProp name="Argument.name">testName</stringProp>
+              <stringProp name="Argument.value">SH</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="nodeName" elementType="Argument">
+              <stringProp name="Argument.name">nodeName</stringProp>
+              <stringProp name="Argument.value">Test-Node</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="influxDBHost" elementType="Argument">
+              <stringProp name="Argument.name">influxDBHost</stringProp>
+              <stringProp name="Argument.value">INFLUXDBHOST</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="influxDBPort" elementType="Argument">
+              <stringProp name="Argument.name">influxDBPort</stringProp>
+              <stringProp name="Argument.value">INFLUXDBPORT</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="influxDBUser" elementType="Argument">
+              <stringProp name="Argument.name">influxDBUser</stringProp>
+              <stringProp name="Argument.value">INFLUXDBUSER</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="influxDBPassword" elementType="Argument">
+              <stringProp name="Argument.name">influxDBPassword</stringProp>
+              <stringProp name="Argument.value">INFLUXDBPASSWORD</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="influxDBDatabase" elementType="Argument">
+              <stringProp name="Argument.name">influxDBDatabase</stringProp>
+              <stringProp name="Argument.value">INFLUXDBDATABASE</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="retentionPolicy" elementType="Argument">
+              <stringProp name="Argument.name">retentionPolicy</stringProp>
+              <stringProp name="Argument.value">RETENTIONPOLICY</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="samplersList" elementType="Argument">
+              <stringProp name="Argument.name">samplersList</stringProp>
+              <stringProp name="Argument.value">.*</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+            <elementProp name="useRegexForSamplerList" elementType="Argument">
+              <stringProp name="Argument.name">useRegexForSamplerList</stringProp>
+              <stringProp name="Argument.value">true</stringProp>
+              <stringProp name="Argument.metadata">=</stringProp>
+            </elementProp>
+          </collectionProp>
+        </elementProp>
+        <stringProp name="classname">rocks.nt.apm.jmeter.JMeterInfluxDBBackendListenerClient</stringProp>
+      </BackendListener>
+      <hashTree/>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="SimpleDataWriter" testclass="ResultCollector" testname="error.jtl Writer" enabled="true">
+        <boolProp name="ResultCollector.error_logging">true</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>true</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>true</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>true</responseHeaders>
+            <requestHeaders>true</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename">error.jtl</stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="SimpleDataWriter" testclass="ResultCollector" testname="kpi.jtl Writer" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>false</dataType>
+            <encoding>false</encoding>
+            <assertions>false</assertions>
+            <subresults>false</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>false</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <hostname>true</hostname>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename">kpi.jtl</stringProp>
+      </ResultCollector>
+      <hashTree/>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

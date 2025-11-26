@@ -1,0 +1,231 @@
+2025-08-21 10:44:42,289 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-08-21 10:44:42,313 INFO o.a.j.JMeter: Loading user properties from: /Users/daii/jmeter/apache-jmeter-5.6.3/bin/user.properties
+2025-08-21 10:44:42,314 INFO o.a.j.JMeter: Loading system properties from: /Users/daii/jmeter/apache-jmeter-5.6.3/bin/system.properties
+2025-08-21 10:44:42,316 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-08-21 10:44:42,316 INFO o.a.j.JMeter: Version 5.6.3
+2025-08-21 10:44:42,316 INFO o.a.j.JMeter: java.version=23.0.2
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: os.arch=aarch64
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: os.version=14.6.1
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: java.awt.headless=null
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-08-21 10:44:42,317 INFO o.a.j.JMeter: Available Processors =10
+2025-08-21 10:44:42,323 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-08-21 10:44:42,323 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-08-21 10:44:42,323 INFO o.a.j.JMeter: JMeterHome=/Users/daii/jmeter/apache-jmeter-5.6.3
+2025-08-21 10:44:42,323 INFO o.a.j.JMeter: user.dir  =/Users/daii/dai/manage-ui/platform-ui-app/performance-test
+2025-08-21 10:44:42,323 INFO o.a.j.JMeter: PWD       =/Users/daii/dai/manage-ui/platform-ui-app/performance-test
+2025-08-21 10:44:42,324 INFO o.a.j.JMeter: IP: 192.168.1.189 Name: daii-KWRW21 FullName: 192.168.1.189
+2025-08-21 10:44:42,335 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-08-21 10:44:42,546 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: laf:javax.swing.plaf.nimbus.NimbusLookAndFeel
+2025-08-21 10:44:43,188 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,192 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,198 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,234 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,381 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,382 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,382 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,383 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:43,412 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/asm-9.6.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/asm-1.0.2.jar
+2025-08-21 10:44:43,412 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/jmeter-plugins-cmn-jmeter-0.7.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/jmeter-plugins-cmn-jmeter-0.4.jar
+2025-08-21 10:44:43,413 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-path-2.8.0.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-path-2.4.0.jar
+2025-08-21 10:44:43,413 WARN o.j.r.PluginManager: Found JAR conflict: /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-smart-2.5.0.jar and /Users/daii/jmeter/apache-jmeter-5.6.3/lib/json-smart-2.3.jar
+2025-08-21 10:44:43,445 INFO o.j.r.JARSourceHTTP: Found cached repo
+2025-08-21 10:44:43,533 INFO o.j.r.PluginManager: Plugins Status: [jpgc-json=2.7, jpgc-plugins-manager=1.10, jpgc-webdriver=4.13.0.0, jmeter-core=5.6.3, jmeter-ftp=5.6.3, jmeter-http=5.6.3, jmeter-jdbc=5.6.3, jmeter-jms=5.6.3, jmeter-junit=5.6.3, jmeter-java=5.6.3, jmeter-ldap=5.6.3, jmeter-mail=5.6.3, jmeter-mongodb=5.6.3, jmeter-native=5.6.3, jmeter-tcp=5.6.3, jmeter-components=5.6.3]
+2025-08-21 10:44:43,533 INFO o.j.r.PluginManagerMenuItem: Plugins Manager has upgrades: [jpgc-plugins-manager, jpgc-webdriver]
+2025-08-21 10:44:57,559 INFO o.a.j.s.FileServer: Default base='/Users/daii/dai/manage-ui/platform-ui-app/performance-test'
+2025-08-21 10:44:57,562 INFO o.a.j.g.a.Load: Loading file: /Users/daii/dai/manage-ui/platform-ui-app/performance-test/PlatformUIApp.jmx
+2025-08-21 10:44:57,562 INFO o.a.j.s.FileServer: Set new base='/Users/daii/dai/manage-ui/platform-ui-app/performance-test'
+2025-08-21 10:44:57,674 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-08-21 10:44:57,678 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-08-21 10:44:57,679 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-08-21 10:44:57,679 INFO o.a.j.s.SaveService: Loading file: /Users/daii/dai/manage-ui/platform-ui-app/performance-test/PlatformUIApp.jmx
+2025-08-21 10:44:57,740 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2025-08-21 10:44:57,741 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2025-08-21 10:44:57,759 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-08-21 10:44:57,760 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-08-21 10:44:57,760 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-08-21 10:44:57,760 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-08-21 10:44:57,760 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-08-21 10:44:57,760 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-08-21 10:44:57,761 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-08-21 10:44:57,761 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-08-21 10:44:57,761 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-08-21 10:44:57,761 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-08-21 10:44:58,069 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,069 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,070 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,072 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,090 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,090 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,090 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,091 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,102 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,102 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,102 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,103 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:44:58,133 INFO o.a.j.s.FileServer: Set new base='/Users/daii/dai/manage-ui/platform-ui-app/performance-test'
+2025-08-21 10:45:09,725 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-08-21 10:45:09,726 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-08-21 10:45:09,727 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-08-21 10:45:09,728 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-08-21 10:45:09,728 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-08-21 10:45:09,746 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-json-2.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:45:09,746 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-webdriver-4.13.0.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:45:09,747 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:45:09,749 INFO o.a.j.r.ClassFinder: Will scan jar /Users/daii/jmeter/apache-jmeter-5.6.3/lib/ext/JMeter-InfluxDB-Writer-plugin-1.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-08-21 10:45:09,778 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-08-21 10:45:09,808 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2025-08-21 10:45:09,808 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2025-08-21 10:45:09,808 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-08-21 10:45:09,808 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-08-21 10:45:09,827 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-08-21 10:45:09,827 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-08-21 10:45:09,828 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2025-08-21 10:45:11,145 INFO o.a.j.s.FileServer: Stored: PlatformUIApp.csv
+2025-08-21 10:45:12,099 INFO c.g.j.p.w.c.WebDriverConfig: Created browser object: ChromeDriver: chrome on mac (null)
+2025-08-21 10:45:12,099 INFO o.a.j.s.FileServer: Stored: ./listApp.csv
+2025-08-21 10:45:16,928 INFO c.g.j.p.w.s.WebDriverSampler: navigated to manage.intperf.platform.navify.com
+2025-08-21 10:45:21,653 INFO o.a.j.e.J.JSR223 PostProcessor: SessionID=3117a59796ec62d42ae897a61e7abfb6
+2025-08-21 10:45:21,662 INFO o.a.j.u.BeanShellTestElement: before adminpw
+2025-08-21 10:45:22,993 INFO o.a.j.u.BeanShellTestElement: after adminpw 
+2025-08-21 10:45:26,116 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-08-21 10:45:27,227 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-08-21 10:45:35,431 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant name
+2025-08-21 10:45:35,667 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant alias
+2025-08-21 10:45:35,867 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant email
+2025-08-21 10:45:35,998 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant address
+2025-08-21 10:45:36,106 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant city
+2025-08-21 10:45:36,255 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant postal code
+2025-08-21 10:45:36,317 INFO c.g.j.p.w.s.WebDriverSampler: Enter tenant country code
+2025-08-21 10:45:55,105 INFO c.g.j.p.w.s.WebDriverSampler: Enter first name
+2025-08-21 10:45:55,178 INFO c.g.j.p.w.s.WebDriverSampler: Enter last name
+2025-08-21 10:45:55,277 INFO c.g.j.p.w.s.WebDriverSampler: Enter user email
+2025-08-21 10:46:03,239 INFO c.g.j.p.w.s.WebDriverSampler: Enter first name
+2025-08-21 10:46:03,329 INFO c.g.j.p.w.s.WebDriverSampler: Enter last name
+2025-08-21 10:46:04,402 INFO c.g.j.p.w.s.WebDriverSampler: Enter user email
+2025-08-21 10:46:19,430 INFO c.g.j.p.w.s.WebDriverSampler: after click Back
+2025-08-21 10:46:20,535 INFO c.g.j.p.w.s.WebDriverSampler: after click Tenant
+2025-08-21 10:46:21,096 INFO c.g.j.p.w.s.WebDriverSampler: after delete
+2025-08-21 10:46:22,164 INFO c.g.j.p.w.s.WebDriverSampler: after confirm
+2025-08-21 10:46:33,839 INFO c.g.j.p.w.s.WebDriverSampler: Enter search text
+2025-08-21 10:46:37,416 INFO c.g.j.p.w.s.WebDriverSampler: Before click npdemo tenant
+2025-08-21 10:46:37,470 INFO c.g.j.p.w.s.WebDriverSampler: Click npdemo tenant
+2025-08-21 10:46:37,511 INFO c.g.j.p.w.s.WebDriverSampler: Click app info
+2025-08-21 10:46:39,106 INFO c.g.j.p.w.s.WebDriverSampler: Click app npdemo attributes
+2025-08-21 10:46:39,659 INFO c.g.j.p.w.s.WebDriverSampler: Click FALSE
+2025-08-21 10:46:39,702 INFO c.g.j.p.w.s.WebDriverSampler: Click TRUE
+2025-08-21 10:46:39,745 INFO c.g.j.p.w.s.WebDriverSampler: Click Confirm
+2025-08-21 10:46:40,302 INFO c.g.j.p.w.s.WebDriverSampler: Click Close
+2025-08-21 10:46:40,537 INFO c.g.j.p.w.s.WebDriverSampler: Click Tenants
+2025-08-21 10:46:44,076 INFO c.g.j.p.w.s.WebDriverSampler: Before click Application Settings
+2025-08-21 10:46:44,130 INFO c.g.j.p.w.s.WebDriverSampler: Click Application Settings
+2025-08-21 10:46:44,705 INFO c.g.j.p.w.s.WebDriverSampler: Click Manage Notification
+2025-08-21 10:46:45,273 INFO c.g.j.p.w.s.WebDriverSampler: Click CREATE COMSUMER
+2025-08-21 10:46:45,370 INFO c.g.j.p.w.s.WebDriverSampler: enter comsumer name
+2025-08-21 10:46:45,508 INFO c.g.j.p.w.s.WebDriverSampler: enter webhook url
+2025-08-21 10:46:45,555 INFO c.g.j.p.w.s.WebDriverSampler: Click SAVE
+2025-08-21 10:46:46,112 INFO c.g.j.p.w.s.WebDriverSampler: Click CLOSE
+2025-08-21 10:46:46,334 INFO c.g.j.p.w.s.WebDriverSampler: Click VALIDATE
+2025-08-21 10:46:49,915 INFO c.g.j.p.w.s.WebDriverSampler: Click MANAGE SUBSCRIPTIONS
+2025-08-21 10:46:50,472 INFO c.g.j.p.w.s.WebDriverSampler: Click Open
+2025-08-21 10:46:50,521 INFO c.g.j.p.w.s.WebDriverSampler: Select app
+2025-08-21 10:46:51,083 INFO c.g.j.p.w.s.WebDriverSampler: Click sub event
+2025-08-21 10:46:51,642 INFO c.g.j.p.w.s.WebDriverSampler: Select event
+2025-08-21 10:46:51,685 INFO c.g.j.p.w.s.WebDriverSampler: Click screen
+2025-08-21 10:46:51,960 INFO c.g.j.p.w.s.WebDriverSampler: Click SAVE
+2025-08-21 10:46:54,992 INFO c.g.j.p.w.s.WebDriverSampler: Before click Application Settings
+2025-08-21 10:46:55,059 INFO c.g.j.p.w.s.WebDriverSampler: Click Application Settings
+2025-08-21 10:46:55,141 INFO c.g.j.p.w.s.WebDriverSampler: Click Manage Clients
+2025-08-21 10:46:55,716 INFO c.g.j.p.w.s.WebDriverSampler: Click CREATE CLIENT
+2025-08-21 10:46:56,362 INFO c.g.j.p.w.s.WebDriverSampler: enter client name
+2025-08-21 10:46:56,411 INFO c.g.j.p.w.s.WebDriverSampler: Save client
+2025-08-21 10:46:56,975 INFO c.g.j.p.w.s.WebDriverSampler: Delete Client
+2025-08-21 10:46:57,021 INFO c.g.j.p.w.s.WebDriverSampler: Click DELETE
+2025-08-21 10:47:00,103 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-08-21 10:47:06,770 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-08-21 10:47:07,870 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-08-21 10:47:15,306 INFO c.g.j.p.w.s.WebDriverSampler: Before click npdemo tenant
+2025-08-21 10:47:15,378 INFO c.g.j.p.w.s.WebDriverSampler: Click npdemo tenant
+2025-08-21 10:47:16,954 INFO c.g.j.p.w.s.WebDriverSampler: Click app info
+2025-08-21 10:47:17,532 INFO c.g.j.p.w.s.WebDriverSampler: Click manage role group
+2025-08-21 10:47:17,589 INFO c.g.j.p.w.s.WebDriverSampler: Click add role group
+2025-08-21 10:47:17,712 INFO c.g.j.p.w.s.WebDriverSampler: Enter role group name
+2025-08-21 10:47:17,748 INFO c.g.j.p.w.s.WebDriverSampler: Select Common User Role
+2025-08-21 10:47:17,806 INFO c.g.j.p.w.s.WebDriverSampler: Save role group
+2025-08-21 10:47:22,077 INFO c.g.j.p.w.s.WebDriverSampler: Enter user first name
+2025-08-21 10:47:22,145 INFO c.g.j.p.w.s.WebDriverSampler: Enter user last name
+2025-08-21 10:47:22,256 INFO c.g.j.p.w.s.WebDriverSampler: Enter user email
+2025-08-21 10:47:34,342 INFO c.g.j.p.w.s.WebDriverSampler: Click Users button
+2025-08-21 10:47:34,462 INFO c.g.j.p.w.s.WebDriverSampler: Click Inactive button
+2025-08-21 10:47:34,506 INFO c.g.j.p.w.s.WebDriverSampler: Send activate email
+2025-08-21 10:47:35,601 INFO c.g.j.p.w.s.WebDriverSampler: Select user
+2025-08-21 10:47:38,690 INFO c.g.j.p.w.s.WebDriverSampler: after delete user
+2025-08-21 10:47:39,753 INFO c.g.j.p.w.s.WebDriverSampler: after confirm
+2025-08-21 10:47:44,495 INFO c.g.j.p.w.s.WebDriverSampler: Wait delete icon
+2025-08-21 10:47:44,499 INFO c.g.j.p.w.s.WebDriverSampler: Find delete icon
+2025-08-21 10:47:44,537 INFO c.g.j.p.w.s.WebDriverSampler: Click delete icon
+2025-08-21 10:47:44,543 INFO c.g.j.p.w.s.WebDriverSampler: Wait for confirm
+2025-08-21 10:47:44,577 INFO c.g.j.p.w.s.WebDriverSampler: Delete role group
+2025-08-21 10:47:47,659 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-08-21 10:47:50,144 ERROR o.a.j.u.BeanShellInterpreter: Error invoking bsh method: eval	Sourced file: inline evaluation of: ``String password = vars.get("password");  password = new String(Base64.getDecoder . . . '' : Method Invocation decode
+2025-08-21 10:47:50,144 WARN o.a.j.m.BeanShellPreProcessor: Problem in BeanShell script. org.apache.jorphan.util.JMeterException: Error invoking bsh method: eval	Sourced file: inline evaluation of: ``String password = vars.get("password");  password = new String(Base64.getDecoder . . . '' : Method Invocation decode
+2025-08-21 10:47:53,227 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-08-21 10:47:53,825 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-08-21 10:48:10,645 INFO c.g.j.p.w.s.WebDriverSampler: Enter user attribute
+2025-08-21 10:48:17,383 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-08-21 10:48:23,028 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-08-21 10:48:23,635 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-08-21 10:48:30,687 INFO c.g.j.p.w.s.WebDriverSampler: Before click Audit Log
+2025-08-21 10:48:30,749 INFO c.g.j.p.w.s.WebDriverSampler: Click Audit Log
+2025-08-21 10:48:30,814 INFO c.g.j.p.w.s.WebDriverSampler: Click from date 20
+2025-08-21 10:48:30,860 INFO c.g.j.p.w.s.WebDriverSampler: Select from date
+2025-08-21 10:48:31,094 INFO c.g.j.p.w.s.WebDriverSampler: Click to date
+2025-08-21 10:48:31,685 INFO c.g.j.p.w.s.WebDriverSampler: Select to date
+2025-08-21 10:48:31,910 INFO c.g.j.p.w.s.WebDriverSampler: Click Apply
+2025-08-21 10:48:35,475 INFO c.g.j.p.w.s.WebDriverSampler: Before click Audit Export
+2025-08-21 10:48:35,526 INFO c.g.j.p.w.s.WebDriverSampler: Click EXPORT
+2025-08-21 10:48:35,573 INFO c.g.j.p.w.s.WebDriverSampler: Click OK
+2025-08-21 10:48:39,118 INFO c.g.j.p.w.s.WebDriverSampler: Before click Audit Download
+2025-08-21 10:48:39,167 INFO c.g.j.p.w.s.WebDriverSampler: Click DOWNLOAD
+2025-08-21 10:48:39,723 INFO c.g.j.p.w.s.WebDriverSampler: Click download
+2025-08-21 10:48:42,783 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-08-21 10:48:49,019 INFO c.g.j.p.w.s.WebDriverSampler: Enter username
+2025-08-21 10:48:49,611 INFO c.g.j.p.w.s.WebDriverSampler: Enter password
+2025-08-21 10:48:58,337 INFO c.g.j.p.w.s.WebDriverSampler: Before click MANAGE Product
+2025-08-21 10:48:58,388 INFO c.g.j.p.w.s.WebDriverSampler: Click MANAGE Product
+2025-08-21 10:48:58,952 INFO c.g.j.p.w.s.WebDriverSampler: Click Search Application
+2025-08-21 10:48:59,125 INFO c.g.j.p.w.s.WebDriverSampler: enter listAppAlias
+2025-08-21 10:48:59,179 INFO c.g.j.p.w.s.WebDriverSampler: click search icon
+2025-08-21 10:48:59,745 INFO c.g.j.p.w.s.WebDriverSampler: click Manage Product
+2025-08-21 10:48:59,795 INFO c.g.j.p.w.s.WebDriverSampler: back to MANAGE POLICY tab
+2025-08-21 10:49:02,831 INFO c.g.j.p.w.s.WebDriverSampler: Before click MANAGE POLICY
+2025-08-21 10:49:02,871 INFO c.g.j.p.w.s.WebDriverSampler: Click MANAGE POLICY
+2025-08-21 10:49:05,904 INFO c.g.j.p.w.s.WebDriverSampler: Before click LICENSE
+2025-08-21 10:49:05,958 INFO c.g.j.p.w.s.WebDriverSampler: Click LICENSE
+2025-08-21 10:49:09,042 INFO c.g.j.p.w.s.WebDriverSampler: Click Logout
+2025-08-21 10:49:12,165 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2025-08-21 10:49:12,165 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2025-08-21 10:49:12,323 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown thread groups
+2025-08-21 10:49:12,324 INFO o.a.j.e.StandardJMeterEngine: Starting tearDown ThreadGroup: 1 : tearDown Thread Group
+2025-08-21 10:49:12,324 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group tearDown Thread Group.
+2025-08-21 10:49:12,324 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-08-21 10:49:12,324 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-08-21 10:49:12,324 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-08-21 10:49:12,325 INFO o.a.j.t.JMeterThread: Thread started: tearDown Thread Group 1-1
+2025-08-21 10:49:12,331 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = daii-KWRW21
+2025-08-21 10:49:12,334 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-08-21 10:49:12,458 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-08-21 10:49:12,459 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-08-21 10:49:12,459 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-08-21 10:49:12,478 INFO o.a.j.u.SSLManager: JmeterKeyStore Location: ptkeystore.jks type JKS
+2025-08-21 10:49:12,479 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-08-21 10:49:12,480 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-08-21 10:49:12,633 INFO o.a.j.t.JMeterThread: Thread is done: tearDown Thread Group 1-1
+2025-08-21 10:49:12,634 INFO o.a.j.t.JMeterThread: Thread finished: tearDown Thread Group 1-1
+2025-08-21 10:49:12,635 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-08-21 10:49:12,635 INFO o.a.j.s.FileServer: Close: ./listApp.csv
+2025-08-21 10:49:12,635 INFO o.a.j.s.FileServer: Close: PlatformUIApp.csv
+2025-08-21 10:49:12,638 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

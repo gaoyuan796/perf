@@ -1,0 +1,144 @@
+#!groovy
+
+awsCredentialsId = "${params.awsCredentialsId}"
+
+github_cicd_service_user = "engops_github"
+branch = "${env.BRANCH_NAME}"
+branchPerf = "${env.BRANCH_NAME_PERF}"
+environment = "${env.ENVIRONMENT}"
+service = "${env.SERVICE}"
+jenkinsSlave = "${env.JENKINS_SLAVE}"
+
+properties([
+    parameters([
+        string(defaultValue: "https", name: "protocol"),
+        string(defaultValue: "keycloak.intperf.platform.navify.com", name: "serverUrl"),
+        string(defaultValue: "443", name: "port"),
+        string(defaultValue: "/auth/realms/patients/account", name: "apiPath"),
+        string(defaultValue: "Rm91bmRhdGlvbjEhMkAzIw==", name: "password"),
+        string(defaultValue: "5000", name: "thinkTime"),
+        string(defaultValue: "30", name: "waitTime"),
+        string(defaultValue: "rocheplatformuser", name: "sauceUser"),
+        string(defaultValue: "", name: "sauceKey"),
+        string(defaultValue: "6", name: "numberOfUsers"),
+        string(defaultValue: "1800", name: "rampUpPeriod"),
+        string(defaultValue: "20", name: "loopCount"),
+        string(defaultValue: "2880", name: "duration"),
+        string(defaultValue: "intperf", name: "rocheStack"),
+        string(defaultValue: "Astack", name: "deploymentGroup"),
+        string(defaultValue: "vpce-0a9773ade9a59217b-5euhl46s.vpce-svc-09d283121c7a994c2.us-west-2.vpce.amazonaws.com", name: "influxDBHost"),
+        string(defaultValue: "8086", name: "influxDBPort"),
+        string(defaultValue: "platform-11", name: "influxDBUser"),
+        string(defaultValue: "qG>pa\$X>h++!", name: "influxDBPassword"),
+        string(defaultValue: "platform-11c", name: "influxDBDatabase"),
+        string(defaultValue: "autogen", name: "retentionPolicy"),
+        string(defaultValue: "PT Patient Auth UI", name: "nodeName"),
+        string(defaultValue: "True", name: "cleanup"),
+
+    ])
+])
+
+
+// Stages =========================
+node (jenkinsSlave) {
+    step([$class: 'WsCleanup'])
+
+    timestamps {
+        try {
+            stage('Checkout') {
+                checkout()
+                sh '''
+                    cd np-patient-auth-keycloak
+                    ls -la
+                '''
+            }
+
+            stage('Sync_process') {
+                sh '''
+                    pwd
+                    ls -l
+
+                '''
+            }
+
+            stage("Perf_test") {
+                sh '''
+                    echo "${protocol}"
+                    echo "${apiPath}"
+                    cd np-patient-auth-keycloak/performance-test/gui
+
+                    sed -i "s/PROTOCOL/${protocol}/g" SeleniumPatientAuth.csv
+                    sed -i "s/SERVERURL/${serverUrl}/g" SeleniumPatientAuth.csv
+                    sed -i "s/PORT/${port}/g" SeleniumPatientAuth.csv
+                    sed -i "s+PATH+${apiPath}+g" SeleniumPatientAuth.csv
+                    sed -i "s/PASSWORD/${password}/g" SeleniumPatientAuth.csv
+                    sed -i "s/THINKTIME/${thinkTime}/g" SeleniumPatientAuth.csv
+                    sed -i "s/WAITTIME/${waitTime}/g" SeleniumPatientAuth.csv
+
+                    cat SeleniumPatientAuth.csv
+
+                    sed -i "s/NUMBEROFUSERS/${numberOfUsers}/g" jmeter.properties
+                    sed -i "s/RAMPUPPERIOD/${rampUpPeriod}/g" jmeter.properties
+                    sed -i "s/LOOPCOUNT/${loopCount}/g" jmeter.properties
+                    sed -i "s/DURATION/${duration}/g" jmeter.properties
+                    sed -i "s/SAUCEUSER/${sauceUser}/g" jmeter.properties
+                    sed -i "s/SAUCEKEY/${sauceKey}/g" jmeter.properties
+
+                    cat jmeter.properties 
+
+                    sed -i "s/INFLUXDBHOST/${influxDBHost}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/INFLUXDBPORT/${influxDBPort}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/INFLUXDBUSER/${influxDBUser}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/INFLUXDBPASSWORD/${influxDBPassword}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/INFLUXDBDATABASE/${influxDBDatabase}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/RETENTIONPOLICY/${retentionPolicy}/g" SeleniumPatientAuth.jmx
+                    sed -i "s/Test-Node/${nodeName}/g" SeleniumPatientAuth.jmx
+
+                '''
+
+                sh '''
+                    cd np-patient-auth-keycloak/performance-test/gui
+                    ~/jmeter/apache-jmeter-5.4.1/bin/jmeter.sh -p jmeter.properties -n -t SeleniumPatientAuth.jmx 2>&1 | tee jmeter.out
+                '''
+            }
+
+        } catch(e) {
+            println("Caught exception: " + e)
+        }
+
+        stage('Cleaning') {
+            sh '''
+                cd np-patient-auth-keycloak/performance-test/gui
+                find . -type d -mtime +7 -name '*' -print0 | xargs -r0 rm -rf --
+
+                if [ "${cleanup}" = "True" ]; then
+                    ./removePatient.sh
+                fi
+
+            '''
+        }
+    }
+}
+
+def checkout() {
+
+    dir ("np-patient-auth-keycloak") {
+        git (
+            branch: "${branch}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' + 
+             'np-patient-auth-keycloak.git'
+        )
+    }
+    
+    dir ("performance-test") {
+        git (
+            branch: "${branchPerf}",
+            credentialsId: github_cicd_service_user,
+            url: 'ssh://git@github.com/Roche-DIA-RIS-Platform/' +
+             'performance-test.git'
+        )
+    }
+
+}
+

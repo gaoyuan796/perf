@@ -1,0 +1,74 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1714171982214,737,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2214,415,1,1,736,daii-KWRW21,0,343
+1714171987034,1147,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,4722,1416,1,1,172,daii-KWRW21,0,0
+1714171989329,324,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,641,1524,1,1,324,daii-KWRW21,0,151
+1714171991664,289,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1356,2480,1,1,287,daii-KWRW21,0,0
+1714171994922,80,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,641,1522,1,1,80,daii-KWRW21,0,0
+1714171996431,446,H05 01 GET oidc authorize,302,Found,Thread Group 1-1,true,1041,1482,1,1,446,daii-KWRW21,0,64
+1714171998390,206,H05 02 POST protocols oidc token,200,OK,Thread Group 1-1,true,1860,1719,1,1,205,daii-KWRW21,0,0
+1714172000551,149,H05 03 GET oidc good-patients,200,OK,Thread Group 1-1,true,1356,3039,1,1,149,daii-KWRW21,0,0
+1714172003382,1187,H05 04 GET oidc audit search,200,OK,Thread Group 1-1,true,3072,2867,1,1,1186,daii-KWRW21,0,769
+1714172006902,845,H05 06 POST oidc introspect,200,OK,Thread Group 1-1,true,1243,3189,1,1,844,daii-KWRW21,0,0
+1714172009828,148,H05 05 POST oidc revoke,200,OK,Thread Group 1-1,true,768,1813,1,1,148,daii-KWRW21,0,0
+1714172012945,360,H08 01 POST launch context,200,OK,Thread Group 1-1,true,1023,2618,1,1,359,daii-KWRW21,0,0
+1714172014988,265,H08 02 GET oidc authorize,302,Found,Thread Group 1-1,true,897,1973,1,1,265,daii-KWRW21,0,0
+1714172016481,186,H08 03 POST protocols oidc token,200,OK,Thread Group 1-1,true,1934,1894,1,1,186,daii-KWRW21,0,0
+1714172019112,181,H08 04 GET smart good-patients,200,OK,Thread Group 1-1,true,1356,3298,1,1,180,daii-KWRW21,0,0
+1714172022165,207,H08 05 GET smart audit search,200,OK,Thread Group 1-1,true,2779,3126,1,1,205,daii-KWRW21,0,0
+1714172024070,197,H08 06 POST refresh oidc token,200,OK,Thread Group 1-1,true,1892,1845,1,1,196,daii-KWRW21,0,0
+1714172027256,182,H08 07 POST oidc introspect,200,OK,Thread Group 1-1,true,1281,3289,1,1,182,daii-KWRW21,0,0
+1714172029684,149,H08 08 POST oidc revoke,200,OK,Thread Group 1-1,true,768,1813,1,1,149,daii-KWRW21,0,0
+1714172031669,232,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1355,2526,1,1,232,daii-KWRW21,0,0
+1714172033144,1522,H04 01 GET logout,200,OK,Thread Group 1-1,true,1088,1554,1,1,1522,daii-KWRW21,0,0
+1717176950966,267,H01 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,1962,409,1,1,266,daii-KWRW21,0,156
+1717176955631,291,H01 02 GET okta oauth2 default v1 authorize,400,Bad Request,Thread Group 1-1,false,6105,792,1,1,291,daii-KWRW21,0,0
+1719556513328,1082,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2235,417,1,1,1080,daii-KWRW21,0,575
+1719556518246,2196,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6010,1436,1,1,351,daii-KWRW21,0,0
+1719556522956,1990,H04 01 GET logout,Non HTTP response code: java.net.UnknownHostException,"Non HTTP response message: api.ianenv.sandbox.platform.navify.comm: nodename nor servname provided, or not known",Thread Group 1-1,false,2741,0,1,1,0,daii-KWRW21,0,1988
+1719556917035,1056,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2234,417,1,1,1054,daii-KWRW21,0,567
+1719556921161,1838,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6010,1436,1,1,404,daii-KWRW21,0,0
+1719556925009,506,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,565,1534,1,1,506,daii-KWRW21,0,428
+1719556928432,2964,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,3087,2494,1,1,2964,daii-KWRW21,0,0
+1719556933601,78,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,565,1532,1,1,78,daii-KWRW21,0,0
+1719556935251,3003,H04 01 GET logout,200,OK,Thread Group 1-1,true,1065,1335,1,1,3003,daii-KWRW21,0,58
+1742708762122,1220,H01 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,2190,400,1,1,1219,daii-KWRW21,0,758
+1742708802844,582,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2465,415,1,1,581,daii-KWRW21,0,150
+1742708806731,1742,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6219,1416,1,1,330,daii-KWRW21,0,0
+1742708811041,426,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,655,1592,1,1,426,daii-KWRW21,0,275
+1742708814276,875,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1358,2548,1,1,875,daii-KWRW21,0,0
+1742708816419,90,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,655,1590,1,1,90,daii-KWRW21,0,0
+1742708818032,688,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1281,2365,1,1,687,daii-KWRW21,0,74
+1742708820141,3359,H04 01 GET logout,200,OK,Thread Group 1-1,true,1231,1393,1,1,3358,daii-KWRW21,0,0
+1744153787438,915,H01 01 POST okta api v1 authn,401,Unauthorized,Thread Group 1-1,false,2190,400,1,1,915,daii-KWRW21,0,444
+1744153846544,697,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2466,415,1,1,696,daii-KWRW21,0,205
+1744153851812,1912,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6220,1416,1,1,390,daii-KWRW21,0,0
+1744153855554,461,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,655,1592,1,1,461,daii-KWRW21,0,239
+1744153857908,772,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1357,2548,1,1,771,daii-KWRW21,0,0
+1744153860051,157,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,655,1590,1,1,157,daii-KWRW21,0,0
+1744153862462,786,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1281,2365,1,1,786,daii-KWRW21,0,83
+1744153865225,3592,H04 01 GET logout,200,OK,Thread Group 1-1,true,1231,1393,1,1,3592,daii-KWRW21,0,0
+1749104409789,625,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2465,415,1,1,624,daii-KWRW21,0,167
+1749104415200,1784,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6219,1416,1,1,354,daii-KWRW21,0,0
+1749104419492,399,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,655,1592,1,1,399,daii-KWRW21,0,223
+1749104422253,1711,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1359,2548,1,1,1710,daii-KWRW21,0,0
+1749104425677,104,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,655,1590,1,1,104,daii-KWRW21,0,0
+1749104427600,903,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1267,2365,1,1,902,daii-KWRW21,0,80
+1749104431314,3347,H04 01 GET logout,200,OK,Thread Group 1-1,true,1231,1393,1,1,3346,daii-KWRW21,0,0
+1749106548991,868,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2463,415,1,1,868,daii-KWRW21,0,409
+1749106552777,1577,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6219,1416,1,1,168,daii-KWRW21,0,0
+1749106555601,343,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,655,1592,1,1,343,daii-KWRW21,0,185
+1749106558886,704,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1357,2548,1,1,699,daii-KWRW21,0,0
+1749106562126,93,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,655,1590,1,1,93,daii-KWRW21,0,0
+1749106563896,915,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1267,2365,1,1,915,daii-KWRW21,0,73
+1749106566493,2921,H04 01 GET logout,200,OK,Thread Group 1-1,true,1231,1393,1,1,2921,daii-KWRW21,0,0
+1749106572172,524,H06 01 POST oidc client token,200,OK,Thread Group 1-1,true,1805,641,1,1,523,daii-KWRW21,0,0
+1749106574158,190,H06 02 GET oidc client good-patients,200,OK,Thread Group 1-1,true,1357,2028,1,1,189,daii-KWRW21,0,0
+1750203187128,951,H01 01 POST okta api v1 authn,200,OK,Thread Group 1-1,true,2467,415,1,1,950,daii-KWRW21,0,495
+1750203191063,2034,H01 02 GET okta oauth2 default v1 authorize,200,OK,Thread Group 1-1,true,6218,1416,1,1,344,daii-KWRW21,0,0
+1750203195926,448,H02 01 OPTIONS platform-demo-service good-patients,200,OK,Thread Group 1-1,true,655,1592,1,1,448,daii-KWRW21,0,250
+1750203198706,926,H02 02 GET platform-demo-service good-patients,200,OK,Thread Group 1-1,true,1356,2548,1,1,926,daii-KWRW21,0,0
+1750203201842,130,H03 01 OPTIONS platform-demo-service patients 17,200,OK,Thread Group 1-1,true,655,1590,1,1,130,daii-KWRW21,0,0
+1750203204217,1371,H09 01 GET users userprofile,200,OK,Thread Group 1-1,true,1267,2365,1,1,1371,daii-KWRW21,0,94
+1750203207223,3387,H04 01 GET logout,200,OK,Thread Group 1-1,true,1231,1393,1,1,3387,daii-KWRW21,0,0
+1750203212821,321,H06 01 POST oidc client token,200,OK,Thread Group 1-1,true,1812,641,1,1,320,daii-KWRW21,0,0
+1750203215072,189,H06 02 GET oidc client good-patients,200,OK,Thread Group 1-1,true,1357,2028,1,1,188,daii-KWRW21,0,0

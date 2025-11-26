@@ -1,0 +1,231 @@
+2024-04-23 22:14:17,369 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-04-23 22:14:17,442 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-04-23 22:14:17,928 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-04-23 22:14:17,934 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-04-23 22:43:49,524 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-04-23 22:43:49,596 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-04-23 22:43:50,099 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-04-23 22:43:50,106 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-04-26 16:38:34,935 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-04-26 16:38:35,011 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-04-26 16:39:32,961 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-04-26 16:39:32,999 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 19:24:25,994 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 19:24:26,071 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 19:24:26,582 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-09-26 19:24:26,585 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2024-09-26 19:25:01,842 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 19:25:01,920 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:01:30,917 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:01:30,995 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:04:19,706 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:04:19,784 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:05:52,227 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:05:52,306 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:07:05,393 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:07:05,471 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:08:07,791 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:08:07,868 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:08:35,297 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:08:35,341 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:09:02,786 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:09:02,862 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:10:21,879 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:10:21,959 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-26 23:10:45,294 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-26 23:10:45,338 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 10:19:29,024 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 10:19:29,103 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 11:47:21,664 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 11:47:21,745 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 11:48:31,255 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 11:48:31,300 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 11:50:22,661 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 11:50:22,705 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 13:00:18,070 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 13:00:18,117 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-09-27 13:03:26,748 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-09-27 13:03:26,793 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-10-01 14:44:57,434 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-10-01 14:44:57,516 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2024-10-01 14:45:50,446 - Found credentials in shared credentials file: ~/.aws/credentials
+2024-10-01 14:45:50,529 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 10:54:47,806 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 10:54:47,923 - dataseeding.platform.account.password path in parame store: /platform/ROCHESTACK/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 10:54:48,866 - catched:An error occurred (ParameterNotFound) when calling the GetParameter operation: 
+2025-01-29 10:54:49,105 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 10:54:49,177 - dataseeding.platform.account.password path in parame store: /platform/ROCHESTACK/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 10:54:50,101 - catched:An error occurred (ParameterNotFound) when calling the GetParameter operation: 
+2025-01-29 10:56:53,300 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 10:56:53,375 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 10:57:48,289 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 10:57:48,368 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 14:57:21,383 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 14:57:21,497 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 14:57:22,478 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 14:57:22,486 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 14:57:29,703 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 14:57:29,775 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 14:57:30,541 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 14:57:30,548 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 14:58:07,283 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 14:58:07,354 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 14:59:09,625 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 14:59:09,731 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 15:24:39,295 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 15:24:39,400 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 15:26:38,065 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 15:26:38,136 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 16:49:48,151 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 16:49:48,263 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-29 16:49:49,311 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 16:49:49,318 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-29 16:50:22,252 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-29 16:50:22,324 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 13:40:52,731 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 13:40:52,847 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 13:42:38,122 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 13:42:38,235 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 13:45:22,481 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 13:45:22,595 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 14:50:35,803 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 14:50:35,919 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 14:50:36,330 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-30 14:50:36,336 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-01-30 14:51:13,376 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 14:51:13,450 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-30 14:54:58,473 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-30 14:54:58,546 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-31 08:41:22,367 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-31 08:41:22,504 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-31 14:30:32,781 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-31 14:30:32,903 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-31 15:23:59,541 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-31 15:23:59,674 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-01-31 15:38:24,659 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-01-31 15:38:24,737 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 08:49:05,511 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-02-03 08:49:05,639 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 08:51:57,775 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-02-03 08:51:57,903 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 08:54:33,349 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-02-03 08:54:33,475 - dataseeding.platform.account.password path in parame store: /platform/intperf/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 09:13:03,195 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-02-03 09:13:03,321 - dataseeding.platform.account.password path in parame store: /platform/intdev/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 09:13:04,779 - catched:An error occurred (ParameterNotFound) when calling the GetParameter operation: 
+2025-02-03 10:29:28,089 - Found credentials in shared credentials file: ~/.aws/credentials
+2025-02-03 10:29:28,222 - dataseeding.platform.account.password path in parame store: /platform/intdev/Astack/platform_utils/dataseeding.platform.account.password
+2025-02-03 10:29:28,955 - Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 538, in _protected_refresh
+    metadata = self._refresh_using()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 685, in fetch_credentials
+    return self._get_cached_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 695, in _get_cached_credentials
+    response = self._get_credentials()
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/credentials.py", line 842, in _get_credentials
+    return client.assume_role(**kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+  File "/Users/daii/Library/Python/3.9/lib/python/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired
+2025-02-03 10:29:28,963 - catched:An error occurred (ExpiredToken) when calling the AssumeRole operation: The security token included in the request is expired

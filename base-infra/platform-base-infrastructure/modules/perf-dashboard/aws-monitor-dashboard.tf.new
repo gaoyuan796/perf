@@ -1,0 +1,735 @@
+{
+    "widgets": [
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_memory_utilization", "ClusterName", "intperf", "Service", "app-registry", "Namespace", "intperf" ],
+                    [ "...", "auth", ".", "." ],
+                    [ "...", "roles", ".", "." ],
+                    [ "...", "tenants", ".", "." ],
+                    [ "...", "tenantmetaserv", ".", "." ],
+                    [ "...", "notificationserv", ".", "." ],
+                    [ "...", "audit-integration", ".", "." ],
+                    [ "...", "event-search", ".", "." ],
+                    [ "...", "email-service", ".", "." ],
+                    [ "...", "platform-notification", ".", "." ],
+                    [ "...", "platform-notification-consumer", ".", "." ],
+                    [ "...", "intperf-audit", ".", "platform-audit-async", ".", "." ],
+                    [ "...", "intperf", ".", "analytics", ".", "." ],
+                    [ "...", "license-audit-integration", ".", "license" ],
+                    [ "...", "license-service", ".", "." ]
+                ],
+                "view": "timeSeries",
+                "stacked": true,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Platform Service EKS Pod Memory",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_cpu_utilization", "ClusterName", "intperf", "Service", "app-registry", "Namespace", "intperf", { "yAxis": "left" } ],
+                    [ "...", "auth", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "roles", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "tenants", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "tenantmetaserv", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "notificationserv", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "audit-integration", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "event-search", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "email-service", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "platform-notification", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "platform-notification-consumer", ".", ".", { "yAxis": "left" } ],
+                    [ "...", "intperf-audit", ".", "platform-audit-async", ".", "." ],
+                    [ "...", "intperf", ".", "analytics", ".", "." ],
+                    [ "...", "license-audit-integration", ".", "license" ],
+                    [ "...", "license-service", ".", ".", { "yAxis": "left" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": true,
+                "region": "us-west-2",
+                "title": "Platform Service EKS Pod CPU",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/EC2", "CPUUtilization", "AutoScalingGroupName", "eksctl-intperf-nodegroup-workers2-NodeGroup-EkpNiB9hfSCs" ],
+                    [ "AWS/AutoScaling", "GroupTotalInstances", ".", ".", { "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Platform Service EKS Instances/CPU",
+                "period": 300,
+                "stat": "Average",
+                "yAxis": {
+                    "left": {
+                        "min": 0,
+                        "showUnits": true
+                    },
+                    "right": {
+                        "showUnits": false,
+                        "label": "Instances"
+                    }
+                }
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 6,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/RDS", "DatabaseConnections", "Role", "WRITER", "DBClusterIdentifier", "intperf-platform-core-services-cluster" ],
+                    [ "...", "READER", ".", "." ],
+                    [ "...", "WRITER", ".", "intperf-astack-platform-auditdbpostgres" ],
+                    [ "...", "READER", ".", "." ],
+                    [ ".", "BufferCacheHitRatio", ".", "WRITER", ".", "intperf-platform-core-services-cluster", { "region": "us-west-2" } ],
+                    [ ".", "CommitLatency", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "CommitThroughput", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BufferCacheHitRatio", ".", ".", ".", "intperf-astack-platform-auditdbpostgres", { "region": "us-west-2" } ],
+                    [ ".", "CommitLatency", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "CommitThroughput", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Platform Service DB Connection/Throughput/BufferHitRatio",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 6,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/RDS", "CPUUtilization", "Role", "WRITER", "DBClusterIdentifier", "intperf-platform-core-services-cluster" ],
+                    [ "...", "READER", ".", "." ],
+                    [ "...", "WRITER", ".", "intperf-astack-platform-auditdbpostgres" ],
+                    [ "...", "READER", ".", "." ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Platform Service DB CPU",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 6,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/DynamoDB", "ProvisionedReadCapacityUnits", "TableName", "intperf.app_registry" ],
+                    [ ".", "ConsumedReadCapacityUnits", ".", ".", { "yAxis": "right", "stat": "Sum" } ],
+                    [ ".", "ProvisionedReadCapacityUnits", ".", "intperf.tenantMetaServ" ],
+                    [ ".", "ConsumedReadCapacityUnits", ".", ".", { "yAxis": "right", "stat": "Sum" } ],
+                    [ ".", "ProvisionedReadCapacityUnits", ".", ".", "GlobalSecondaryIndexName", "appAlias_inToken-tenantId-index" ],
+                    [ ".", "ConsumedReadCapacityUnits", ".", ".", ".", ".", { "yAxis": "right", "stat": "Sum" } ],
+                    [ ".", "ProvisionedReadCapacityUnits", ".", "intperf.oidc_blacklist_token" ],
+                    [ ".", "ConsumedReadCapacityUnits", ".", ".", { "yAxis": "right", "stat": "Sum" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Platform Service DynamoDB",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 12,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/SQS", "NumberOfMessagesSent", "QueueName", "intperf-platform-audit" ],
+                    [ ".", "NumberOfMessagesReceived", ".", "." ],
+                    [ ".", "ApproximateNumberOfMessagesVisible", ".", "." ],
+                    [ "...", "intperf-platform-audit-dlq" ],
+                    [ ".", "NumberOfMessagesSent", ".", "intperf-audit-bulk-export" ],
+                    [ ".", "NumberOfMessagesReceived", ".", "." ],
+                    [ ".", "ApproximateNumberOfMessagesVisible", ".", "." ],
+                    [ "...", "intperf-audit-bulk-export-dlq" ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Audit 2.0 SQS",
+                "period": 60,
+                "stat": "Sum"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 18,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_cpu_utilization", "ClusterName", "intperf-demo", "Service", "helloworld", "Namespace", "intperfdemo" ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", ".", ".", "." ],
+                    [ ".", "service_number_of_running_pods", ".", ".", ".", ".", ".", "." ],
+                    [ "AWS/EC2", "CPUUtilization", "AutoScalingGroupName", "eksctl-intperf-demo-nodegroup-workers2-NodeGroup-1AyAJiI5nHAC" ],
+                    [ "AWS/AutoScaling", "GroupTotalInstances", ".", "." ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Helloworld EKS Instances/Pod CPU/Memory",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 12,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/ElastiCache", "CPUUtilization", "CacheClusterId", "intperf-platform-cache-rg-62ae8e42-001", "CacheNodeId", "0001" ],
+                    [ ".", "EngineCPUUtilization", ".", ".", ".", "." ],
+                    [ ".", "DatabaseMemoryUsagePercentage", ".", "." ],
+                    [ ".", "CacheHitRate", ".", ".", "CacheNodeId", "0001" ],
+                    [ ".", "CPUUtilization", ".", "intperf-platform-cache-rg-62ae8e42-002", ".", "." ],
+                    [ ".", "EngineCPUUtilization", ".", ".", ".", "." ],
+                    [ ".", "DatabaseMemoryUsagePercentage", ".", "." ],
+                    [ ".", "CacheHitRate", ".", ".", "CacheNodeId", "0001" ],
+                    [ ".", "CurrConnections", ".", "intperf-platform-cache-rg-62ae8e42-001", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NewConnections", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NetworkBytesIn", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NetworkBytesOut", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "CurrConnections", ".", "intperf-platform-cache-rg-62ae8e42-002", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NewConnections", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NetworkBytesIn", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "NetworkBytesOut", ".", ".", ".", ".", { "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Redis",
+                "period": 60,
+                "stat": "Sum"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 12,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/SQS", "NumberOfMessagesSent", "QueueName", "intperf-platform-audit-integration" ],
+                    [ ".", "NumberOfMessagesReceived", ".", "." ],
+                    [ ".", "ApproximateNumberOfMessagesVisible", ".", "." ],
+                    [ "...", "intperf-platform-audit-integration-dlq" ],
+                    [ ".", "NumberOfMessagesSent", ".", "intperf-license-audit-integration-service" ],
+                    [ ".", "NumberOfMessagesReceived", ".", "." ],
+                    [ ".", "ApproximateNumberOfMessagesVisible", ".", "." ],
+                    [ "...", "intperf-license-audit-integration-service-dlq" ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Audit Int SQS",
+                "period": 60,
+                "stat": "Sum"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 12,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_cpu_utilization", "ClusterName", "intperf-audit", "Service", "platform-audit", "Namespace", "intperf" ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", ".", ".", "." ],
+                    [ ".", "service_number_of_running_pods", ".", ".", ".", ".", ".", "." ],
+                    [ ".", "pod_cpu_utilization", ".", ".", ".", "platform-audit-async", ".", "." ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", ".", ".", "." ],
+                    [ ".", "service_number_of_running_pods", ".", ".", ".", ".", ".", "." ],
+                    [ "AWS/EC2", "CPUUtilization", "AutoScalingGroupName", "eksctl-intperf-audit-nodegroup-workers2-NodeGroup-hvXkhwTpcamS" ],
+                    [ "AWS/AutoScaling", "GroupTotalInstances", ".", "." ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Audit 2.0 EKS Pod/Instance CPU/Memory/Pods",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "service_number_of_running_pods", "ClusterName", "intperf", "Service", "app-registry", "Namespace", "intperf" ],
+                    [ "...", "auth", ".", "." ],
+                    [ "...", "roles", ".", "." ],
+                    [ "...", "tenants", ".", "." ],
+                    [ "...", "tenantmetaserv", ".", "." ],
+                    [ "...", "notificationserv", ".", "." ],
+                    [ "...", "audit-integration", ".", "." ],
+                    [ "...", "event-search", ".", "." ],
+                    [ "...", "email-service", ".", "." ],
+                    [ "...", "platform-notification", ".", "." ],
+                    [ "...", "platform-notification-consumer", ".", "." ],
+                    [ "...", "intperf-audit", ".", "platform-audit-async", ".", "." ],
+                    [ "...", "intperf", ".", "analytics", ".", "." ],
+                    [ "...", "license-audit-integration", ".", "license" ],
+                    [ "...", "license-service", ".", "." ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Platform Service EKS Pod Number",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 6,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/RDS", "FreeableMemory", "Role", "WRITER", "DBClusterIdentifier", "intperf-platform-core-services-cluster" ],
+                    [ "...", "READER", ".", "." ],
+                    [ "...", "WRITER", ".", "intperf-astack-platform-auditdbpostgres" ],
+                    [ "...", "READER", ".", "." ],
+                    [ ".", "VolumeBytesUsed", "DBClusterIdentifier", "intperf-platform-core-services-cluster", { "yAxis": "right" } ],
+                    [ "...", "intperf-astack-platform-auditdbpostgres", { "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Platform Service DB FreeableMemory/Size",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 18,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/RDS", "CPUUtilization", "DBClusterIdentifier", "intperf-keycloak-keycloak-main", { "region": "us-west-2", "period": 300 } ],
+                    [ ".", "CommitThroughput", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "CommitLatency", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "DatabaseConnections", ".", ".", { "region": "us-west-2", "period": 300 } ],
+                    [ ".", "BufferCacheHitRatio", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "VolumeBytesUsed", ".", ".", { "region": "us-west-2", "period": 300, "yAxis": "right" } ],
+                    [ ".", "FreeableMemory", ".", ".", { "region": "us-west-2", "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Keycloak DB CPU Utilization/Connections/Size",
+                "period": 60,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 18,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_cpu_utilization", "ClusterName", "intperf", "Service", "keycloak-patient-service", "Namespace", "intperf-keycloak", { "region": "us-west-2" } ],
+                    [ "...", "keycloak-patient-discovery", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "keycloak-operator", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "invite-service", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", "keycloak-patient-service", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "keycloak-patient-discovery", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "keycloak-operator", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "invite-service", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "service_number_of_running_pods", ".", ".", ".", "keycloak-patient-service", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "keycloak-patient-discovery", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "keycloak-operator", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "invite-service", ".", ".", { "region": "us-west-2", "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "title": "Patient Auth Pod CPU/Memory Utilization and Number of Pods",
+                "period": 300,
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 18,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "ContainerInsights", "service_number_of_running_pods", "ClusterName", "intperf", "Service", "istio-ingressgateway", "Namespace", "istio-system" ],
+                    [ "...", "istio-ingressgateway-privatelink", ".", "." ],
+                    [ ".", "pod_cpu_utilization", ".", ".", ".", "istio-ingressgateway", ".", "." ],
+                    [ "...", "istio-ingressgateway-privatelink", ".", "." ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", "istio-ingressgateway", ".", "." ],
+                    [ "...", "istio-ingressgateway-privatelink", ".", "." ]
+                ],
+                "region": "us-west-2",
+                "title": "Istio CPU, Memory and Pod Number",
+                "period": 300
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 24,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/ES", "SearchRate", "DomainName", "intperf-user-analytics", "ClientId", "242085232894" ],
+                    [ ".", "IndexingRate", ".", ".", ".", "." ],
+                    [ ".", "Nodes", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "CPUUtilization", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "SearchLatency", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "IndexingLatency", ".", ".", ".", ".", { "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "ES/Open Search Service",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 24,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "AWS/Kafka", "BytesInPerSec", "Cluster Name", "intperf-platform-msk", "Broker ID", "1", "Topic", "platform-notifications-topic", { "region": "us-west-2" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "2", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "3", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "1", ".", "navify.users.login", { "region": "us-west-2" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "2", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "3", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "1", ".", "intperf-navify.notification-dispatch.subscriber", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.tenant", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.topic", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.bulk", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "2", ".", "intperf-navify.notification-dispatch.subscriber", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.tenant", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.topic", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.bulk", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", "3", ".", "intperf-navify.notification-dispatch.subscriber", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.tenant", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.topic", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesInPerSec", ".", ".", ".", ".", ".", "intperf-navify.notification-dispatch.bulk", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ ".", "BytesOutPerSec", ".", ".", ".", ".", ".", ".", { "region": "us-west-2", "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Kafka Bytes In/Out Per Second",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 24,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "metrics": [
+                    [ "ContainerInsights", "pod_cpu_utilization", "ClusterName", "intperf", "Service", "platform-novu-mongodb-headless", "Namespace", "intperf", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-mongodb-arbiter-headless", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-master", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-replicas", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-headless", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-worker", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-api", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-web", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-ws", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "pod_memory_utilization", ".", ".", ".", "platform-novu-mongodb-headless", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-mongodb-arbiter-headless", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-master", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-replicas", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-redis-headless", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-worker", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-api", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-web", ".", ".", { "region": "us-west-2" } ],
+                    [ "...", "platform-novu-ws", ".", ".", { "region": "us-west-2" } ],
+                    [ ".", "service_number_of_running_pods", ".", ".", ".", "platform-novu-mongodb-headless", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-mongodb-arbiter-headless", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-redis-master", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-redis-replicas", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-redis-headless", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-worker", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-api", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-web", ".", ".", { "region": "us-west-2", "yAxis": "right" } ],
+                    [ "...", "platform-novu-ws", ".", ".", { "region": "us-west-2", "yAxis": "right" } ]
+                ],
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Novu CPU, Memory, Pod Number and DB",
+                "stat": "Average"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 24,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Kafka", "MessagesInPerSec", "Cluster Name", "intperf-platform-msk", "Broker ID", "1" ],
+                    [ "...", "2" ],
+                    [ "...", "3" ],
+                    [ ".", "ProduceTotalTimeMsMean", ".", ".", ".", "1" ],
+                    [ "...", "2" ],
+                    [ "...", "3" ],
+                    [ ".", "CpuSystem", ".", ".", ".", "1", { "yAxis": "right" } ],
+                    [ ".", "CpuUser", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "CpuSystem", ".", ".", ".", "2", { "yAxis": "right" } ],
+                    [ ".", "CpuUser", ".", ".", ".", ".", { "yAxis": "right" } ],
+                    [ ".", "CpuSystem", ".", ".", ".", "3", { "yAxis": "right" } ],
+                    [ ".", "CpuUser", ".", ".", ".", ".", { "yAxis": "right" } ]
+                ],
+                "region": "us-west-2",
+                "period": 300,
+                "title": "Kafka Messages In Per Sec, Produce Total Time and CPU"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 30,
+            "width": 6,
+            "height": 2,
+            "properties": {
+                "metrics": [
+                    [ "AWS/ApiGateway", "Latency", "ApiName", "intperf-np-platform-product-apis" ],
+                    [ ".", "Count", ".", ".", { "period": 60, "stat": "Sum" } ],
+                    [ ".", "5XXError", ".", "." ],
+                    [ ".", "4XXError", ".", "." ]
+                ],
+                "view": "singleValue",
+                "region": "us-west-2",
+                "period": 60,
+                "stat": "Average",
+                "title": "Platform OptionA API GW",
+                "setPeriodToTimeRange": true
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/ApiGateway", "Latency", "ApiName", "intperf-np-platform-product-apis", { "period": 60 } ],
+                    [ ".", "Count", ".", ".", { "stat": "Sum", "period": 60, "yAxis": "right" } ]
+                ],
+                "region": "us-west-2",
+                "title": "Platform OptionA API GW"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 30,
+            "width": 6,
+            "height": 2,
+            "properties": {
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-product-authorizer" ],
+                    [ ".", "Invocations", ".", ".", { "period": 60, "stat": "Sum" } ],
+                    [ ".", "Errors", ".", "." ],
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-platform-authorizer" ],
+                    [ ".", "Invocations", ".", ".", { "period": 60, "stat": "Sum" } ],
+                    [ ".", "Errors", ".", "." ]
+                ],
+                "view": "singleValue",
+                "region": "us-west-2",
+                "period": 60,
+                "stat": "Average",
+                "title": "Product&Platform Authorizer Lambda",
+                "setPeriodToTimeRange": true
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-product-authorizer", { "period": 60 } ],
+                    [ "...", "intperf-platform-authorizer", { "period": 60 } ],
+                    [ ".", "Invocations", ".", "intperf-product-authorizer", { "stat": "Sum", "period": 60, "yAxis": "right" } ],
+                    [ "...", "intperf-platform-authorizer", { "stat": "Sum", "period": 60, "yAxis": "right" } ]
+                ],
+                "region": "us-west-2",
+                "title": "Product&Platform Authorizer Lambda"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 30,
+            "width": 6,
+            "height": 2,
+            "properties": {
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-apigw-login-v2-lambda" ],
+                    [ ".", "Invocations", ".", ".", { "stat": "Sum", "period": 60 } ],
+                    [ ".", "Errors", ".", "." ]
+                ],
+                "view": "singleValue",
+                "region": "us-west-2",
+                "title": "Login Lambda",
+                "period": 60,
+                "stat": "Average",
+                "setPeriodToTimeRange": true
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-apigw-login-v2-lambda", { "period": 60 } ],
+                    [ ".", "Invocations", ".", ".", { "stat": "Sum", "period": 60, "yAxis": "right" } ]
+                ],
+                "region": "us-west-2",
+                "title": "Login Lambda"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 30,
+            "width": 6,
+            "height": 2,
+            "properties": {
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-audit-ingest-lambda" ],
+                    [ ".", "Invocations", ".", ".", { "stat": "Sum", "period": 60 } ],
+                    [ ".", "Errors", ".", "." ],
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-audit-subscriber-lambda" ],
+                    [ ".", "Invocations", ".", ".", { "stat": "Sum", "period": 60 } ],
+                    [ ".", "Errors", ".", "." ]
+                ],
+                "view": "singleValue",
+                "region": "us-west-2",
+                "title": "Audit Ingest&Subscriber Lambda",
+                "period": 60,
+                "stat": "Average",
+                "setPeriodToTimeRange": true
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "intperf-audit-ingest-lambda", { "period": 60 } ],
+                    [ "...", "intperf-audit-subscriber-lambda", { "period": 60 } ],
+                    [ ".", "Invocations", ".", "intperf-audit-ingest-lambda", { "stat": "Sum", "period": 60, "yAxis": "right" } ],
+                    [ "...", "intperf-audit-subscriber-lambda", { "stat": "Sum", "period": 60, "yAxis": "right" } ]
+                ],
+                "region": "us-west-2",
+                "title": "Audit Ingest&Subscriber Lambda"
+            }
+        }
+    ]
+}

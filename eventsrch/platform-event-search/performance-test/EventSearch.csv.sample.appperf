@@ -1,0 +1,2 @@
+protocol,serverUrl,logoutUrl,port,thinkMin,thinkTime,path,rocheStack,deploymentGroup,oktaUrl,password,oktaClientId,redirectUrl,loopThread
+https,api.appperf.platform.navify.com,api.appperf.platform.navify.com,443,1000,3000,/api/v1,appperf,Astack,npappperf-navify.okta.com,Rm91bmRhdGlvbjEhMkAzIw==,0oa12l72880VPBctg357,https%3A%2F%2Fapi.appperf.platform.navify.com%2Fapi/v1/auth/login,1

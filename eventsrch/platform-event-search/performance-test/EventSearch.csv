@@ -1,0 +1,2 @@
+protocol,serverUrl,logoutUrl,port,thinkMin,thinkTime,path,rocheStack,deploymentGroup,oktaUrl,password,oktaClientId,redirectUrl,loopThread
+PROTOCOL,SERVERURL,LOGOUTURL,PORT,THINKMIN,THINKTIME,PATH,ROCHESTACK,DEPLOYMENTGROUP,OKTAURL,PASSWORD,OKTACLIENTID,REDIRECTURL,LOOPTHREAD

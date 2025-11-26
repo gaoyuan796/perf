@@ -1,0 +1,47 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,success,bytes,sentBytes,grpThreads,allThreads,Latency,Hostname,IdleTime,Connect
+1709325221280,174,PA03 01 Navigate,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='username'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1779,0,1,1,0,daii-KWRW21,0,0
+1709325288710,148,PA03 01 Navigate,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='username'] (tried for 0 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1779,0,1,1,0,daii-KWRW21,0,0
+1709325370932,31596,PA03 01 Navigate,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='username'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1780,0,1,1,0,daii-KWRW21,0,0
+1709325917250,31607,PA03 01 Navigate,500,Expected condition failed: waiting for presence of element located by: By.cssSelector: [id='landingSignInButtonusername'] (tried for 30 second(s) with 500 milliseconds interval),Thread Group 1-1,false,1799,0,1,1,0,daii-KWRW21,0,0
+1709326082840,3048,PA03 01 Navigate,500,"element not interactable
+  (Session info: chrome=122.0.6261.94)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a000:e840:0:0:0:6%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.2.1', java.version: '11.0.22'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.94, chrome: {chromedriverVersion: 121.0.6167.85 (3f98d690ad7e..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64407}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2f601442d285e0ef05a2844a21e30bea",Thread Group 1-1,false,3762,0,1,1,0,daii-KWRW21,0,0
+1709326294202,1191,PA03 01 Navigate,500,"element not interactable
+  (Session info: chrome=122.0.6261.94)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a000:e840:0:0:0:6%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.2.1', java.version: '11.0.22'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.94, chrome: {chromedriverVersion: 121.0.6167.85 (3f98d690ad7e..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65310}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 745f0f4f0dfee8516d7b54563a8b1601",Thread Group 1-1,false,3762,0,1,1,0,daii-KWRW21,0,0
+1709326416260,1183,PA03 01 Navigate,500,"element not interactable
+  (Session info: chrome=122.0.6261.94)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a000:e840:0:0:0:6%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.2.1', java.version: '11.0.22'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.94, chrome: {chromedriverVersion: 121.0.6167.85 (3f98d690ad7e..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49454}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8322b75c1f545c1f138c71bbb503972b",Thread Group 1-1,false,3763,0,1,1,0,daii-KWRW21,0,0
+1709326574615,4209,PA03 01 Navigate,200,OK,Thread Group 1-1,true,4341,0,1,1,0,daii-KWRW21,0,0
+1709326581876,400,PA03 02 Click Forgot Password,200,OK,Thread Group 1-1,true,3055,0,1,1,0,daii-KWRW21,0,0
+1709326585339,1397,PA03 03 Submit Password Change,200,OK,Thread Group 1-1,true,5123,0,1,1,0,daii-KWRW21,0,0
+1709326589745,164,PA03 04 Read Mail,500,"javax.mail.MessagingException: Connect failed;
+  nested exception is:
+	java.net.SocketException: java.security.NoSuchAlgorithmException: Error constructing implementation (algorithm: Default, provider: SunJSSE, class: sun.security.ssl.SSLContextImpl$DefaultSSLContext)
+pop3s://rochetest27@gmail.com@pop.googlemail.com:995/INBOX[10]",Thread Group 1-1,false,0,0,1,1,0,daii-KWRW21,0,0
+1709326593017,8,PA03 05 Navigate Password Change,500,"invalid argument
+  (Session info: chrome=122.0.6261.94)
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'daii-KWRW21', ip: '2601:646:a000:e840:0:0:0:6%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.2.1', java.version: '11.0.22'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.94, chrome: {chromedriverVersion: 121.0.6167.85 (3f98d690ad7e..., userDataDir: /var/folders/cd/2n087tbd0y3...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50171}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(system), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 770dd3dd221879d9518f9eed2df04e85",Thread Group 1-1,false,3682,0,1,1,0,daii-KWRW21,0,0
+1709328082261,4516,PA03 01 Navigate,200,OK,Thread Group 1-1,true,4341,0,1,1,0,daii-KWRW21,0,0
+1709328089845,406,PA03 02 Click Forgot Password,200,OK,Thread Group 1-1,true,3055,0,1,1,0,daii-KWRW21,0,0
+1709328093302,1394,PA03 03 Submit Password Change,200,OK,Thread Group 1-1,true,5123,0,1,1,0,daii-KWRW21,0,0
+1709328097708,75,Mail Reader Sampler,500,"javax.mail.MessagingException: java.security.NoSuchAlgorithmException: Error constructing implementation (algorithm: Default, provider: SunJSSE, class: sun.security.ssl.SSLContextImpl$DefaultSSLContext);
+  nested exception is:
+	java.net.SocketException: java.security.NoSuchAlgorithmException: Error constructing implementation (algorithm: Default, provider: SunJSSE, class: sun.security.ssl.SSLContextImpl$DefaultSSLContext)
+imaps://rochetest27@gmail.com@imap.gmail.com/INBOX[1]",Thread Group 1-1,false,0,0,1,1,0,daii-KWRW21,0,0

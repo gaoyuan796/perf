@@ -1,0 +1,21 @@
+
+sed -i -e "s/PROTOCOL/https/g" TaurusHelloWorld.yaml
+sed -i -e "s/SERVERURL/np100dev-astack.demoapp.tb01.rginger.com/g" TaurusHelloWorld.yaml
+sed -i -e "s/PORT/443/g" TaurusHelloWorld.yaml
+sed -i -e "s/USERNAME/ian.dai@roche.com/g" TaurusHelloWorld.yaml
+sed -i -e "s/PASSWORD/Welcome1/g" TaurusHelloWorld.yaml
+sed -i -e "s/THINKTIME/1s/g" TaurusHelloWorld.yaml
+
+sed -i -e "s/NUMBEROFUSERS/1/g" TaurusHelloWorld.yaml
+sed -i -e "s/RAMPUPPERIOD/1s/g" TaurusHelloWorld.yaml
+sed -i -e "s/LOOPCOUNT/2500/g" TaurusHelloWorld.yaml
+sed -i -e "s/DURATION/5m/g" TaurusHelloWorld.yaml
+
+sed -i -e "s/LOCATION/us-east-1/g" TaurusHelloWorld.yaml
+sed -i -e "s/HEADLESS/false/g" TaurusHelloWorld.yaml
+sed -i -e "s/APIKEYID/4ce529f52948456e5fd36903/g" TaurusHelloWorld.yaml
+sed -i -e "s/APIKEYSECRET/f68b50669bc04865d922fcc053195f8a13650ff4841c12df81b45487ef9aafc9ba58296d/g" TaurusHelloWorld.yaml
+
+ 
+cat TaurusHelloWorld.yaml
+
